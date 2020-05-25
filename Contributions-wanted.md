@@ -6,7 +6,6 @@ Contributions are welcome! This page lists some of the most important missing fe
 
 The most important things needed at this stage, beyond work on the language core, are (in no particular order):
 
-* CI integration.
 * Documentation string support (at the REPL and IDE mode).
 * Generating HTML documentation from documentation strings (and possibly other
   formations)
@@ -41,11 +40,10 @@ If you have a feature request, or a proposal, please describe it here (or make a
 * Much more modularity, so a lot of features can be split off as separate modules in separate projects.
   + For instance, the backends and languages that work through the FFI could be done this way, and maybe even the Idris language itself, with it being easier to have other dependently typed languages that use TTImp and the backend system, making Idris more of an ecosystem than just a language.
   + Having the REPL also be separate would be useful as well.
-* Making Idris completely self hosting.
 * Getting rid of the C dependencies, and the requirement for a POSIX enviornment.
   + This would not only make working on Idris in Windows easier, it could make it much easier to implement say Idris in the browser, Idris on a phone operating system, or Idris .Net.
 * Have %default total be the default behaviour, and allow for the main method to be total for ongoing programs as well, maybe by allowing for a main with a parameter that takes in something like Fuel.
-  + [edwinb] Once I've done a bit more work on the coverage checker, I'm going to make %default covering the default behaviour. I'm not going to go as far as %default total, though, for the same reason I didn't in Idris 1: That is, while I think this is desirable (indeed, required) in a theorem prover, we're not quite ready for it yet in a programming language.
+  + [edwinb] [...] I'm not going to go as far as %default total, though, for the same reason I didn't in Idris 1: That is, while I think this is desirable (indeed, required) in a theorem prover, we're not quite ready for it yet in a programming language.
 * Generalize `auto` implicits to use custom tactics, a-la [this Agda proposal](https://github.com/agda/agda/issues/3423).
 * A facility to generalize Nat(like) optimization to arbitrary user datatypes, e.g. [Bi{p|n|z}](https://github.com/sbp/idris-bi/blob/master/src/Data/Bi.idr) to Integers, and [BizMod2](https://github.com/sbp/idris-bi/blob/master/src/Data/BizMod2.idr) to fixed-size machine words.
 * Ability to/documentation on proving totality.
