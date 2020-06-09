@@ -42,6 +42,7 @@ If you have a feature request, or a proposal, please describe it here (or make a
   + Having the REPL also be separate would be useful as well.
 * Getting rid of the C dependencies, and the requirement for a POSIX enviornment.
   + This would not only make working on Idris in Windows easier, it could make it much easier to implement say Idris in the browser, Idris on a phone operating system, or Idris .Net.
+* Get rid of need to use msys2 on Windows, instead the dependencies should all be the Windows versions of the dependencies (Chez, make, etc).
 * Have %default total be the default behaviour, and allow for the main method to be total for ongoing programs as well, maybe by allowing for a main with a parameter that takes in something like Fuel.
   + [edwinb] [...] I'm not going to go as far as %default total, though, for the same reason I didn't in Idris 1: That is, while I think this is desirable (indeed, required) in a theorem prover, we're not quite ready for it yet in a programming language.
 * Generalize `auto` implicits to use custom tactics, a-la [this Agda proposal](https://github.com/agda/agda/issues/3423).
