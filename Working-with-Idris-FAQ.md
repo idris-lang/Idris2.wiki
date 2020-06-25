@@ -16,6 +16,13 @@ Like this: `idris2 -p network`
 
 ## None of these worked! What do I do?
 
-Verify that you've compiled the libraries and installed them with `make all` 
+If you're lucky, the libraries are compiled but not installed. Try running `make install` to fix this.
+
+Otherwise you might have to bootstrap again. With
+
+```
+make bootstrap SCHEME=chez
+make install
+```
 
 You can check which libraries are installed the idris prefix. Usually `$(HOME)/.idris2/idris-0.2.0/` (`idris-0.2.0` might be different if you're working on a higher version)
