@@ -2,6 +2,16 @@
 
 Sometimes while working with the compiler you might encounter some weird errors. Here is a list for how to solve the most common ones while compiling the project.
 
+## How can I see logs of what the compiler is doing?
+
+Add `%logging n` where `n` is your log-level. For example
+
+```idris
+module TestFile
+
+%logging 5
+```
+
 ## How do I fix `Control.Delayed not found` ?
 
 Try invoking idris with `-p contrib`
