@@ -12,6 +12,8 @@ module TestFile
 %logging 5
 ```
 
+If you are in the repl you can type `:log n` to change the log level for the current session
+
 ## How do I fix `Control.Delayed not found` ?
 
 Try invoking idris with `-p contrib`
