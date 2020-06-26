@@ -1,6 +1,6 @@
 # Working with Idris FAQ
 
-Sometimes while working with the compiler you might encounter some weird errors. Here is a list for how to solve the most common ones while compiling the project.
+Sometimes while working with the compiler you might encounter some weird errors. Or sometimes you might wonder about how to do something specific. Here is a list of how to solve some of the most common problems.
 
 ## How can I see logs of what the compiler is doing?
 
