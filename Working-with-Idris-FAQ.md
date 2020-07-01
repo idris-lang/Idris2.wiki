@@ -15,7 +15,9 @@ make[1]: *** [prelude] Error 2
 make: *** [bootstrap-build] Error 2
 ```
 
-This tells you that the bootstrapping process cannot find `realpath`, for this you need `coreutils`, you can install it on mac OS with `brew install coreutils` or by using your local package manager to download either `realpath` or `coreutils`
+This tells you that the bootstrapping process cannot find `realpath`, for this you need `coreutils`, you can install it on mac OS with `brew install coreutils` or by using your local package manager to download either `realpath` or `coreutils`.
+
+More about how to install on the[INSTALL.md](https://github.com/idris-lang/Idris2/blob/master/INSTALL.md) tutorial.
 
 ## How can I see logs of what the compiler is doing?
 
