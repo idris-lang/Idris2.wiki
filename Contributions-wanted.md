@@ -30,6 +30,9 @@ The most important things needed at this stage, beyond work on the language core
     to lex!
 * An alternative, high performance, back end. OCaml seems worth a try. Or maybe [GRIN](https://grin-compiler.github.io/)
 * JS and Node back ends would be nice.
+* Support high-level concurrency mechanisms, e.g. `System.Concurrency.Channel`
+  - [ ] Port code from Chapter 15 of Test Driven Development with Idris and add as [tests](https://github.com/idris-lang/Idris2/tree/master/tests/typedd-book)
+  - [ ] Update [docs](https://idris2.readthedocs.io/en/latest/typedd/typedd.html#chapter-15)
 
 ## Feature requests
 
