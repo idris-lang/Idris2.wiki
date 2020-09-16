@@ -96,3 +96,4 @@ If you have a feature request, or a proposal, please describe it here (or make a
 * Support for "Go to definition" in the IDE mode
 * Mixfix operators
 * `Eff`
+* [Networking support](Networking-primitives)
