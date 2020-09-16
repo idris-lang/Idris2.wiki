@@ -8,3 +8,12 @@ Of course, the issue is Chez-specific which immediately begs several questions:
 * Can Idris2 provide networking primitives that can reasonably be consistent across backends?
 * If not, as I think is the case, what should we do?
 * Does it even make sense in 2020 to provide blocking networking primitives as basically everyone is moving towards [asynchronous I/O](https://libuv.org/)?
+
+# References
+
+* https://idris2.readthedocs.io/en/latest/ffi/ffi.html
+* https://github.com/cisco/ChezScheme/issues/265
+* https://github.com/becls/swish
+* https://github.com/evilbinary/scheme-lib — lots of dependencies OpenGL etc. etc.
+* https://github.com/cisco/ChezScheme/issues/64#issuecomment-223741857
+* https://github.com/cisco/ChezScheme/issues/71
