@@ -38,6 +38,7 @@ The most important things needed at this stage, beyond work on the language core
 
 If you have a feature request, or a proposal, please describe it here (or make a new page, if it's large). Since we don't have that many people working on Idris 2 at the moment (it's about half a full time person, plus various others in their spare time) there's no guarantee that anyone will be able to work on it, but perhaps someone will be inspired!
 
+* Suggest names in scope to cope with user-written typos. At the moment typing `Lt` instead of `LT` yields and "out of scope error". It would be nice to be presented with a list of identifiers in scope with a small edit distance to what we wrote.
 * Selective imports, i.e. ability to import only some things from a module by writing `import Foo (foo, Foo(..), interface FooLike)`
   + Specifically, we could [replicate what Purescript does](https://github.com/purescript/documentation/blob/master/language/Modules.md). Having `hiding` and `as` seems nifty too.
 * Much more modularity, so a lot of features can be split off as separate modules in separate projects.
