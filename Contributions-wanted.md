@@ -118,4 +118,4 @@ If you have a feature request, or a proposal, please describe it here (or make a
 * Mixfix operators
 * `Eff`
 * [Networking support](Networking-primitives)
-* [Proper **ECMAScript**-module and **TypeScript** interfacing](Idris2-Feature-Proposal:-TypeScript-and-ECMAScript-Interfacing)
+* [Proper **ECMAScript**-module and **TypeScript** interfacing](https://github.com/idris-lang/Idris2/wiki/Idris2-Feature-Proposal:-TypeScript-and-ECMAScript-Interfacing)
