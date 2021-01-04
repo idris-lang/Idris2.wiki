@@ -20,6 +20,8 @@ this task. I will be exploring this idea and try to figure out specifics etc.
     - [Small Standard Libraries](#small-standard-libraries)
     - [Strong FFI for calling JS functions in Idris](#strong-ffi-for-calling-js-functions-in-idris)
     - [Clear error handling](#clear-error-handling)
+    - [Look into fully supporting EcmaScript style `IdentifierName`](#look-into-fully-supporting-ecmascript-style-identifiername)
+      - [Excerpt from ecma262 11.6](#excerpt-from-ecma262-116)
 
 
 ## Disclaimers on Scope
@@ -138,3 +140,45 @@ possible to leverage the full power of TypeScript type checking inside Idris.
 
 Idris needs to be able to throw precise and useful errors resulting from interop
 issues.
+
+
+### Look into fully supporting EcmaScript style `IdentifierName`
+
+**NOTE:** *look out for `ResrvedWord` and related things*
+
+Would it be feasible to support the full range of ecma262 `IdentifierName`?
+
+- `U+0024` and `U+005f` anywhere in identifier
+  - allow for `$` and `_` to be used as common chars in identifiers
+- `U+200C` and `U+200D` anywhere after firs code point (`ZERO WIDTH NON-JOINER`, `ZERO WIDTH JOINER`)
+- look into using escape sequences in identifiers
+
+
+#### Excerpt from ecma262 11.6
+
+**NOTE:** *rewritten in Extended Backus-Naur Form*
+
+```EBNF
+IdentifierName =
+  | IdentifierStart
+  | IdentifierName, IdentifierPart ;
+
+IdentifierStart =
+  | UnicodeIDStart
+  | '$'
+  | '_'
+  | '\\' , UnicodeEscapeSequence ;
+  
+IdentifierPart =
+  | UnicodeIDContinue
+  | '$'
+  | '\\' UnicodeEscapeSequence
+  | <ZWNJ>
+  | <ZWJ> ;
+  
+UnicodeIDStart = 
+  ; (*any Unicode code point with Unicode property “ID_Start"*)
+  
+UnicodeIDContinue =
+  ; (*any Unicode code point with Unicode property “ID_Continue”*)
+```
