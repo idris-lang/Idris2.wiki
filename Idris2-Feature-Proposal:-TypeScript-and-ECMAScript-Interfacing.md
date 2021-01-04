@@ -6,6 +6,21 @@ accessibility of **Idris**. I only just started out with **Idris2** but by
 having snooped through its workings bit, it seems very possible to accomplish
 this task. I will be exploring this idea and try to figure out specifics etc.
 
+- [Idris2 Feature Proposal: TypeScript and ECMAScript Interfacing](#idris2-feature-proposal-typescript-and-ecmascript-interfacing)
+  - [Disclaimers on Scope](#disclaimers-on-scope)
+    - [My Focus is on NodeJS](#my-focus-is-on-nodejs)
+    - [This will target the **modern** Environment](#this-will-target-the-modern-environment)
+    - [**No** CommonJS modules](#no-commonjs-modules)
+    - [Integration of Idris code into a NodeJS project should be smooth](#integration-of-idris-code-into-a-nodejs-project-should-be-smooth)
+    - [Additional Notes](#additional-notes)
+  - [Some preliminary Outlines and Notes](#some-preliminary-outlines-and-notes)
+    - [Runtime loading of Idris source code](#runtime-loading-of-idris-source-code)
+    - [Output structure](#output-structure)
+    - [Build tools](#build-tools)
+    - [Small Standard Libraries](#small-standard-libraries)
+    - [Strong FFI for calling JS functions in Idris](#strong-ffi-for-calling-js-functions-in-idris)
+    - [Clear error handling](#clear-error-handling)
+
 
 ## Disclaimers on Scope
 
