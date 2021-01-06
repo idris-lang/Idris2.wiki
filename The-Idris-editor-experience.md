@@ -48,7 +48,7 @@ From a hole, generate a term that fits the type automatically. Allow to cycle th
 
 #### Skeleton definition
 
-From a type signature, generate a skeleton definition
+From a type signature, generate a skeleton definition. From an interface declaration, generate the list of required methods.
 
 #### Jump to next hole
 
