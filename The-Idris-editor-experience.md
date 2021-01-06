@@ -5,7 +5,7 @@ As a dependently typed language. the Idris compiler has access to a lot of infor
 | [Go to definition](#go-to-definition)           | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> |
 | [Case split](#case-split)                       | <li>[ ] </li> | <li>[x] </li> | <li>[ ] </li> | <li>[ ] </li> |
 | [Get type](#get-type)                           | <li>[ ] </li> | <li>[x] </li> | <li>[ ] </li> | <li>[ ] </li> |
-| [Get documentation](#get-documentation)         | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> | <li>[x] </li> |
+| [Get documentation](#get-documentation)         | <li>[ ] </li> | <li>[x] </li> | <li>[ ] </li> | <li>[x] </li> |
 | [Get definition](#get-definition)               | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> | <li>[x] </li> |
 | [Autocomplete](#autocomplete)                   | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> |
 | [Proof search](#proof-search)                   | <li>[ ] </li> | <li>[x] </li> | <li>[ ] </li> | <li>[ ] </li> |
@@ -16,6 +16,7 @@ As a dependently typed language. the Idris compiler has access to a lot of infor
 | [Search from signature](#Search-from-signature) | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> | <li>[x] </li> |
 | [Coloured code output](#coloured-code-output)   | <li>[ ] </li> | <li>[x] </li> | <li>[ ] </li> | <li>[x] </li> |
 | [A REPL](#repl)                                 | <li>[ ] </li> | <li>[x] </li> | <li>[ ] </li> | <li>[x] </li> |
+| [Generate definition](#generate-definition)     | <li>[ ] </li> | <li>[x] </li> | <li>[ ] </li> | <li>[ ] </li> |
 
 #### Go to definition
 
@@ -61,7 +62,7 @@ Avoid compiler errors while compiling code with multiple identical hole names, a
 
 Allow to show the history of previous compiler messages. This is particularly useful when comparing type signatures, effects of rewrites or types of holes.
 
-#### Search from type signature
+#### Search from signature
 
 Search through the imported modules and find all the functions that implement a given type signature.
 
@@ -72,3 +73,7 @@ Code shown by the compiler is optionally coloured to facilitate readability.
 #### REPL
 
 Read-Eval-Print-Loop, a prompt with which to interact with the current file.
+
+#### Generate definition
+
+Based on the type signature, if the function is trivial, generate its body. (Particularly useful when implementing simple helper functions).
