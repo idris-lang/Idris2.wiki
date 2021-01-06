@@ -14,6 +14,7 @@ As a dependently typed language. the Idris compiler has access to a lot of infor
 | [Suggest hole names](#suggest-hole-names)       | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> |
 | [Compiler history](#compiler-history)           | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> | <li>[x] </li> |
 | [Search from signature](#Search-from-signature) | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> | <li>[x] </li> |
+| [Coloured code output](#coloured-code-output)   | <li>[ ] </li> | <li>[x] </li> | <li>[ ] </li> | <li>[x] </li> |
 
 #### Go to definition
 
@@ -62,3 +63,7 @@ Allow to show the history of previous compiler messages. This is particularly us
 #### Search from type signature
 
 Search through the imported modules and find all the functions that implement a given type signature.
+
+#### Coloured code output
+
+Code shown by the compiler is optionally coloured to facilitate readability.
