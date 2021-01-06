@@ -3,19 +3,19 @@
 As a dependently typed language. the Idris compiler has access to a lot of information from the programs it typechecks. One use for this information is to streamline the development process by providing a user experience akin to a _discussion_ with the compiler rather than a fight. This page aims to list and record which features are supported by which editors as well as links to the tool to install the necessary plugins to use those editor features.
 
 | Features | [Idris-LSP](https://github.com/idris-community/idris2-lsp) | [idris2-vim](https://github.com/edwinb/idris2-vim)  | [idris2-mode](https://github.com/redfish64/idris2-mode) | [nvim-idris2](https://github.com/ShinKage/nvim-idris2/)
-| ------------------- |:-------------:| :-----:|:---:|:---:|
-| Go to definition      | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> |
-| Case split            | <li>[ ] </li> | <li>[x] </li> | <li>[ ] </li> | <li>[ ] </li> |
-| Get type              | <li>[ ] </li> | <li>[x] </li> | <li>[ ] </li> | <li>[ ] </li> |
-| Get documentation     | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> | <li>[x] </li> |
-| Get definition        | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> | <li>[x] </li> |
-| Autocomplete          | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> |
-| Proof search          | <li>[ ] </li> | <li>[x] </li> | <li>[ ] </li> | <li>[ ] </li> |
-| Skeleton definition   | <li>[ ] </li> | <li>[x] </li> | <li>[ ] </li> | <li>[ ] </li> |
-| Jump to next hole     | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> |
-| Suggest hole names    | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> |
-| Compiler history      | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> | <li>[x] </li> |
-| Search from signature | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> | <li>[x] </li> |
+| --- |:---:| :---:|:---:|:---:|
+| [Go to definition](#go-to-definition)           | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> |
+| [Case split](#case-split)                       | <li>[ ] </li> | <li>[x] </li> | <li>[ ] </li> | <li>[ ] </li> |
+| [Get type](#get-type)                           | <li>[ ] </li> | <li>[x] </li> | <li>[ ] </li> | <li>[ ] </li> |
+| [Get documentation](#get-documentation)         | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> | <li>[x] </li> |
+| [Get definition](#get-definition)               | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> | <li>[x] </li> |
+| [Autocomplete](#autocomplete)                   | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> |
+| [Proof search](#proof-search)                   | <li>[ ] </li> | <li>[x] </li> | <li>[ ] </li> | <li>[ ] </li> |
+| [Skeleton definition](#skeleton-definition)     | <li>[ ] </li> | <li>[x] </li> | <li>[ ] </li> | <li>[ ] </li> |
+| [Jump to next hole](#jump-to-next-hole)         | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> |
+| [Suggest hole names](#suggest-hole-names)       | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> |
+| [Compiler history](#compiler-history)           | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> | <li>[x] </li> |
+| [Search from signature](#Search-from-signature) | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> | <li>[x] </li> |
 
 #### Go to definition
 
