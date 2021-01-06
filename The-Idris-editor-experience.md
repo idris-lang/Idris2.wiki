@@ -15,6 +15,7 @@ As a dependently typed language. the Idris compiler has access to a lot of infor
 | [Compiler history](#compiler-history)           | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> | <li>[x] </li> |
 | [Search from signature](#Search-from-signature) | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> | <li>[x] </li> |
 | [Coloured code output](#coloured-code-output)   | <li>[ ] </li> | <li>[x] </li> | <li>[ ] </li> | <li>[x] </li> |
+| [A REPL](#repl)                                 | <li>[ ] </li> | <li>[x] </li> | <li>[ ] </li> | <li>[x] </li> |
 
 #### Go to definition
 
@@ -67,3 +68,7 @@ Search through the imported modules and find all the functions that implement a 
 #### Coloured code output
 
 Code shown by the compiler is optionally coloured to facilitate readability.
+
+#### REPL
+
+Read-Eval-Print-Loop, a prompt with which to interact with the current file.
