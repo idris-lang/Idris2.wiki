@@ -8,8 +8,8 @@ As a dependently typed language. the Idris compiler has access to a lot of infor
 | [Get documentation](#get-documentation)         | <li>[ ] </li> | <li>[x] </li> | <li>[ ] </li> | <li>[x] </li> |
 | [Get definition](#get-definition)               | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> | <li>[x] </li> |
 | [Autocomplete](#autocomplete)                   | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> |
-| [Proof search](#proof-search)                   | <li>[ ] </li> | <li>[x] </li> | <li>[ ] </li> | <li>[ ] </li> |
-| [Skeleton definition](#skeleton-definition)     | <li>[ ] </li> | <li>[x] </li> | <li>[ ] </li> | <li>[ ] </li> |
+| [Proof search](#proof-search)                   | <li>[ ] </li> | <li>[x] </li> | <li>[ ] </li> | <li>[x] </li> |
+| [Skeleton definition](#skeleton-definition)     | <li>[ ] </li> | <li>[x] </li> | <li>[ ] </li> | <li>[x] </li> |
 | [Jump to next hole](#jump-to-next-hole)         | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> |
 | [Suggest hole names](#suggest-hole-names)       | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> |
 | [Compiler history](#compiler-history)           | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> | <li>[x] </li> |
