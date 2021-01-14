@@ -2,7 +2,7 @@ As a dependently typed language. the Idris compiler has access to a lot of infor
 
 | Features | [Idris-LSP](https://github.com/idris-community/idris2-lsp) | [idris2-vim](https://github.com/edwinb/idris2-vim)  | [idris2-mode](https://github.com/redfish64/idris2-mode) | [nvim-idris2](https://github.com/ShinKage/nvim-idris2/)
 | --- |:---:| :---:|:---:|:---:|
-| [Go to definition](#go-to-definition)           | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> |
+| [Go to definition](#go-to-definition)           | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> | <li>[x] </li> |
 | [Case split](#case-split)                       | <li>[ ] </li> | <li>[x] </li> | <li>[ ] </li> | <li>[ ] </li> |
 | [Get type](#get-type)                           | <li>[ ] </li> | <li>[x] </li> | <li>[ ] </li> | <li>[ ] </li> |
 | [Get documentation](#get-documentation)         | <li>[ ] </li> | <li>[x] </li> | <li>[ ] </li> | <li>[x] </li> |
