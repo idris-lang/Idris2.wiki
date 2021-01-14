@@ -3,20 +3,20 @@ As a dependently typed language. the Idris compiler has access to a lot of infor
 | Features | [Idris-LSP](https://github.com/idris-community/idris2-lsp) | [idris2-vim](https://github.com/edwinb/idris2-vim)  | [idris2-mode](https://github.com/redfish64/idris2-mode) | [nvim-idris2](https://github.com/ShinKage/nvim-idris2/)
 | --- |:---:| :---:|:---:|:---:|
 | [Go to definition](#go-to-definition)           | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> | <li>[x] </li> |
-| [Case split](#case-split)                       | <li>[ ] </li> | <li>[x] </li> | <li>[ ] </li> | <li>[ ] </li> |
-| [Get type](#get-type)                           | <li>[ ] </li> | <li>[x] </li> | <li>[ ] </li> | <li>[ ] </li> |
+| [Case split](#case-split)                       | <li>[ ] </li> | <li>[x] </li> | <li>[ ] </li> | <li>[x] </li> |
+| [Get type](#get-type)                           | <li>[ ] </li> | <li>[x] </li> | <li>[ ] </li> | <li>[x] </li> |
 | [Get documentation](#get-documentation)         | <li>[ ] </li> | <li>[x] </li> | <li>[ ] </li> | <li>[x] </li> |
-| [Get definition](#get-definition)               | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> | <li>[x] </li> |
+| [Get definition](#get-definition)               | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> |
 | [Autocomplete](#autocomplete)                   | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> |
 | [Proof search](#proof-search)                   | <li>[ ] </li> | <li>[x] </li> | <li>[ ] </li> | <li>[x] </li> |
 | [Skeleton definition](#skeleton-definition)     | <li>[ ] </li> | <li>[x] </li> | <li>[ ] </li> | <li>[x] </li> |
 | [Jump to next hole](#jump-to-next-hole)         | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> |
 | [Suggest hole names](#suggest-hole-names)       | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> |
 | [Compiler history](#compiler-history)           | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> | <li>[x] </li> |
-| [Search from signature](#Search-from-signature) | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> | <li>[x] </li> |
+| [Search from signature](#Search-from-signature) | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> |
 | [Coloured code output](#coloured-code-output)   | <li>[ ] </li> | <li>[x] </li> | <li>[ ] </li> | <li>[x] </li> |
 | [A REPL](#repl)                                 | <li>[ ] </li> | <li>[x] </li> | <li>[ ] </li> | <li>[x] </li> |
-| [Generate definition](#generate-definition)     | <li>[ ] </li> | <li>[x] </li> | <li>[ ] </li> | <li>[ ] </li> |
+| [Generate definition](#generate-definition)     | <li>[ ] </li> | <li>[x] </li> | <li>[ ] </li> | <li>[x] </li> |
 
 #### Go to definition
 
