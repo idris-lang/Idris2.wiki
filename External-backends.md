@@ -1,0 +1,10 @@
+# External backends
+There are a number of backends that aren't part of the main Idris2 repository  
+
+- [Ziman Malfunction](https://github.com/ziman/idris2-mlf)
+- [Karroffel OCaml](https://github.com/karroffel/Idris2-Ocaml)
+- [Bamboo Dart](https://github.com/bamboo/idris2dart)
+- [Chrrasmussen Erlang](https://github.com/chrrasmussen/Idris2-Erlang)
+- [(Unfinished) Z-snails GRIN](https://github.com/Z-snails/Idris2-Grin)
+
+(Backend authors please add your own)
