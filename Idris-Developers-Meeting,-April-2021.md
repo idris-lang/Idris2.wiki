@@ -35,3 +35,4 @@ Some things you might choose to work on during the week (please add any you can 
 If you plan to attend, please list your name (and/or github username) below, so that we have a rough idea how many people to expect. We'll set up some kind of registration process shortly - the only purpose of that will be to send the location to registered participants. Please also consider adding your timezone, so that we can avoid scheduling too many things when people are asleep.
 
 * Edwin Brady, edwinb, UK: UTC +01:00
+* Joey Eremondi, JoeyEremondi, Vancouver: UTC -7:00 (likely a problematic time zone so don't schedule around me)
