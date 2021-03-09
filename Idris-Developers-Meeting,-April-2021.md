@@ -2,6 +2,10 @@
 
 Monday April 26th - Friday April 30th 2021
 
+## Aim
+
+To bring more people up to speed with more parts of the Idris 2 code base, and so gain momentum in developing all aspects of the project (compiler, libraries, tools, etc)
+
 ## Location
 
 Online. Starting point, The Idris Castle on [gather.town](https://gather.town/) - the exact link will be sent to registered participants.
@@ -17,6 +21,14 @@ To be decided, and largely improvised. We will meet on Monday morning (UK time) 
 ### Discussion
 
 * Libraries and packaging (Edwin Brady)
+* Q&A - Is there a project you'd like to work on, but don't know where to start? A bit of the Idris design you'd like to know more about? (Edwin Brady + any other volunteers)
+
+### Project ideas
+
+Some things you might choose to work on during the week (please add any you can think of):
+
+* Documentation generation (e.g. automatically generating HTML - we don't have any online documentation for the standard libraries yet in Idris 2!)
+* Editor modes and related support (semantic highlighting, support for VS Code, Atom, etc)
 
 ## Participants/Registration
 
