@@ -4,7 +4,7 @@ Monday April 26th - Friday April 30th 2021
 
 ## Location
 
-Online. Starting point, The Idris Castle on [gather.town](https://gather.town/) - the exact link will be posted later.
+Online. Starting point, The Idris Castle on [gather.town](https://gather.town/) - the exact link will be sent to registered participants.
 
 ## Format
 
@@ -18,8 +18,8 @@ To be decided, and largely improvised. We will meet on Monday morning (UK time) 
 
 * Libraries and packaging (Edwin Brady)
 
-## Participants
+## Participants/Registration
 
-If you plan to attend, please list your name (and/or github username) below, so that we have a rough idea how many people to expect.
+If you plan to attend, please list your name (and/or github username) below, so that we have a rough idea how many people to expect. We'll set up some kind of registration process shortly - the only purpose of that will be to send the location to registered participants.
 
 * Edwin Brady (edwinb)
