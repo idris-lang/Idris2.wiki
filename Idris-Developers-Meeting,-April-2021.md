@@ -34,6 +34,7 @@ Some things you might choose to work on during the week (please add any you can 
 * Improving user facing documentation in `docs/`
 * Cataloguing 'Advanced Idris2' tips & tricks
 * Separate compilation
+* Idris2 profiler and debugger
 
 ## Participants/Registration
 
@@ -63,3 +64,4 @@ If you plan to attend, please list your name (and/or github username) below, so 
 * Alex Dikelsky, AlexDikelsky, Iowa: UTC -06:00
 * Andor Penzes, andorp, London: UTC +01:00
 * Simon Génier, kolmogorov-fan-account, Montréal: UTC -05:00
+* Andre Videla, andrevidela, UK: UTC +01:00
