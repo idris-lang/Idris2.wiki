@@ -29,6 +29,7 @@ Some things you might choose to work on during the week (please add any you can 
 
 * Documentation generation (e.g. automatically generating HTML - we don't have any online documentation for the standard libraries yet in Idris 2!)
 * Editor modes and related support (semantic highlighting, support for VS Code, Atom, etc)
+* Improving user facing documentation in `docs/`
 
 ## Participants/Registration
 
