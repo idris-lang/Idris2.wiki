@@ -53,3 +53,4 @@ If you plan to attend, please list your name (and/or github username) below, so 
 * Kamil Shakirov, ska80, Bishkek: UTC +06:00 (please, don't schedule around me, not even sure if I can make it, but would still like to join when I can)
 * Christian Rasmussen, chrrasmussen, Norway: UTC +02:00
 * Alex Gryzlov, clayrat, Madrid: UTC +02:00
+* Timmy Jose, timmyjose, Bangalore: UTC +5:30
