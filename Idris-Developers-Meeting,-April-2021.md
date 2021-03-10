@@ -61,3 +61,4 @@ If you plan to attend, please list your name (and/or github username) below, so 
 * Alex Humphreys, alexhumphreys, Berlin: UTC +02:00
 * Alex Dikelsky, AlexDikelsky, Iowa: UTC -06:00
 * Andor Penzes, andorp, London: UTC +01:00
+* Simon Génier, kolmogorov-fan-account, Montréal: UTC -05:00
