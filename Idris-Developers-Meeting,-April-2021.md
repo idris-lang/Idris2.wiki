@@ -45,4 +45,4 @@ If you plan to attend, please list your name (and/or github username) below, so 
 * Donovan Crichton, donovancrichton, Canberra: UTC +11:00 (Don't schedule around me either)
 * Stefan Höck, stefan-hoeck, Zurich: UTC +02:00 (this is during school holidays of our children, but I'll try to show up)
 * Jan de Muijnck-Hughes, jfdm, UK: UTC +01:00
-* Denis Buzdalov, buzden, MoscowL UTC +03:00
+* Denis Buzdalov, buzden, Moscow: UTC +03:00
