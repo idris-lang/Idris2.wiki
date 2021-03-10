@@ -33,6 +33,7 @@ Some things you might choose to work on during the week (please add any you can 
 * Editor modes and related support (semantic highlighting, support for VS Code, Atom, etc)
 * Improving user facing documentation in `docs/`
 * Cataloguing 'Advanced Idris2' tips & tricks
+* Separate compilation
 
 ## Participants/Registration
 
