@@ -41,3 +41,4 @@ If you plan to attend, please list your name (and/or github username) below, so 
 * Michael Messer, michaelmesser, UTC -06:00
 * Ruslan Feizerahmanov, Russoul, Moscow: UTC +03:00
 * Fabián Heredia, fabianhjr, Mexico City: UTC-6 (Note: Daylight Savings Time +1 on April 4th)
+* Donovan Crichton, donovancrichton, Canberra: UTC +11:00 (I'll be effectively on UK time though so please don't schedule around this)
