@@ -57,3 +57,4 @@ If you plan to attend, please list your name (and/or github username) below, so 
 * Johann Rudloff, cypheon, Berlin: UTC +02:00
 * Guillaume Andrieu, glmxndr, France: UTC +02:00
 * Jonathan Chan, ionathanch, Vancouver: UTC -7:00
+* Mateusz Sobieszek, m5zs7k, PL: UTC +01:00
