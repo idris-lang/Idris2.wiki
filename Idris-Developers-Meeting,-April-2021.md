@@ -17,6 +17,7 @@ To be decided, and largely improvised. We will meet on Monday morning (UK time) 
 ### Talks
 
 * A quick tour of the Idris 2 code base (Edwin Brady)
+* Programming using runtime irrelevant structures (Guillaume Allais)
 
 ### Discussion
 
@@ -30,6 +31,7 @@ Some things you might choose to work on during the week (please add any you can 
 * Documentation generation (e.g. automatically generating HTML - we don't have any online documentation for the standard libraries yet in Idris 2!)
 * Editor modes and related support (semantic highlighting, support for VS Code, Atom, etc)
 * Improving user facing documentation in `docs/`
+* Cataloguing 'Advanced Idris2' tips & tricks
 
 ## Participants/Registration
 
@@ -46,3 +48,4 @@ If you plan to attend, please list your name (and/or github username) below, so 
 * Stefan Höck, stefan-hoeck, Zurich: UTC +02:00 (this is during school holidays of our children, but I'll try to show up)
 * Jan de Muijnck-Hughes, jfdm, UK: UTC +01:00
 * Denis Buzdalov, buzden, Moscow: UTC +03:00
+* Guillaume Allais, gallais, UK: UTC +01:00
