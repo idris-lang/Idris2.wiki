@@ -39,3 +39,4 @@ If you plan to attend, please list your name (and/or github username) below, so 
 * Ohad Kammar, ohad, UK: UTC +01:00
 * Conor Mc Bride, pigworker, UK: UTC +01:00
 * Michael Messer, michaelmesser, UTC -06:00
+* Ruslan Feizerahmanov, Russoul, Moscow: UTC +03:00
