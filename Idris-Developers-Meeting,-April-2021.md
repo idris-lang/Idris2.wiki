@@ -49,3 +49,4 @@ If you plan to attend, please list your name (and/or github username) below, so 
 * Jan de Muijnck-Hughes, jfdm, UK: UTC +01:00
 * Denis Buzdalov, buzden, Moscow: UTC +03:00
 * Guillaume Allais, gallais, UK: UTC +01:00
+* Kamil Shakirov, ska80, Bishkek: UTC +06:00 (Please, don't schedule around me, not even sure if I can make it, but would still like to join when I can.)
