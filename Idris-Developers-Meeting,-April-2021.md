@@ -43,3 +43,4 @@ If you plan to attend, please list your name (and/or github username) below, so 
 * Fabián Heredia, fabianhjr, Mexico City: UTC-6 (Note: Daylight Savings Time +1 on April 4th)
 * Donovan Crichton, donovancrichton, Canberra: UTC +11:00 (Don't schedule around me either)
 * Stefan Höck, stefan-hoeck, Zurich: UTC +02:00 (this is during school holidays of our children, but I'll try to show up)
+* Jan de Muijnck-Hughes, jfdm, UK: UTC +01:00
