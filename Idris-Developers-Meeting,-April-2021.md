@@ -38,3 +38,4 @@ If you plan to attend, please list your name (and/or github username) below, so 
 * Joey Eremondi, JoeyEremondi, Vancouver: UTC -7:00 (likely a problematic time zone so don't schedule around me)
 * Ohad Kammar, ohad, UK: UTC +01:00
 * Conor Mc Bride, pigworker, UK: UTC +01:00
+* Michael Messer, michaelmesser, UTC -06:00
