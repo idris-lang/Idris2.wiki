@@ -54,3 +54,4 @@ If you plan to attend, please list your name (and/or github username) below, so 
 * Christian Rasmussen, chrrasmussen, Norway: UTC +02:00
 * Alex Gryzlov, clayrat, Madrid: UTC +02:00
 * Timmy Jose, timmyjose, Bangalore: UTC +05:30
+* Johann Rudloff, cypheon, Berlin: UTC +02:00
