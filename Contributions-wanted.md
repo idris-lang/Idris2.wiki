@@ -10,7 +10,7 @@ The most important things needed at this stage, beyond work on the language core
 * Generating HTML documentation from documentation strings (and possibly other
   formations)
 * A better REPL, including:
-  - `it` and `:let`
+  - `:let`
   - readline and tab completion
   - `:search` and `:apropos`
   - help commands
@@ -29,7 +29,6 @@ The most important things needed at this stage, beyond work on the language core
   - In particular, large sections commented out with {- -} can take a while
     to lex!
 * An alternative, high performance, back end. OCaml seems worth a try. Or maybe [GRIN](https://grin-compiler.github.io/)
-* JS and Node back ends would be nice.
 * Support high-level concurrency mechanisms, e.g. `System.Concurrency.Channel`
   - [ ] Port code from Chapter 15 of Test Driven Development with Idris and add as [tests](https://github.com/idris-lang/Idris2/tree/master/tests/typedd-book)
   - [ ] Update [docs](https://idris2.readthedocs.io/en/latest/typedd/typedd.html#chapter-15)
