@@ -71,3 +71,4 @@ If you plan to attend, please list your name (and/or github username) below, so 
 * Jesse Abadilla, nothingnesses, UK: UTC +01:00
 * Janus Troelsen, ysangkok, CDT: UTC -5:00
 * Pavel Turyanskiy, cmcma20, Novosibirsk: UTC +07:00
+* Philippa Cowderoy, flippac, UK: UTC +01:00
