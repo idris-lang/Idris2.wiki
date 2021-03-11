@@ -67,3 +67,4 @@ If you plan to attend, please list your name (and/or github username) below, so 
 * Andre Videla, andrevidela, UK: UTC +01:00
 * Mathew Polzin, mattpolzin, PST: UTC -08:00
 * Tesla Zhang, ice1000, China: UTC +08:00
+* Thomas Hansen, CodingCellist, EU: UTC +02:00
