@@ -19,6 +19,7 @@ To be decided, and largely improvised. We will meet on Monday morning (UK time) 
 * A quick tour of the Idris 2 code base (Edwin Brady)
 * Programming using runtime irrelevant structures (Guillaume Allais)
 * Equational reasoning and rewriting (Ohad Kammar)
+* Telescopic constraint trees (Philippa Cowderoy)
 
 ### Discussion
 
