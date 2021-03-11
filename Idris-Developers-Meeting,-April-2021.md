@@ -66,3 +66,4 @@ If you plan to attend, please list your name (and/or github username) below, so 
 * Simon Génier, kolmogorov-fan-account, Montréal: UTC -05:00
 * Andre Videla, andrevidela, UK: UTC +01:00
 * Mathew Polzin, mattpolzin, PST: UTC -08:00
+* Tesla Zhang, ice1000, China: UTC +08:00
