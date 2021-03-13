@@ -75,3 +75,4 @@ If you plan to attend, please list your name (and/or github username) below, so 
 * Philippa Cowderoy, flippac, UK: UTC +01:00
 * Adam Harries, AdamHarries, UK: UTC +01:00
 * Ranko Sredojevic, radoye, PST: UTC -08:00
+* Giuseppe Lomurno, ShinKage, Italy: UTC +02:00
