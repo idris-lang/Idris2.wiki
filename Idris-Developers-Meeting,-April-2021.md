@@ -76,3 +76,4 @@ If you plan to attend, please list your name (and/or github username) below, so 
 * Adam Harries, AdamHarries, UK: UTC +01:00
 * Ranko Sredojevic, radoye, PST: UTC -08:00
 * Giuseppe Lomurno, ShinKage, Italy: UTC +02:00
+* Aaron Lebahn, alebahn, CDT: UTC -05:00
