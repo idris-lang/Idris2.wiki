@@ -78,3 +78,4 @@ If you plan to attend, please list your name (and/or github username) below, so 
 * Giuseppe Lomurno, ShinKage, Italy: UTC +02:00
 * Aaron Lebahn, alebahn, CDT: UTC -05:00
 * Matus Tejiscak, ziman, CEST: UTC +02:00
+* Jake Elituv, jakeelituv, Montréal: UTC -04:00
