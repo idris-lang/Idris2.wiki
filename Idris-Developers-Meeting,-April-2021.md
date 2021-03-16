@@ -80,3 +80,4 @@ If you plan to attend, please list your name (and/or github username) below, so 
 * Matus Tejiscak, ziman, CEST: UTC +02:00
 * Jake Elituv, jakeelituv, Montréal: UTC -04:00
 * Jeffrey Young, doyougnu, PST: UTC -08:00
+* Nicolas Biri, berewt, EU: UTC +02:00
