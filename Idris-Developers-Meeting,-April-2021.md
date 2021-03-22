@@ -38,6 +38,7 @@ Some things you might choose to work on during the week (please add any you can 
 * Idris2 profiler and debugger
 * Universe level checking/constraint-solver
 * Missing IDE-mode commands (anything that's `todoCmd` in [REPL.idr](https://github.com/idris-lang/Idris2/blob/master/src/Idris/IDEMode/REPL.idr))
+* Improve the test suite to automatically detect fixed issues
 
 ## Participants/Registration
 
