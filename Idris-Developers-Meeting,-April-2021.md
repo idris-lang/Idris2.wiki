@@ -86,3 +86,4 @@ If you plan to attend, please list your name (and/or github username) below, so 
 * Nicolas Biri, berewt, EU: UTC +02:00
 * John Mager, claymager, EDT: UTC -04:00
 * Vladimir Marko, VladimirMarko, CH: UTC +01:00
+* Yuan Ji, jiwhiz, Edmonton, UTC -6:00
