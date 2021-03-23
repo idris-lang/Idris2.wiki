@@ -9,5 +9,6 @@ There are a number of backends that aren't part of the main Idris2 repository
 - [(Unfinished) Z-snails GRIN](https://github.com/Z-snails/Idris2-Grin)
 - [(Unfinished) mmhelloworld JVM](https://github.com/mmhelloworld/Idris2-boot)
 - [(Unfinished) cypheon LLVM](https://git.sr.ht/~cypheon/rapid)
+- [(Pre-alpha) Ext-STG backend](https://github.com/andorp/IdrisExtSTGCodegen)
 
 (Backend authors please add your own)
