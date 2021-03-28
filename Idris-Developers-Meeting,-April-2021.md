@@ -88,3 +88,4 @@ If you plan to attend, please list your name (and/or github username) below, so 
 * Vladimir Marko, VladimirMarko, CH: UTC +01:00
 * Yuan Ji, jiwhiz, Edmonton, UTC -6:00
 * Jose A Ortega, jaor, UK: UTC +01:00
+* Amadeusine, amadeusine,
