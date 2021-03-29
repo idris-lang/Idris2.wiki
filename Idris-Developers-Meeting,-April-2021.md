@@ -90,3 +90,4 @@ If you plan to attend, please list your name (and/or github username) below, so 
 * Jose A Ortega, jaor, UK: UTC +01:00
 * Amadeusine, amadeusine,
 * Andreas Rasmusson, ara4711, CEST: UTC +2:00
+* Andrés Rodríguez, mixedCase, UTC -03:00
