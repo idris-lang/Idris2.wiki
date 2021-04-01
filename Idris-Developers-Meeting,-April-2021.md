@@ -91,3 +91,4 @@ If you plan to attend, please list your name (and/or github username) below, so 
 * Amadeusine, amadeusine,
 * Andreas Rasmusson, ara4711, CEST: UTC +2:00
 * Andrés Rodríguez, mixedCase, UTC -03:00
+* onai (several attendees), UTC -07:00
