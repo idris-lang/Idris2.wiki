@@ -9,6 +9,7 @@ To bring more people up to speed with more parts of the Idris 2 code base, and s
 ## Location
 
 Online. Starting point, The Idris Castle on [gather.town](https://gather.town/) - the exact link will be sent to registered participants.
+You can register via [EventBrite](https://www.eventbrite.co.uk/e/idris-developers-meeting-april-2021-tickets-149409338353).
 
 ## Format
 
@@ -42,7 +43,7 @@ Some things you might choose to work on during the week (please add any you can 
 
 ## Participants/Registration
 
-If you plan to attend, please list your name (and/or github username) below, so that we have a rough idea how many people to expect. We'll set up some kind of registration process shortly - the only purpose of that will be to send the location to registered participants. Please also consider adding your timezone, so that we can avoid scheduling too many things when people are asleep.
+If you plan to attend, please list your name (and/or github username) below, so that we have a rough idea how many people to expect. You can register [here, via EventBrite](https://www.eventbrite.co.uk/e/idris-developers-meeting-april-2021-tickets-149409338353) - registration is free, and the only purpose of that will be to send the location to registered participants. Please also consider adding your timezone, so that we can avoid scheduling too many things when people are asleep.
 
 * Edwin Brady, edwinb, UK: UTC +01:00
 * Joey Eremondi, JoeyEremondi, Vancouver: UTC -7:00 (likely a problematic time zone so don't schedule around me)
