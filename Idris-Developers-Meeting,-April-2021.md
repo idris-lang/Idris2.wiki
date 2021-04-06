@@ -13,7 +13,7 @@ You can register via [EventBrite](https://www.eventbrite.co.uk/e/idris-developer
 
 ## Format
 
-To be decided, and largely improvised. We will meet on Monday morning (UK time) for an introductory session, and form breakout groups. There will be talks, discussions, coding sessions and time for socialising in the Idris Castle. The programme will evolve and be updated here. If you want to give a talk or propose a discussion topic, please add it below.
+To be decided, and largely improvised. We will meet on Monday morning (10am UK time, which will be 0900 UTC) for an introductory session, and form breakout groups. There will be talks, discussions, coding sessions and time for socialising in the Idris Castle. The programme will evolve and be updated here. If you want to give a talk or propose a discussion topic, please add it below.
 
 ### Talks
 
@@ -34,6 +34,7 @@ Some things you might choose to work on during the week (please add any you can 
 
 * Documentation generation (e.g. automatically generating HTML - we don't have any online documentation for the standard libraries yet in Idris 2!)
 * Editor modes and related support (semantic highlighting, support for VS Code, Atom, etc)
+* Implementing a separate REPL, with command history, tab completion, etc
 * Improving user facing documentation in `docs/`
 * Cataloguing 'Advanced Idris2' tips & tricks
 * Separate compilation
@@ -41,10 +42,11 @@ Some things you might choose to work on during the week (please add any you can 
 * Universe level checking/constraint-solver
 * Missing IDE-mode commands (anything that's `todoCmd` in [REPL.idr](https://github.com/idris-lang/Idris2/blob/master/src/Idris/IDEMode/REPL.idr))
 * Improve the test suite to automatically detect fixed issues
+* Fixing existing issues
 
 ## Participants/Registration
 
-If you plan to attend, please list your name (and/or github username) below, so that we have a rough idea how many people to expect. You can register [here, via EventBrite](https://www.eventbrite.co.uk/e/idris-developers-meeting-april-2021-tickets-149409338353) - registration is free, and the only purpose of that will be to send the location to registered participants. Please also consider adding your timezone, so that we can avoid scheduling too many things when people are asleep.
+If you plan to attend, please list your name (and/or github username) below, so that we have a rough idea how many people to expect. You can register [here, via EventBrite](https://www.eventbrite.co.uk/e/idris-developers-meeting-april-2021-tickets-149409338353) - registration is free, and the only purpose of that will be to send the location to registered participants. Please also consider adding your timezone, so that we can avoid scheduling too many things when people are asleep. Participants are reminded that we expect the [Idris Community Standards](https://www.idris-lang.org/pages/community-standards.html) to be upheld throughout.
 
 * Edwin Brady, edwinb, UK: UTC +01:00
 * Joey Eremondi, JoeyEremondi, Vancouver: UTC -7:00 (likely a problematic time zone so don't schedule around me)
