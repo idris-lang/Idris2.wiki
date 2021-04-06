@@ -98,3 +98,4 @@ If you plan to attend, please list your name (and/or github username) below, so 
 * Michiel Derveeuw, mderveeuw, CEST: UTC +02:00
 * Fredrik Nordvall Forsberg, FredrikNordvallForsberg, UK: UTC +01:00
 * Dejan Milicic, DejanMilicic, CEST: UTC +02:00
+* Jens Petersen, juhp, SG: UTC +08:00
