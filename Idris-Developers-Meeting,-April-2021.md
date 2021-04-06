@@ -94,3 +94,4 @@ If you plan to attend, please list your name (and/or github username) below, so 
 * Andrés Rodríguez, mixedCase, UTC -03:00
 * onai (several attendees), UTC -07:00
 * Rodrigo B. de Oliveira, bamboo, UTC -03:00
+* Michiel Derveeuw, mderveeuw, CEST: UTC +02:00
