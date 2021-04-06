@@ -97,3 +97,4 @@ If you plan to attend, please list your name (and/or github username) below, so 
 * Rodrigo B. de Oliveira, bamboo, UTC -03:00
 * Michiel Derveeuw, mderveeuw, CEST: UTC +02:00
 * Fredrik Nordvall Forsberg, FredrikNordvallForsberg, UK: UTC +01:00
+* Dejan Milicic, DejanMilicic, CEST: UTC +02:00
