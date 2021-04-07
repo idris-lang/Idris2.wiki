@@ -22,6 +22,7 @@ To be decided, and largely improvised. We will meet on Monday morning (10am UK t
 * Equational reasoning and rewriting (Ohad Kammar)
 * Telescopic constraint trees (Philippa Cowderoy)
 * Projects in Idris: writing Dhall bindings (Alex Humphreys)
+* Proof-carrying Refactorings: Sound Refactoring for Haskell via Dependent Types (Chris Brown)
 
 ### Discussion
 
