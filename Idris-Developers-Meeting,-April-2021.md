@@ -102,4 +102,4 @@ If you plan to attend, please list your name (and/or github username) below, so 
 * Fredrik Nordvall Forsberg, FredrikNordvallForsberg, UK: UTC +01:00
 * Dejan Milicic, DejanMilicic, CEST: UTC +02:00
 * Jens Petersen, juhp, SG: UTC +08:00
-* Chris Brown, St Andrews: UTC +01:00
+* Chris Brown, chrisb, St Andrews: UTC +01:00
