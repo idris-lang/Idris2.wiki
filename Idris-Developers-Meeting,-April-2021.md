@@ -108,3 +108,4 @@ If you plan to attend, please list your name (and/or github username) below, so 
 * Paul Hendry, polendri, Ottawa: UTC -04:00
 * Nick Camillone, camillone, USA(TX): UTC -5:00
 * Uma Zalakain, umazalakain, UK: UTC +01:00
+* Dávid Kosztka, Nonius, CEST: UTC +02:00
