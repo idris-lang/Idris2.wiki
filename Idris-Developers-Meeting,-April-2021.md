@@ -107,3 +107,4 @@ If you plan to attend, please list your name (and/or github username) below, so 
 * Chris Brown, chrisb, St Andrews: UTC +01:00
 * Paul Hendry, polendri, Ottawa: UTC -04:00
 * Nick Camillone, camillone, USA(TX): UTC -5:00
+* Uma Zalakain, umazalakain, UK: UTC +01:00
