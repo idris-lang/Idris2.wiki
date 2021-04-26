@@ -20,9 +20,9 @@ To be decided, and largely improvised. We will meet on Monday morning (10am UK t
 * A quick tour of the Idris 2 code base (Edwin Brady) (Monday 1AM UTC+1)
 * How to use OBS for broadcasting and recording your presentations (Andre Videla) (Monday 2PM UTC+1)
 * Programming using runtime irrelevant structures (Guillaume Allais)
-* Equational reasoning and rewriting (Ohad Kammar)
+* Equational reasoning and rewriting (Ohad Kammar) (Wednesday 10AM UTC+1)
 * Telescopic constraint trees (Philippa Cowderoy)
-* Projects in Idris: Writing a Dhall implementation (Alex Humphreys) (Wednesday 11am UTC+1)
+* Projects in Idris: Writing a Dhall implementation (Alex Humphreys) (Wednesday 11AM UTC+1)
 * Proof-Carrying Refactorings: Sound Refactoring for Haskell via Dependent Types (Chris Brown)
 
 ### Discussion
