@@ -22,7 +22,7 @@ To be decided, and largely improvised. We will meet on Monday morning (10am UK t
 * Programming using runtime irrelevant structures (Guillaume Allais)
 * Equational reasoning and rewriting (Ohad Kammar)
 * Telescopic constraint trees (Philippa Cowderoy)
-* Projects in Idris: Writing a Dhall implementation (Alex Humphreys)
+* Projects in Idris: Writing a Dhall implementation (Alex Humphreys) (Wednesday 11am UTC+1)
 * Proof-Carrying Refactorings: Sound Refactoring for Haskell via Dependent Types (Chris Brown)
 
 ### Discussion
