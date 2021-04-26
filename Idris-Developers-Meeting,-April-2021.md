@@ -17,7 +17,8 @@ To be decided, and largely improvised. We will meet on Monday morning (10am UK t
 
 ### Talks
 
-* A quick tour of the Idris 2 code base (Edwin Brady)
+* A quick tour of the Idris 2 code base (Edwin Brady) (Monday 1AM UTC+1)
+* How to use OBS for broadcasting and recording your presentations (Andre Videla) (Monday 2PM UTC+1)
 * Programming using runtime irrelevant structures (Guillaume Allais)
 * Equational reasoning and rewriting (Ohad Kammar)
 * Telescopic constraint trees (Philippa Cowderoy)
