@@ -120,14 +120,14 @@ If you have a feature request, or a proposal, please describe it here (or make a
 * [Proper **ECMAScript**-module and **TypeScript** interfacing](https://github.com/idris-lang/Idris2/wiki/Idris2-Feature-Proposal:-TypeScript-and-ECMAScript-Interfacing)
 * Allow multiple source locations per `fc`, since desugaring sometimes combines different parts of the source into one entity.
 
-For example, we can now define multiple definitions in one declarations:
-```idris
-def1, def2, def3 : Type
-```
-and that desugars into 3 declarations:
-```idris
-def1 : Type
-def2 : Type
-def3 : Type
-```
-Maybe we should have the fc for each of them be [{start: (1,i), end: (1, i+4)}, {start: (1, 18), end: (1, 22)}]
+  For example, we can now define multiple definitions in one declarations:
+  ```idris
+  def1, def2, def3 : Type
+  ```
+  and that desugars into 3 declarations:
+  ```idris
+  def1 : Type
+  def2 : Type
+  def3 : Type
+  ```
+  Maybe we should have the fc for each of them be [{start: (1,i), end: (1, i+4)}, {start: (1, 18), end: (1, 22)}]
