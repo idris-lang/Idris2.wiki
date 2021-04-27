@@ -131,3 +131,4 @@ If you have a feature request, or a proposal, please describe it here (or make a
   def3 : Type
   ```
   Maybe we should have the fc for each of them be [{start: (1,i), end: (1, i+4)}, {start: (1, 18), end: (1, 22)}]
+* Add multiplicity polymorphism, without resorting to subtyping
