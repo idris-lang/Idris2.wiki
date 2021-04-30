@@ -56,6 +56,7 @@ Tell us what you did during the week (Friday 3PM UTC+1).  Add your name here if 
 * Giuseppe Lomurno (ShinKage) - demo of the Idris2-LSP project
 * Matus Tejiscak (ziman) - separate code generation
 * John Mager (claymager) - demo of `idris2-pkgs` and request for packages
+* Guillaume Allais (gallais) - demo of semantic highlighting
 
 ## Participants/Registration
 
