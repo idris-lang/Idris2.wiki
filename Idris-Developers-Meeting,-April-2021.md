@@ -50,7 +50,7 @@ Some things you might choose to work on during the week (please add any you can 
 
 Tell us what you did during the week (Friday 3PM UTC+1).  Add your name here if you have something you want to show, any time before the start.
 
-* ...
+* Matt Polzin - _Very_ preliminary Case Tree optimization work.
 
 ## Participants/Registration
 
