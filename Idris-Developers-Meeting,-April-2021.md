@@ -52,6 +52,7 @@ Tell us what you did during the week (Friday 3PM UTC+1).  Add your name here if 
 
 * Alex Humphreys - demo the [Dhall implementation](https://github.com/alexhumphreys/idrall).
 * Matt Polzin - _Very_ preliminary Case Tree optimization work.
+* Johann Rudloff - HTML Documentation: Demo and next steps
 
 ## Participants/Registration
 
