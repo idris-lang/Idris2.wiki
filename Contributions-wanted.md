@@ -134,3 +134,4 @@ If you have a feature request, or a proposal, please describe it here (or make a
 
   Another such example are lists: `[ x1 , x2, x3 ]` desugars into `x1 :: x2 :: x3 :: Nil` so the `Nil` should get the FC of the opening _and_ closing brackets. 
 * Add multiplicity polymorphism, without resorting to subtyping
+* Prove the compiler correct, assuming that the theory behind Idris is consistent.  Obviously a longshot.
