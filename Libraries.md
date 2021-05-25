@@ -1,0 +1,43 @@
+## Other listings maintained elsewhere
+- [idris-community](https://github.com/idris-community)
+- [Idris2-pkgs](https://github.com/claymager/idris2-pkgs)
+
+Here are some third-party libraries for Idris2:
+
+### Pretty Printers
+| Package              |  Description                                              | Repository    | 
+| -------------------- | --------------------------------------------------------- | ------------- |
+| pretty-show   | Port of Haskell's pretty-show library                     | [stefan-hoeck/idris2-pretty-show](https://github.com/stefan-hoeck/idris2-pretty-show) |
+
+### Data
+
+| Package              | Description                                         | Repository    |
+| -------------------- | --------------------------------------------------- | ------------- |
+| comonad       | Comonads in Idris2 | [stefan-hoeck/idris2-comonad](https://github.com/stefan-hoeck/idris2-comonad) |
+| sop           | Generic representation of data types as sums of products | [stefan-hoeck/idris2-sop](https://github.com/stefan-hoeck/idris2-sop) |
+| json          | (Automatically derivable) JSON marshallers for Idris2 | [stefan-hoeck/idris2-json](https://github.com/stefan-hoeck/idris2-json) |
+
+### Testing
+
+| Package    | Description                   | Repository |
+| ---------- | ----------------------------- | ---------- |
+| hedgehog | A property based testing library with integrated shrinking | [stefan-hoeck/idris2-hedgehog](https://github.com/stefan-hoeck/idris2-hedgehog) |
+
+### JavaScript
+
+| Package | Description | Repository |
+| ------- | ----------- | ---------- |
+| dom    | Extensive DOM and Web bindings for Idris2 | [stefan-hoeck/idris2-dom](https://github.com/stefan-hoeck/idris2-dom) |
+| webidl | WebIDL parser and Idris2 code-generator | [stefan-hoeck/idris2-webidl](https://github.com/stefan-hoeck/idris2-webidl) |
+
+### Elaborator Reflection
+
+| Package | Description | Repository |
+| ------- | ----------- | ---------- |
+| elab-util | Tutorials and utilities for Idris2's new elaborator reflection | [stefan-hoeck/idris2-elab-util](https://github.com/stefan-hoeck/idris2-elab-util) |
+
+### Misc.
+
+| Package | Description | Repository |
+| ------- | ----------- | ---------- |
+| experimental | Experimenting with recent additions to the compiler | [stefan-hoeck/idris2-experimental](https://github.com/stefan-hoeck/idris2-experimental) |
