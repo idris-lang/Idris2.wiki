@@ -23,6 +23,7 @@ Here are some third-party libraries for Idris2:
 | Package    | Description                   | Repository |
 | ---------- | ----------------------------- | ---------- |
 | hedgehog | A property based testing library with integrated shrinking | [stefan-hoeck/idris2-hedgehog](https://github.com/stefan-hoeck/idris2-hedgehog) |
+| replica | A golden value based testing executable | [berewt/replica](https://github.com/berewt/replica)
 
 ### JavaScript
 
