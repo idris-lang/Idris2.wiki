@@ -16,6 +16,7 @@ Here are some third-party libraries for Idris2:
 | comonad       | Comonads in Idris2 | [stefan-hoeck/idris2-comonad](https://github.com/stefan-hoeck/idris2-comonad) |
 | sop           | Generic representation of data types as sums of products | [stefan-hoeck/idris2-sop](https://github.com/stefan-hoeck/idris2-sop) |
 | json          | (Automatically derivable) JSON marshallers for Idris2 | [stefan-hoeck/idris2-json](https://github.com/stefan-hoeck/idris2-json) |
+| fvect | Fin-based Vect type | [mattpolzin/idris-fvect](https://github.com/mattpolzin/idris-fvect) |
 
 ### Testing
 
@@ -36,8 +37,15 @@ Here are some third-party libraries for Idris2:
 | ------- | ----------- | ---------- |
 | elab-util | Tutorials and utilities for Idris2's new elaborator reflection | [stefan-hoeck/idris2-elab-util](https://github.com/stefan-hoeck/idris2-elab-util) |
 
+### Persistence
+
+| Package | Description | Repository |
+| ------- | ----------- | ---------- |
+| pg | Partial Postgres bindings | [mattpolzin/pg-idris](https://github.com/mattpolzin/pg-idris) |
+
 ### Misc.
 
 | Package | Description | Repository |
 | ------- | ----------- | ---------- |
 | experimental | Experimenting with recent additions to the compiler | [stefan-hoeck/idris2-experimental](https://github.com/stefan-hoeck/idris2-experimental) |
+| ncurses | Partial NCurses bindings | [mattpolzin/ncurses-idris](https://github.com/mattpolzin/ncurses-idris) |
