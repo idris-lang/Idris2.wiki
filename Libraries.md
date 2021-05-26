@@ -44,6 +44,11 @@ Here are some third-party libraries for Idris2:
 | ------- | ----------- | ---------- |
 | pg | Partial Postgres bindings | [mattpolzin/pg-idris](https://github.com/mattpolzin/pg-idris) |
 
+### Effect Systems
+| Package | Description | Repository |
+| ------- | ----------- | ---------- |
+| effect | Fused algebraic effects | [russoul/idris2-effect](https://github.com/Russoul/Idris2-Effect) |
+
 ### Misc.
 
 | Package | Description | Repository |
