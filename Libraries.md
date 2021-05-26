@@ -17,6 +17,7 @@ Here are some third-party libraries for Idris2:
 | sop           | Generic representation of data types as sums of products | [stefan-hoeck/idris2-sop](https://github.com/stefan-hoeck/idris2-sop) |
 | json          | (Automatically derivable) JSON marshallers for Idris2 | [stefan-hoeck/idris2-json](https://github.com/stefan-hoeck/idris2-json) |
 | fvect | Fin-based Vect type | [mattpolzin/idris-fvect](https://github.com/mattpolzin/idris-fvect) |
+| dhall          | Dhall implementation for Idris2 | [alexhumphreys/idrall](https://github.com/alexhumphreys/idrall) |
 
 ### Testing
 
