@@ -1,6 +1,6 @@
 As a dependently typed language. the Idris compiler has access to a lot of information from the programs it typechecks. One use for this information is to streamline the development process by providing a user experience akin to a _discussion_ with the compiler rather than a fight. This page aims to list and record which features are supported by which editors as well as links to the tool to install the necessary plugins to use those editor features.
 
-| Features | [Idris-LSP](https://github.com/idris-community/idris2-lsp) | [idris2-vim](https://github.com/edwinb/idris2-vim)  | [idris2-mode](https://github.com/redfish64/idris2-mode) | [nvim-idris2](https://github.com/ShinKage/nvim-idris2/)
+| Features | [Idris2-LSP](https://github.com/idris-community/idris2-lsp) | [idris2-vim](https://github.com/edwinb/idris2-vim)  | [idris2-mode](https://github.com/redfish64/idris2-mode) | [nvim-idris2](https://github.com/ShinKage/nvim-idris2/)
 | --- |:---:| :---:|:---:|:---:|
 | [Go to definition](#go-to-definition)           | <li>[x] </li> | <li>[ ] </li> | <li>[ ] </li> | <li>[x] </li> |
 | [Case split](#case-split)                       | <li>[x] </li> | <li>[x] </li> | <li>[ ] </li> | <li>[x] </li> |
