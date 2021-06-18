@@ -10,16 +10,14 @@ The most important things needed at this stage, beyond work on the language core
 * Generating HTML documentation from documentation strings (and possibly other
   formations)
 * A better REPL, including:
-  - `:let`
   - readline and tab completion
-  - `:search` and `:apropos`
+  - `:apropos`
   - help commands
   - code colouring
 * IDE mode improvements
   - Syntax highlighting support for output
   - Several functions from the version 1 IDE protocol are not yet implemented,
     and I haven't confirmed it works in everything.
-  - (Not really part of Idris 2, but an editing mode for vim would be lovely!)
 * Some parts of the Idris 1 Prelude are not yet implemented and should be
   added to base/
 * Partial evaluation, especially for specialisation of interface 
