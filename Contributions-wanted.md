@@ -7,19 +7,14 @@ Contributions are welcome! This page lists some of the most important missing fe
 The most important things needed at this stage, beyond work on the language core, are (in no particular order):
 
 * Documentation string support (at the REPL and IDE mode).
-* Generating HTML documentation from documentation strings (and possibly other
-  formations)
 * A better REPL, including:
   - readline and tab completion
   - `:apropos`
-  - help commands
   - code colouring
 * IDE mode improvements
   - Syntax highlighting support for output
   - Several functions from the version 1 IDE protocol are not yet implemented,
     and I haven't confirmed it works in everything.
-* Some parts of the Idris 1 Prelude are not yet implemented and should be
-  added to base/
 * Partial evaluation, especially for specialisation of interface 
   implementations.
 * The lexer and parser are quite slow, new and faster versions with better
@@ -28,6 +23,7 @@ The most important things needed at this stage, beyond work on the language core
     to lex!
 * An alternative, high performance, back end. OCaml seems worth a try. Or maybe [GRIN](https://grin-compiler.github.io/)
 * Support high-level concurrency mechanisms, e.g. `System.Concurrency.Channel`
+
   - [ ] Port code from Chapter 15 of Test Driven Development with Idris and add as [tests](https://github.com/idris-lang/Idris2/tree/master/tests/typedd-book)
   - [ ] Update [docs](https://idris2.readthedocs.io/en/latest/typedd/typedd.html#chapter-15)
 
