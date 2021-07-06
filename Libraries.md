@@ -58,4 +58,4 @@ Here are some third-party libraries for Idris2:
 | ncurses | Partial NCurses bindings | [mattpolzin/ncurses-idris](https://github.com/mattpolzin/ncurses-idris) |
 | hello-idris2 | Template idris2 project with testing and CI already setup | [alexhumphreys/hello-idris2](https://github.com/alexhumphreys/hello-idris2) |
 | sdl | Experimental bindings to libsdl2 | [ShinKage/idris2-sdl](https://github.com/ShinKage/idris2-sdl) |
-| Graphic Library | 2D vector graphics, animations and simulations | [ECburx/IdrisGL](https://github.com/ECburx/IdrisGL)
+| Graphic Library | 2D vector graphics, animations and simulations. Also provides bindings to SDL2. | [ECburx/IdrisGL](https://github.com/ECburx/IdrisGL)
