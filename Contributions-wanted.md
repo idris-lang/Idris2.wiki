@@ -1,31 +1,27 @@
 # Contributing to Idris
 
-Contributions are welcome! This page lists some of the most important missing features, and is a good place to add feature requests and proposals. If you're interested in helping with any of these, please get in touch! A good place to ask in the first instance is via the [mailing list](mailto:idris-lang@googlegroups.com).
+Contributions are welcome! If you're interested in helping with, please get in touch! A good place to ask about possible contributions in the first instance is via the [mailing list](mailto:idris-lang@googlegroups.com) or the Idris Discord community ([invite link](https://discord.gg/YXmWC5yKYM)).
 
-## Most important missing features
+## Guidelines
 
-The most important things needed at this stage, beyond work on the language core, are (in no particular order):
+For details of how to contribute to Idris, and an outline of the kind of things which might be accepted,
+see [CONTRIBUTING.md](https://github.com/idris-lang/Idris2/blob/master/CONTRIBUTING.md) in the Idris 2 repository.
 
-* Documentation string support (at the REPL and IDE mode).
-* A better REPL, including:
+Some things which would be useful beyond the language core are:
+
+* Improvements to documentation generation
+* REPL improvements including`:search`
+* A nicer REPL (implemented via the Idris 2 API or IDE mode, rather than as part of Idris 2 itself) including:
   - readline and tab completion
   - `:apropos`
   - code colouring
-* IDE mode improvements
-  - Syntax highlighting support for output
-  - Several functions from the version 1 IDE protocol are not yet implemented,
-    and I haven't confirmed it works in everything.
-* Partial evaluation, especially for specialisation of interface 
-  implementations.
 * The lexer and parser are quite slow, new and faster versions with better
   errors would be good.
   - In particular, large sections commented out with {- -} can take a while
     to lex!
-* An alternative, high performance, back end. OCaml seems worth a try. Or maybe [GRIN](https://grin-compiler.github.io/)
-* Support high-level concurrency mechanisms, e.g. `System.Concurrency.Channel`
-
-  - [ ] Port code from Chapter 15 of Test Driven Development with Idris and add as [tests](https://github.com/idris-lang/Idris2/tree/master/tests/typedd-book)
-  - [ ] Update [docs](https://idris2.readthedocs.io/en/latest/typedd/typedd.html#chapter-15)
+* An alternative, high performance, back end. OCaml seems worth a try. Or maybe [GRIN](https://grin-compiler.github.io/).
+  These should be implemented via the Idris 2 API, rather than as part of the main Idris 2 repo.
+* More libraries, which can be added to the list on [[Libraries]]
 
 ## Feature requests
 
