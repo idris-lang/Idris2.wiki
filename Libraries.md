@@ -50,6 +50,15 @@ Here are some third-party libraries for Idris2:
 | ------- | ----------- | ---------- |
 | effect | Fused algebraic effects | [russoul/idris2-effect](https://github.com/Russoul/Idris2-Effect) |
 
+### Data science
+| Package | Description | Repository |
+| ------- | ----------- | ---------- |
+| idris2-python | A python backend for Idris2 | [madman-bob/idris2-python](https://github.com/madman-bob/idris2-python) |
+| idris2-jupyter | A Jupyter kernel for Idris2 (pre-alpha!) | [madman-bob/idris2-jupyter](https://github.com/madman-bob/idris2-jupyter) |
+| idris2-json-schema | Generate Idris 2 data types from a JSON Schema (pre-alpha!) | [madmanbob/idris2-json-schema](https://github.com/madman-bob/idris2-json-schema) |
+| idris2-jupyter-veta | A [Vega](https://github.com/vega/vega) display plugin for the Idris 2 Jupyter kernel for displaying graphs and figures | [madman-bob/idris2-jupyter-vega](https://github.com/madman-bob/idris2-jupyter-vega) |
+| idris-data-frame | An idris2 replica of R's tidyverse/dplyr | [ziman/idris-data-frame](https://github.com/ziman/idris-data-frame) |
+
 ### Misc.
 
 | Package | Description | Repository |
