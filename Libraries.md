@@ -68,3 +68,10 @@ Here are some third-party libraries for Idris2:
 | hello-idris2 | Template idris2 project with testing and CI already setup | [alexhumphreys/hello-idris2](https://github.com/alexhumphreys/hello-idris2) |
 | sdl | Experimental bindings to libsdl2 | [ShinKage/idris2-sdl](https://github.com/ShinKage/idris2-sdl) |
 | Graphic Library | Painless 2D vector graphics, animations and simulations APIs. Bindings to SDL2 SDL2_image SDL2_ttf SDL2_gfx. | [ECburx/IdrisGL](https://github.com/ECburx/IdrisGL)
+
+### Package Management
+
+| Package | Description | Repository |
+| ------- | ----------- | ---------- |
+| inigo | Package manager | [idris-community/inigo](https://github.com/idris-community/inigo) |
+| sae | Build tool and package manager | [DoctorRyner/sae](https://github.com/DoctorRyner/sae) |
