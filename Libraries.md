@@ -8,6 +8,7 @@ Here are some third-party libraries for Idris2:
 | Package              |  Description                                              | Repository    | 
 | -------------------- | --------------------------------------------------------- | ------------- |
 | pretty-show   | Port of Haskell's pretty-show library                     | [stefan-hoeck/idris2-pretty-show](https://github.com/stefan-hoeck/idris2-pretty-show) |
+| prettier      | Bernardy style pretty printer                             | [Z-snails/prettier](https://github.com/Z-snails/prettier) |
 
 ### Data
 
