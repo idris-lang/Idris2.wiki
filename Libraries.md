@@ -17,9 +17,9 @@ Here are some third-party libraries for Idris2:
 | comonad       | Comonads in Idris2 | [stefan-hoeck/idris2-comonad](https://github.com/stefan-hoeck/idris2-comonad) |
 | sop           | Generic representation of data types as sums of products | [stefan-hoeck/idris2-sop](https://github.com/stefan-hoeck/idris2-sop) |
 | json          | (Automatically derivable) JSON marshallers for Idris2 | [stefan-hoeck/idris2-json](https://github.com/stefan-hoeck/idris2-json) |
-| xml           | An XML library for Idris 2 | [madman-bob/idris2-xml](https://github.com/madman-bob/idris2-xml) |
 | fvect | Fin-based Vect type | [mattpolzin/idris-fvect](https://github.com/mattpolzin/idris-fvect) |
 | dhall          | Dhall implementation for Idris2 | [alexhumphreys/idrall](https://github.com/alexhumphreys/idrall) |
+| idris2-xml     | XML | https://github.com/madman-bob/idris2-xml |
 
 ### Testing
 
@@ -56,9 +56,9 @@ Here are some third-party libraries for Idris2:
 | Package | Description | Repository |
 | ------- | ----------- | ---------- |
 | idris2-python | A python backend for Idris2 | [madman-bob/idris2-python](https://github.com/madman-bob/idris2-python) |
-| idris2-jupyter | A Jupyter kernel for Idris2 | [madman-bob/idris2-jupyter](https://github.com/madman-bob/idris2-jupyter) |
-| idris2-json-schema | Generate Idris 2 data types from a JSON Schema | [madmanbob/idris2-json-schema](https://github.com/madman-bob/idris2-json-schema) |
-| idris2-jupyter-vega | A [Vega](https://github.com/vega/vega) display plugin for the Idris 2 Jupyter kernel for displaying graphs and figures | [madman-bob/idris2-jupyter-vega](https://github.com/madman-bob/idris2-jupyter-vega) |
+| idris2-jupyter | A Jupyter kernel for Idris2 (pre-alpha!) | [madman-bob/idris2-jupyter](https://github.com/madman-bob/idris2-jupyter) |
+| idris2-json-schema | Generate Idris 2 data types from a JSON Schema (pre-alpha!) | [madmanbob/idris2-json-schema](https://github.com/madman-bob/idris2-json-schema) |
+| idris2-jupyter-veta | A [Vega](https://github.com/vega/vega) display plugin for the Idris 2 Jupyter kernel for displaying graphs and figures | [madman-bob/idris2-jupyter-vega](https://github.com/madman-bob/idris2-jupyter-vega) |
 | idris-data-frame | An (incomplete) attempt to replicate the feel of R's tidyverse/dplyr | [ziman/idris-data-frame](https://github.com/ziman/idris-data-frame) |
 
 ### Misc.
