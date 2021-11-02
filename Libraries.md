@@ -19,7 +19,7 @@ Here are some third-party libraries for Idris2:
 | json          | (Automatically derivable) JSON marshallers for Idris2 | [stefan-hoeck/idris2-json](https://github.com/stefan-hoeck/idris2-json) |
 | fvect | Fin-based Vect type | [mattpolzin/idris-fvect](https://github.com/mattpolzin/idris-fvect) |
 | dhall          | Dhall implementation for Idris2 | [alexhumphreys/idrall](https://github.com/alexhumphreys/idrall) |
-| idris2-xml     | XML | https://github.com/madman-bob/idris2-xml |
+| idris2-xml     | XML | [madman-bob/idris2-xml](https://github.com/madman-bob/idris2-xml) |
 
 ### Testing
 
