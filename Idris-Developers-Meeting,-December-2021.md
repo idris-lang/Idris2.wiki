@@ -39,13 +39,13 @@ Tell us what you did during the week (Friday 3PM UTC+0).  Add your name here if 
 
 If you plan to attend, please list your name (and/or github username) below, so that we have a rough idea how many people to expect. Please also consider adding your timezone, so that we can avoid scheduling too many things when people are asleep. Participants are reminded that we expect the [Idris Community Standards](https://www.idris-lang.org/pages/community-standards.html) to be upheld throughout.
 
-Edwin Brady, edwinb, UTC+00:00
-Andre Videla, andrevidela, UTC+00:00
-Guillaume Allais, gallais, UTC +00:00
-Thomas Hansen, CodingCellist, UTC +01:00
-Ohad Kammar, ohad, UTC+00:00
-Mathew Polzin, mattpolzin, UTC−08:00
-Michael Messer, michaelmessser, UTC-06:00
+* Edwin Brady, edwinb, UTC+00:00
+* Andre Videla, andrevidela, UTC+00:00
+* Guillaume Allais, gallais, UTC +00:00
+* Thomas Hansen, CodingCellist, UTC +01:00
+* Ohad Kammar, ohad, UTC+00:00
+* Mathew Polzin, mattpolzin, UTC−08:00
+* Michael Messer, michaelmessser, UTC-06:00
 
 [DISCORD]: https://discord.gg/UX68fDs2jc
 [GT]: gather.town
