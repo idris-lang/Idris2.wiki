@@ -19,7 +19,7 @@ We will meet on Monday morning 10am for an introductory session, and form breako
 * 06.12 - 10:00 (UTC+0): Introduction
 * 06.12 - 10:30 (UTC+0): How to broadcast your presentation with OBS
 * 06.12 - 11:00 (UTC+0): "Dependent Types for APL: An Experience Report"
-* 10.12 - 15:00 (UTC+0): Demonstrations + Conclusion
+* 10.12 - 15:00 (UTC+0): Show & Tell + Conclusion
 
 
 ### Project ideas
