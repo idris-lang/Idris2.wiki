@@ -41,6 +41,7 @@ Edwin Brady, edwinb, UTC+00:00
 Andre Videla, andrevidela, UTC+00:00
 Guillaume Allais, gallais, UTC +00:00
 Thomas Hansen, CodingCellist, UTC +01:00
+Ohad Kammar, ohad, UTC+00:00
 
 [DISCORD]: https://discord.gg/UX68fDs2jc
 [GT]: gather.town
