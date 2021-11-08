@@ -46,6 +46,7 @@ If you plan to attend, please list your name (and/or github username) below, so 
 * Ohad Kammar, ohad, UTC+00:00
 * Mathew Polzin, mattpolzin, UTC−08:00
 * Michael Messer, michaelmessser, UTC-06:00
+* Denis Buzdalov, buzden, UTC+03:00
 
 [DISCORD]: https://discord.gg/UX68fDs2jc
 [GT]: gather.town
