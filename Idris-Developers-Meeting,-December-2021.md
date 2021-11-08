@@ -1,0 +1,46 @@
+## Date
+
+Monday December 6th - Friday December 10th 2021
+
+## Aim
+
+To bring more people up to speed with more parts of the Idris 2 code base, and so gain momentum in developing all aspects of the project (compiler, libraries, tools, etc)
+
+## Location
+
+The event will take place on the [idris2 discord][DISCORD], social events will happen on [gather.town][GT] - the exact link will be shared on discord. No registration is required, just join the discord server and all the information will be shared on the #announcement and #event channels.
+
+## Format
+
+We will meet on Monday morning 10am for an introductory session, and form breakout groups. There will be talks, discussions, coding sessions and time for socialising in the Idris Castle. The programme will evolve and be updated here. If you want to give a talk or propose a discussion topic, please add it below. Usually those happen in the middle of the week on Wednesday but there is no strong rule.
+
+### Programme
+
+* 06.12 - 10:00 (UTC+0): Introduction
+* 06.12 - 10:30 (UTC+0): How to broadcast your presentation with OBS
+* 06.12 - 11:00 (UTC+0): "Dependent Types for APL: An Experience Report"
+* 10.12 - 15:00 (UTC+0): Demonstrations + Conclusion
+
+
+### Project ideas
+
+Some things you might choose to work on during the week (please add any you can think of):
+
+* Make the parser faster or parse file concurrently
+
+
+## Show and Tell
+
+Tell us what you did during the week (Friday 3PM UTC+0).  Add your name here if you have something you want to show, any time before the start.
+
+## Participants/Registration
+
+If you plan to attend, please list your name (and/or github username) below, so that we have a rough idea how many people to expect. Please also consider adding your timezone, so that we can avoid scheduling too many things when people are asleep. Participants are reminded that we expect the [Idris Community Standards](https://www.idris-lang.org/pages/community-standards.html) to be upheld throughout.
+
+Edwin Brady, edwinb, UTC+00:00
+Andre Videla, andrevidela, UTC+00:00
+Guillaume Allais, gallais, UTC +00:00
+Thomas Hansen, CodingCellist, UTC +01:00
+
+[DISCORD]: https://discord.gg/UX68fDs2jc
+[GT]: gather.town
