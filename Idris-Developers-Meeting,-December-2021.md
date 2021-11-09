@@ -22,8 +22,9 @@ We will meet on Monday morning 10am for an introductory session, and form breako
 * 10.12 - 15:00 (UTC+0): Show & Tell + Conclusion
 
 ### Talk proposals
-Ohad Kammar / Robert Wright: [Data science infrastructure for Idris2](https://vetss.org.uk/type-driven-data-science-infrastructure-for-idris2/): project summary
-Edwin Brady: Compile time evaluation via Scheme
+
+* Ohad Kammar / Robert Wright: [Data science infrastructure for Idris2](https://vetss.org.uk/type-driven-data-science-infrastructure-for-idris2/): project summary
+* Edwin Brady: Compile time evaluation via Scheme
 
 ### Project ideas
 
