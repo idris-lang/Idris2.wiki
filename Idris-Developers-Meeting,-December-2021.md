@@ -32,7 +32,7 @@ Some things you might choose to work on during the week (please add any you can 
 * Make the parser faster or parse file concurrently
 * Library organisation
 * Cumulativity
-
+* A `Prop` sort
 
 ## Show and Tell
 
