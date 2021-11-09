@@ -23,12 +23,15 @@ We will meet on Monday morning 10am for an introductory session, and form breako
 
 ### Talk proposals
 Ohad Kammar / Robert Wright: [Data science infrastructure for Idris2](https://vetss.org.uk/type-driven-data-science-infrastructure-for-idris2/): project summary
+Edwin Brady: Compile time evaluation via Scheme
 
 ### Project ideas
 
 Some things you might choose to work on during the week (please add any you can think of):
 
 * Make the parser faster or parse file concurrently
+* Library organisation
+* Cumulativity
 
 
 ## Show and Tell
