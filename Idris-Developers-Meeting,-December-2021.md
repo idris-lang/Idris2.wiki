@@ -34,6 +34,8 @@ Some things you might choose to work on during the week (please add any you can 
 * Library organisation
 * Cumulativity
 * A `Prop` sort
+* Error reflection
+* Pattern synonyms
 
 ## Show and Tell
 
@@ -54,6 +56,7 @@ If you plan to attend, please list your name (and/or github username) below, so 
 * Juuso Haavisto, jhvst, UTC+00:00
 * Ruslan Feizerakhmanov, russoul, UTC+03:00
 * Sajjad Heydari, mcsh, UTC-06:00
+# Giuseppe Lomurno, ShinKage, UTC+01:00
 
 [DISCORD]: https://discord.gg/UX68fDs2jc
 [GT]: gather.town
