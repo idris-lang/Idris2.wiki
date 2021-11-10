@@ -34,7 +34,7 @@ Some things you might choose to work on during the week (please add any you can 
 * Library organisation
 * Cumulativity
 * A `Prop` sort
-* Error reflection
+* Error reflection for custom error messages
 * Pattern synonyms
 
 ## Show and Tell
