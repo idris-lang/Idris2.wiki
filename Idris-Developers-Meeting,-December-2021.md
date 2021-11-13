@@ -8,7 +8,7 @@ To bring more people up to speed with more parts of the Idris 2 code base, and s
 
 ## Location
 
-The event will take place on the [idris2 discord][https://discord.gg/EKvjkYdd?event=909157386160308254], social events will happen on [gather.town][GT] - the exact link will be shared on discord. No registration is required, just join the discord server and all the information will be shared on the #announcement and #event channels.
+The event will take place on the [idris2 discord](https://discord.gg/EKvjkYdd?event=909157386160308254), social events will happen on [gather.town][GT] - the exact link will be shared on discord. No registration is required, just join the discord server and all the information will be shared on the #announcement and #event channels.
 
 ## Format
 
