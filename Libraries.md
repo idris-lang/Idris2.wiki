@@ -15,6 +15,7 @@ Here are some third-party libraries for Idris2:
 | Package              | Description                                         | Repository    |
 | -------------------- | --------------------------------------------------- | ------------- |
 | comonad       | Comonads in Idris2 | [stefan-hoeck/idris2-comonad](https://github.com/stefan-hoeck/idris2-comonad) |
+| rhone         | Arrowized functional reactive programming based on monadic stream functions | [stefan-hoeck/idris2-rhone](https://github.com/stefan-hoeck/idris2-rhone) |
 | sop           | Generic representation of data types as sums of products | [stefan-hoeck/idris2-sop](https://github.com/stefan-hoeck/idris2-sop) |
 | json          | (Automatically derivable) JSON marshallers for Idris2 | [stefan-hoeck/idris2-json](https://github.com/stefan-hoeck/idris2-json) |
 | fvect | Fin-based Vect type | [mattpolzin/idris-fvect](https://github.com/mattpolzin/idris-fvect) |
@@ -33,6 +34,7 @@ Here are some third-party libraries for Idris2:
 | Package | Description | Repository |
 | ------- | ----------- | ---------- |
 | dom    | Extensive DOM and Web bindings for Idris2 | [stefan-hoeck/idris2-dom](https://github.com/stefan-hoeck/idris2-dom) |
+| rhone-js | Reactive single page web apps in Idris2 | [stefan-hoeck/idris2-rhone-js](https://github.com/stefan-hoeck/idris2-rhone-js) |
 | webidl | WebIDL parser and Idris2 code-generator | [stefan-hoeck/idris2-webidl](https://github.com/stefan-hoeck/idris2-webidl) |
 
 ### Elaborator Reflection
@@ -51,6 +53,7 @@ Here are some third-party libraries for Idris2:
 | Package | Description | Repository |
 | ------- | ----------- | ---------- |
 | effect | Fused algebraic effects | [russoul/idris2-effect](https://github.com/Russoul/Idris2-Effect) |
+| freer  | Stack safe, efficient freer monad implementation | [stefan-hoeck/idris2-freer](https://github.com/stefan-hoeck/idris2-freer) |
 
 ### Data science
 | Package | Description | Repository |
