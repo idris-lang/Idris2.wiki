@@ -61,6 +61,7 @@ If you plan to attend, please list your name (and/or github username) below, so 
 * Nicolas Biri, berewt UTC+01:00
 * Andor Penzes, andorp UTC+00:00
 * Balazs Komuves, bkomuves UTC+01:00
+* Alex Gryzlov, clayrat, UTC+01:00
 
 [DISCORD]: https://discord.gg/UX68fDs2jc
 [GT]: gather.town
