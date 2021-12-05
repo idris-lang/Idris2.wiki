@@ -43,7 +43,10 @@ Tell us what you did during the week (Friday 3PM UTC+0).  Add your name here if 
 
 ## Participants/Registration
 
-If you plan to attend, please list your name (and/or github username) below, so that we have a rough idea how many people to expect. Please also consider adding your timezone, so that we can avoid scheduling too many things when people are asleep. Participants are reminded that we expect the [Idris Community Standards](https://www.idris-lang.org/pages/community-standards.html) to be upheld throughout.
+If you plan to attend you can either list your name (and/or github username) below or join the discord and select the 🏰 emoji in the #roles channel.
+
+Please also consider adding your timezone, so that we can avoid scheduling too many things when people are asleep. 
+In discord you can add it to your description. Participants are reminded that we expect the [Idris Community Standards](https://www.idris-lang.org/pages/community-standards.html) to be upheld throughout.
 
 * Edwin Brady, edwinb, UTC+00:00
 * Andre Videla, andrevidela, UTC+00:00
