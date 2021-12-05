@@ -21,6 +21,7 @@ Here are some third-party libraries for Idris2:
 | fvect | Fin-based Vect type | [mattpolzin/idris-fvect](https://github.com/mattpolzin/idris-fvect) |
 | dhall          | Dhall implementation for Idris2 | [alexhumphreys/idrall](https://github.com/alexhumphreys/idrall) |
 | idris2-xml     | XML | [madman-bob/idris2-xml](https://github.com/madman-bob/idris2-xml) |
+| indexed     | Indexed Functor, Applicative, Monad, etc. | [mattpolzin/idris-indexed](https://github.com/mattpolzin/idris-indexed) |
 
 ### Testing
 
