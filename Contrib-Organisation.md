@@ -11,9 +11,10 @@ Some package managers require specific backends to run (eg, inigo only runs wher
 
 @ohad: I included some immediate dimensions for comparison off the top of my head, please add additional relevant ones!
 
-| Package | Source language | Dependencies | scheme | racket | refC | nodeJS |
-|---------|-----------------|--------------|--------|--------|------|--------|
+| Package | Source language | Dependencies | scheme | racket | refC | nodeJS | notes |
+|---------|-----------------|--------------|--------|--------|------|--------|-------|
 | [inigo](https://github.com/idris-community/inigo) | Idris2          | [idris2, idris2api](https://github.com/idris-lang/Idris2),[idrall](https://github.com/alexhumphreys/idrall) | ✘ | ✘ | ✘ | ✓ |
+| [elba](https://github.com/elba/elba) | Rust | N/A | ✘ | ✘ | ✘ | ✘ | Only supports idris1 projects, needs porting |
 
 
 # Detailed analysis of `contrib`
