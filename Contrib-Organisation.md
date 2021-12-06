@@ -159,6 +159,7 @@ Some package managers require specific backends to run (eg, inigo only runs wher
 
   * Tree
     - Ellis: Nice example but separate lib
+    - Gallais: used in the compiler, should probably get into base
 
   * Validated.idr
     - Ellis: Separate lib
