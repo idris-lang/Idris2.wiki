@@ -22,6 +22,9 @@ Syntax/
     WithProof.idr
         - Ellis: Idris2 now supports the with..proof construct, this is redundant.
 
+    PreorderReasoning/
+        - Ellis: Equational reasoning seems general enough to move to base. Not sure where exactly it should be moved to though.
+
 
 System/
     Random.idr
