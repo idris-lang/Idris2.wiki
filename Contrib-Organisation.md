@@ -104,6 +104,15 @@ Some package managers require specific backends to run (eg, inigo only runs wher
   * Nat
     - Ellis: Maybe just have a nat arithmetic library? I think the ackerman function should probably be ported from this and added as an example somewhere though.
 
+  * OpenUnion.idr
+    - Ellis: Separate lib
+
+  * Oreder.idr
+    - Ellis: Separate lib
+
+  * Path.idr
+    - Ellis: Existing "Relation" part of base lib could be extended with this definition of reflexive transitive closure?
+
   * Recursion
     - Ellis: Should be in a separate library.
 
@@ -111,6 +120,9 @@ Some package managers require specific backends to run (eg, inigo only runs wher
     - Ellis: I think this could be moved to base.
 
   * SortedMap
+    - Ellis: Separate lib
+
+  * SortedSet
     - Ellis: Separate lib
 
   * Stream
@@ -125,8 +137,14 @@ Some package managers require specific backends to run (eg, inigo only runs wher
   * Tree
     - Ellis: Nice example but separate lib
 
+  * Validated.idr
+    - Ellis: Separate lib
+
   * Vect
     - Ellis: Some of this shuld definitely be separate, but need to go through every function as some may be suitable for base.
+
+  * Void
+    - Ellis: Perhaps these should be moved to base?
 
 * Debug/
   * Buffer.idr
