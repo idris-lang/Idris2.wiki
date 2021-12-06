@@ -74,6 +74,9 @@ Some package managers require specific backends to run (eg, inigo only runs wher
     * Extra.idr
       - Ellis: I think this should be a separate library (too niche, or too easily composable from existing base functions).
 
+    * HasLength.idr
+      - Ellis: I think this is general enough to be moved into base.
+
 * Debug/
   * Buffer.idr
     - Ellis: I think either this should be moved to base, or a separate "buffer" library should be made containing this and "Data.Buffer".
