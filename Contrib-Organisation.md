@@ -15,6 +15,7 @@ Some package managers require specific backends to run (eg, inigo only runs wher
 |---------|-----------------|--------------|--------|--------|------|--------|-------|
 | [inigo](https://github.com/idris-community/inigo) | Idris2          | [idris2, idris2api](https://github.com/idris-lang/Idris2),[idrall](https://github.com/alexhumphreys/idrall) | ✘ | ✘ | ✘ | ✓ |
 | [elba](https://github.com/elba/elba) | Rust | N/A | ✘ | ✘ | ✘ | ✘ | Only supports idris1 projects, needs porting |
+| [idris2-pkgs](https://github.com/claymager/idris2-pkgs) | Nix | nix-2-? | - | - | - | - | |
 
 
 # Detailed analysis of `contrib`
