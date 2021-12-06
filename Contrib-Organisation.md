@@ -25,60 +25,60 @@ Some package managers require specific backends to run (eg, inigo only runs wher
     - Ellis: Even though its small, I think this should probably be moved to a separate library. I can see an argument for keeping it in base though, but persoanlly I don't think it's that universally useful.
 
   * Container.idr
-        - Ellis: Should be moved externally, maybe to a category theory library.
+    - Ellis: Should be moved externally, maybe to a category theory library.
 
   * Fin/
-        - Ellis: Some individual functions might be worth moving to base, otherwise a lot of it is too niche and needs to be moved externally.
+    - Ellis: Some individual functions might be worth moving to base, otherwise a lot of it is too niche and needs to be moved externally.
 
   * Fun/
-        - Ellis: I think this should be moved to an "n-ary functions" library or something.
+    - Ellis: I think this should be moved to an "n-ary functions" library or something.
 
   * HVect.idr
-        - Ellis: This can be moved to base.
+    - Ellis: This can be moved to base.
 
   * IMaybe.idr
-        - Ellis: Close, but I think this is not common enough to be in base.
+    - Ellis: Close, but I think this is not common enough to be in base.
 
   * InductionRecursion/
-        - Ellis: Not general enough, needs to be a separate library.
+    - Ellis: Not general enough, needs to be a separate library.
 
   * Int/
     * Order.idr
-            - Ellis: Not sure about this, need secondary input.
+      - Ellis: Not sure about this, need secondary input.
 
   * Late.idr
-        - Ellis: This is concise enough to be in base, but I'm not sure its commonly used enough to warrant it. Need others input.
+    - Ellis: This is concise enough to be in base, but I'm not sure its commonly used enough to warrant it. Need others input.
 
   * Linear/
     * Array.idr
-            - Ellis: Ideal candidate for a standalone library.
+      - Ellis: Ideal candidate for a standalone library.
 
   * List/
     * AtIndex.idr
-            - Ellis: I think this is general enough to be moved into base.
+      - Ellis: I think this is general enough to be moved into base.
 
 * Debug/
   * Buffer.idr
-        - Ellis: I think either this should be moved to base, or a separate "buffer" library should be made containing this and "Data.Buffer".
+    - Ellis: I think either this should be moved to base, or a separate "buffer" library should be made containing this and "Data.Buffer".
 
 * Decidable/
   * Order/
-        - Ellis: I'm not 100% on this one, but it sounds like it should be merged into the existing Relation stuff in base.
+    - Ellis: I'm not 100% on this one, but it sounds like it should be merged into the existing Relation stuff in base.
   * Decidable/ & Finite/
-        - Ellis: Need some secondary input on this one, not sure whether this is suitable for base.
+    - Ellis: Need some secondary input on this one, not sure whether this is suitable for base.
 
 * Language/
   * JSON/
-        - Ellis: I think this should be moved to a specific JSON library.
+    - Ellis: I think this should be moved to a specific JSON library.
 
 * Search/
-    - Ellis: I think this should be an external library.
+  - Ellis: I think this should be an external library.
 
 
 * Syntax/
   * WithProof.idr
-        - Ellis: Idris2 now supports the with..proof construct, this is redundant.
-        - @ohad: Maybe the name is now misleading, but I have used this in the past, for example, inside a case statement where  I also needed this proof (refactoring into a top-level declaration + with is not great. Maybe a principled solution is to add to our `case` statement a `proof` keyword, eg:
+    - Ellis: Idris2 now supports the with..proof construct, this is redundant.
+    - @ohad: Maybe the name is now misleading, but I have used this in the past, for example, inside a case statement where  I also needed this proof (refactoring into a top-level declaration + with is not great. Maybe a principled solution is to add to our `case` statement a `proof` keyword, eg:
 
           
           case foobar 3 proof prf of
@@ -86,29 +86,29 @@ Some package managers require specific backends to run (eg, inigo only runs wher
             Blar => code requiring proof that foobar 3 === Blar
 
   * PreorderReasoning/
-        - Ellis: Equational reasoning seems general enough to move to base. Not sure where exactly it should be moved to though.
-        - @ohad: I think the plan is to have language support for equational reasoning that would make this defunct.
-                 In other libraries (eg Frex) I've used similar code for, say, setoids. That will probably become a part of an independent Setoid library.
+    - Ellis: Equational reasoning seems general enough to move to base. Not sure where exactly it should be moved to though.
+    - @ohad: I think the plan is to have language support for equational reasoning that would make this defunct.
+      In other libraries (eg Frex) I've used similar code for, say, setoids. That will probably become a part of an independent Setoid library.
 
 * System/
   * Random.idr
-        - Ellis: I'm actually not sure about this, I think it's small enough to be moved to base, but I could be swayed either way.
+    - Ellis: I'm actually not sure about this, I think it's small enough to be moved to base, but I could be swayed either way.
 
   * Path.idr
-        - Ellis: In it's current state, I don't like the idea of this being in base since it relies on the parsing library. Perhaps it would be better if the file APIs dealt with a "FilePath" data type rather than raw strings in the first place, potentially alleviating the need for this in the first place?
+    - Ellis: In it's current state, I don't like the idea of this being in base since it relies on the parsing library. Perhaps it would be better if the file APIs dealt with a "FilePath" data type rather than raw strings in the first place, potentially alleviating the need for this in the first place?
 
   * Directory/
-        - Ellis: Similar to Path.idr. Perhaps the most sensible short term solution is to bundle these together into an external library.
+    - Ellis: Similar to Path.idr. Perhaps the most sensible short term solution is to bundle these together into an external library.
 
   * Future.idr
-        - Ellis: I think this should be moved to base.
+    - Ellis: I think this should be moved to base.
 
 
 * Text/
-    - Ellis: Most of this could just be refactored into a standalone parsing library.
+  - Ellis: Most of this could just be refactored into a standalone parsing library.
 
   * PrettyPrint/
-        - Ellis: I think this should also be a standalone library.
+    - Ellis: I think this should also be a standalone library.
 
   * Distance/
-        - Ellis: I think this should be a standalone library. It's only small, so there's an argument for bundling it with other things.
+    - Ellis: I think this should be a standalone library. It's only small, so there's an argument for bundling it with other things.
