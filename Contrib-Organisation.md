@@ -7,6 +7,11 @@ So long as they have a consistent module hierarchy (like `Text.JSON` and `Text.X
 
 # Existing package managers
 
+Some package managers require specific backends to run (eg, inigo only runs where the nodeJS backend is available).
+
+| Package | Source language | Dependencies | scheme | racket | refC | nodeJS |
+|---------|-----------------|--------------|--------|--------|------|--------|
+| [inigo](https://github.com/idris-community/inigo) | Idris2          | [idris2, idris2api](https://github.com/idris-lang/Idris2),[idrall](https://github.com/alexhumphreys/idrall) | ✘ | ✘ | ✘ | ✓ |
 
 
 # Detailed analysis of `contrib`
