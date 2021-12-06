@@ -28,6 +28,9 @@ Data/
     Container.idr
         - Ellis: Should be moved externally, maybe to a category theory library.
 
+    Fin/
+        - Ellis: Some individual functions might be worth moving to base, otherwise a lot of it is too niche and needs to be moved externally.
+
     List/
         AtIndex.idr
             - Ellis: I think this is general enough to be moved into base.
