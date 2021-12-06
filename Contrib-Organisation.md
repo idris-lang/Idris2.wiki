@@ -50,6 +50,10 @@ Data/
     Late.idr
         - Ellis: This is concise enough to be in base, but I'm not sure its commonly used enough to warrant it. Need others input.
 
+    Linear/
+        Array.idr
+            - Ellis: Ideal candidate for a standalone library.
+
     List/
         AtIndex.idr
             - Ellis: I think this is general enough to be moved into base.
