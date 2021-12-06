@@ -95,6 +95,12 @@ Some package managers require specific backends to run (eg, inigo only runs wher
   * Logic
     - Ellis: Ideally we just have a separate library for logic.
 
+  * Monoid
+    - Ellis: Think this is too niche, needs to be separate.
+
+  * Morphisms
+    - Ellis: Put this with "Control.Algebra"
+
 * Debug/
   * Buffer.idr
     - Ellis: I think either this should be moved to base, or a separate "buffer" library should be made containing this and "Data.Buffer".
