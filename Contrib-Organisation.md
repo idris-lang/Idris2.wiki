@@ -18,6 +18,11 @@ Data/
             - Ellis: I think this is general enough to be moved into base.
 
 
+Syntax/
+    WithProof.idr
+        - Ellis: Idris2 now supports the with..proof construct, this is redundant.
+
+
 System/
     Random.idr
         - Ellis: I'm actually not sure about this, I think it's small enough to be moved to base, but I could be swayed either way.
