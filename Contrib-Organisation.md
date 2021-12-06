@@ -25,6 +25,9 @@ Data/
     Binary/ & Binary.idr
         - Ellis: Even though its small, I think this should probably be moved to a separate library. I can see an argument for keeping it in base though, but persoanlly I don't think it's that universally useful.
 
+    Container.idr
+        - Ellis: Should be moved externally, maybe to a category theory library.
+
     List/
         AtIndex.idr
             - Ellis: I think this is general enough to be moved into base.
