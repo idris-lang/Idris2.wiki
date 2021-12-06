@@ -101,6 +101,24 @@ Some package managers require specific backends to run (eg, inigo only runs wher
   * Morphisms
     - Ellis: Put this with "Control.Algebra"
 
+  * Nat
+    - Ellis: Maybe just have a nat arithmetic library? I think the ackerman function should probably be ported from this and added as an example somewhere though.
+
+  * Recursion
+    - Ellis: Should be in a separate library.
+
+  * Rel
+    - Ellis: I think this could be moved to base.
+
+  * SortedMap
+    - Ellis: Separate lib
+
+  * Stream
+    - Ellis: This function could be moved to base.
+
+  * String
+    - Ellis: Parsers should definitely be a separate library in my opinion.
+
 * Debug/
   * Buffer.idr
     - Ellis: I think either this should be moved to base, or a separate "buffer" library should be made containing this and "Data.Buffer".
