@@ -5,5 +5,5 @@ Text/
 Data/
     List/
         AtIndex.idr
-            - Ellis: I think this is general enough to be moved to the standard library.
+            - Ellis: I think this is general enough to be moved into base.
 ```
