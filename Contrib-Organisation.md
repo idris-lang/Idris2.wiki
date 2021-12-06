@@ -86,7 +86,8 @@ Syntax/
 
     PreorderReasoning/
         - Ellis: Equational reasoning seems general enough to move to base. Not sure where exactly it should be moved to though.
-
+        - @ohad: I think the plan is to have language support for equational reasoning that would make this defunct.
+                 In other libraries (eg Frex) I've used similar code for, say, setoids. That will probably become a part of an independent Setoid library.
 
 System/
     Random.idr
