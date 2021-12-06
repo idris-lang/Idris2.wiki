@@ -21,6 +21,8 @@ Data/
 System/
     Random.idr
         - Ellis: I'm actually not sure about this, I think it's small enough to be moved to base, but I could be swayed either way.
+    Path.idr
+        - Ellis: In it's current state, I don't like the idea of this being in base since it relies on the parsing library. Perhaps it would be better if the file APIs dealt with a "FilePath" data type rather than raw strings in the first place, potentially alleviating the need for this in the first place?
 
 
 Text/
