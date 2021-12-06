@@ -86,6 +86,9 @@ Some package managers require specific backends to run (eg, inigo only runs wher
     * Reverse.idr
       - Ellis: I think this should be a separate library.
 
+    * TailRec.idr
+      - Ellis: Needs to be a separate library. Ideally this is made redundant with better compiler optimisations anyway.
+
 * Debug/
   * Buffer.idr
     - Ellis: I think either this should be moved to base, or a separate "buffer" library should be made containing this and "Data.Buffer".
