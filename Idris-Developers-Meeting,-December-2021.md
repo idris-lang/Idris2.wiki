@@ -65,6 +65,7 @@ In discord you can add it to your description. Participants are reminded that we
 * Andor Penzes, andorp UTC+00:00
 * Balazs Komuves, bkomuves UTC+01:00
 * Alex Gryzlov, clayrat, UTC+01:00
+* April Gonçalves, cyberglot, UTC+00:00
 
 [DISCORD]: https://discord.gg/UX68fDs2jc
 [GT]: gather.town
