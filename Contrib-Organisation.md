@@ -6,17 +6,18 @@ For example, we can have a JSON, XML, SExpression parsing libraries, all in sepa
 So long as they have a consistent module hierarchy (like `Text.JSON` and `Text.XML`, and so on) the decision about where to stick everything is less important!
 
 ```
-Text/
-    - Ellis: Most of this could just be refactored into a standalone parsing library.
-
-    PrettyPrint/
-        - I think this should also be a standalone library.
-
-    Levenshtein/
-        - I think this should be a standalone library. It's only small, so there's an argument for bundling it with other things.
-
 Data/
     List/
         AtIndex.idr
             - Ellis: I think this is general enough to be moved into base.
+
+Text/
+    - Ellis: Most of this could just be refactored into a standalone parsing library.
+
+    PrettyPrint/
+        - Ellis: I think this should also be a standalone library.
+
+    Distance/
+        - Ellis: I think this should be a standalone library. It's only small, so there's an argument for bundling it with other things.
+
 ```
