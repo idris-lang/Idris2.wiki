@@ -79,6 +79,10 @@ Search/
 Syntax/
     WithProof.idr
         - Ellis: Idris2 now supports the with..proof construct, this is redundant.
+        - @ohad: Maybe the name is now misleading, but I have used this in the past, for example, inside a case statement where  I also needed this proof (refactoring into a top-level declaration + with is not great. Maybe a principled solution is to add to our `case` statement a `proof` keyword, eg:
+          case foobar 3 proof prf of
+            Blah => code requiring proof that foobar 3 === Blah
+            Blar => code requiring proof that foobar 3 === Blar
 
     PreorderReasoning/
         - Ellis: Equational reasoning seems general enough to move to base. Not sure where exactly it should be moved to though.
