@@ -1,9 +1,11 @@
-General comments/discussion
+# General comments/discussion
 
 @ohad: Some of the points become a bit less important if we also decide on an official package manager that supports meta-packages.
 For example, we can have a JSON, XML, SExpression parsing libraries, all in separate repos + packages, and a meta-package that installs them all.
 
 So long as they have a consistent module hierarchy (like `Text.JSON` and `Text.XML`, and so on) the decision about where to stick everything is less important!
+
+# Detailed analysis of `contrib`
 
 ```
 Data/
