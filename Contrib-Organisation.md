@@ -31,6 +31,9 @@ Data/
     Fin/
         - Ellis: Some individual functions might be worth moving to base, otherwise a lot of it is too niche and needs to be moved externally.
 
+    Fun/
+        - Ellis: I think this should be moved to an "n-ary functions" library or something.
+
     List/
         AtIndex.idr
             - Ellis: I think this is general enough to be moved into base.
