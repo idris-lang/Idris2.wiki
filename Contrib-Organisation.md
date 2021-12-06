@@ -37,6 +37,9 @@ Data/
     HVect.idr
         - Ellis: This can be moved to base.
 
+    IMaybe.idr
+        - Ellis: Close, but I think this is not common enough to be in base.
+
     List/
         AtIndex.idr
             - Ellis: I think this is general enough to be moved into base.
