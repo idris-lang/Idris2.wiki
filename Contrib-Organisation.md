@@ -20,6 +20,29 @@ Some package managers require specific backends to run (eg, inigo only runs wher
 
 # Detailed analysis of `contrib`
 
+* Control/
+
+  * Algebra/ & Algebra.idr
+    - Ellis: Need a separate algebra library.
+
+  * ANSI/ & ANSI.idr
+    - Ellis: Seprate library for printing to ANSI terminal
+
+  * Arrow.idr & Category.idr
+    - Ellis: Seprate library for category theory.
+
+  * Delayed.idr
+    - Ellis: Not sure, simple enough that a user could just use an `if` in the type instead. But equally, could be put in base.
+
+  * Validation.idr
+    - Ellis: Separate lib
+
+  * Linear
+    - Ellis: Probably a separate library.
+
+  * Monad
+    - Ellis: With "Control.Algebra".
+
 * `Data/`
   * `Binary/` & `Binary.idr`
     - Ellis: Even though its small, I think this should probably be moved to a separate library. I can see an argument for keeping it in base though, but persoanlly I don't think it's that universally useful.
