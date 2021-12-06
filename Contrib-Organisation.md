@@ -34,6 +34,9 @@ Data/
     Fun/
         - Ellis: I think this should be moved to an "n-ary functions" library or something.
 
+    HVect.idr
+        - Ellis: This can be moved to base.
+
     List/
         AtIndex.idr
             - Ellis: I think this is general enough to be moved into base.
