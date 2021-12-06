@@ -17,6 +17,9 @@ Data/
         AtIndex.idr
             - Ellis: I think this is general enough to be moved into base.
 
+Search/
+    - Ellis: I think this should be an external library.
+
 
 Syntax/
     WithProof.idr
