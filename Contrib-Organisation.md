@@ -17,6 +17,10 @@ Data/
         AtIndex.idr
             - Ellis: I think this is general enough to be moved into base.
 
+Decidable/
+    Order/
+        - Ellis: I'm not 100% on this one, but it sounds like it should be merged into the existing Relation stuff in base.
+
 Language/
     JSON/
         - Ellis: I think this should be moved to a specific JSON library.
