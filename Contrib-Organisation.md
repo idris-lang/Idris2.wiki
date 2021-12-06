@@ -25,6 +25,9 @@ System/
     Path.idr
         - Ellis: In it's current state, I don't like the idea of this being in base since it relies on the parsing library. Perhaps it would be better if the file APIs dealt with a "FilePath" data type rather than raw strings in the first place, potentially alleviating the need for this in the first place?
 
+    Directory/
+        - Ellis: Similar to Path.idr. Perhaps the most sensible short term solution is to bundle these together into an external library.
+
     Future.idr
         - Ellis: I think this should be moved to base.
 
