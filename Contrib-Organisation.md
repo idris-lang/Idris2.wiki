@@ -65,6 +65,9 @@ Some package managers require specific backends to run (eg, inigo only runs wher
     * AtIndex.idr
       - Ellis: I think this is general enough to be moved into base.
 
+    * Elem/
+      - Ellis: I think some of these functions are useful enough to arguably fit into base. But I'm not sure on this one.
+
     * Equalities.idr
       - Ellis: Some of these functions can maybe be moved to base.
 
