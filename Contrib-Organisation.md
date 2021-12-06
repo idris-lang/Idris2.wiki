@@ -80,6 +80,9 @@ Some package managers require specific backends to run (eg, inigo only runs wher
     * Lazy/ & Lazy.idr
       - Ellis: I think this should be a separate library.
 
+    * Palindrome.idr
+      - Ellis: Too niche, needs to be a separate library.
+
 * Debug/
   * Buffer.idr
     - Ellis: I think either this should be moved to base, or a separate "buffer" library should be made containing this and "Data.Buffer".
