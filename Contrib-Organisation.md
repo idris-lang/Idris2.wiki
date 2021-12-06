@@ -43,6 +43,10 @@ Data/
     InductionRecursion/
         - Ellis: Not general enough, needs to be a separate library.
 
+    Int/
+        Order.idr
+            - Ellis: Not sure about this, need secondary input.
+
     List/
         AtIndex.idr
             - Ellis: I think this is general enough to be moved into base.
