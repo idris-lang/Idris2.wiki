@@ -65,6 +65,9 @@ Some package managers require specific backends to run (eg, inigo only runs wher
     * AtIndex.idr
       - Ellis: I think this is general enough to be moved into base.
 
+    * Equalities.idr
+      - Ellis: Some of these functions can maybe be moved to base.
+
 * Debug/
   * Buffer.idr
     - Ellis: I think either this should be moved to base, or a separate "buffer" library should be made containing this and "Data.Buffer".
