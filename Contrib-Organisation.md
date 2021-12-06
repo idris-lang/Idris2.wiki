@@ -7,7 +7,7 @@ So long as they have a consistent module hierarchy (like `Text.JSON` and `Text.X
 
 # Existing package managers
 
-Some package managers require specific backends to run (eg, inigo only runs where the nodeJS backend is available).
+Some package managers require specific backends to run (eg, inigo only runs where the nodeJS backend is available, I started a [discussion](https://github.com/idris-community/inigo/issues/41) there).
 
 @ohad: I included some immediate dimensions for comparison off the top of my head, please add additional relevant ones!
 
