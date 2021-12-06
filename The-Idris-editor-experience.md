@@ -1,23 +1,23 @@
 As a dependently typed language. the Idris compiler has access to a lot of information from the programs it typechecks. One use for this information is to streamline the development process by providing a user experience akin to a _discussion_ with the compiler rather than a fight. This page aims to list and record which features are supported by which editors as well as links to the tool to install the necessary plugins to use those editor features.
 
-| Features | [Idris2-LSP](https://github.com/idris-community/idris2-lsp) | [idris2-vim](https://github.com/edwinb/idris2-vim)  | [idris2-mode](https://github.com/idris-community/idris2-mode) | [nvim-idris2](https://github.com/ShinKage/nvim-idris2/)
-| --- |:---:| :---:|:---:|:---:|
-| [Go to definition](#go-to-definition)           | <li>[x] </li> | <li>[ ] </li> | <li>[x] </li> | <li>[x] </li> |
-| [Case split](#case-split)                       | <li>[x] </li> | <li>[x] </li> | <li>[x] </li> | <li>[x] </li> |
-| [Get type](#get-type)                           | <li>[x] </li> | <li>[x] </li> | <li>[x] </li> | <li>[x] </li> |
-| [Get documentation](#get-documentation)         | <li>[x] </li> | <li>[x] </li> | <li>[ ] </li> | <li>[x] </li> |
-| [Get definition](#get-definition)               | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> |
-| [Autocomplete](#autocomplete)                   | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> |
-| [Proof search](#proof-search)                   | <li>[x] </li> | <li>[x] </li> | <li>[x] </li> | <li>[x] </li> |
-| [Skeleton definition](#skeleton-definition)     | <li>[x] </li> | <li>[x] </li> | <li>[x] </li> | <li>[x] </li> |
-| [Jump to next hole](#jump-to-next-hole)         | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> |
-| [Hole list](#jump-to-next-hole)                 | <li>[ ] </li> | <li>[ ] </li> | <li>[x] </li> | <li>[ ] </li> |
-| [Suggest hole names](#suggest-hole-names)       | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> |
-| [Compiler history](#compiler-history)           | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> | <li>[x] </li> |
-| [Search from signature](#Search-from-signature) | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> |
-| [Coloured code output](#coloured-code-output)   | <li>[x] </li> | <li>[x] </li> | <li>[x] </li> | <li>[x] </li> |
-| [A REPL](#repl)                                 | <li>[ ] </li> | <li>[x] </li> | <li>[x] </li> | <li>[x] </li> |
-| [Generate definition](#generate-definition)     | <li>[x] </li> | <li>[x] </li> | <li>[x] </li> | <li>[x] </li> |
+| Features | [Idris2-LSP](https://github.com/idris-community/idris2-lsp) | [idris2-vim](https://github.com/edwinb/idris2-vim)  | [idris2-mode](https://github.com/idris-community/idris2-mode) |
+| --- |:---:| :---:|:---:|
+| [Go to definition](#go-to-definition)           | <li>[x] </li> | <li>[ ] </li> | <li>[x] </li> |
+| [Case split](#case-split)                       | <li>[x] </li> | <li>[x] </li> | <li>[x] </li> |
+| [Get type](#get-type)                           | <li>[x] </li> | <li>[x] </li> | <li>[x] </li> |
+| [Get documentation](#get-documentation)         | <li>[x] </li> | <li>[x] </li> | <li>[ ] </li> |
+| [Get definition](#get-definition)               | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> |
+| [Autocomplete](#autocomplete)                   | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> |
+| [Proof search](#proof-search)                   | <li>[x] </li> | <li>[x] </li> | <li>[x] </li> |
+| [Skeleton definition](#skeleton-definition)     | <li>[x] </li> | <li>[x] </li> | <li>[x] </li> |
+| [Jump to next hole](#jump-to-next-hole)         | <li>[x] </li> | <li>[ ] </li> | <li>[ ] </li> |
+| [Hole list](#jump-to-next-hole)                 | <li>[x] </li> | <li>[ ] </li> | <li>[x] </li> |
+| [Suggest hole names](#suggest-hole-names)       | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> |
+| [Compiler history](#compiler-history)           | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> |
+| [Search from signature](#Search-from-signature) | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> |
+| [Coloured code output](#coloured-code-output)   | <li>[x] </li> | <li>[x] </li> | <li>[x] </li> |
+| [A REPL](#repl)                                 | <li>[ ] </li> | <li>[x] </li> | <li>[x] </li> |
+| [Generate definition](#generate-definition)     | <li>[x] </li> | <li>[x] </li> | <li>[x] </li> |
 
 #### Go to definition
 
