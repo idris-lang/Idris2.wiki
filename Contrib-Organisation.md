@@ -35,9 +35,11 @@ Some package managers require specific backends to run (eg, inigo only runs wher
 
   * HVect.idr
     - Ellis: This can be moved to base.
+    - Gallais: It is superseded by All so should probably be deprecated
 
   * IMaybe.idr
     - Ellis: Close, but I think this is not common enough to be in base.
+    - Gallais: It is used in the compiler so should probably go in base.
 
   * InductionRecursion/
     - Ellis: Not general enough, needs to be a separate library.
