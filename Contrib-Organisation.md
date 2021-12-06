@@ -119,6 +119,15 @@ Some package managers require specific backends to run (eg, inigo only runs wher
   * String
     - Ellis: Parsers should definitely be a separate library in my opinion.
 
+  * Telescope
+    - Ellis: Separate lib
+
+  * Tree
+    - Ellis: Nice example but separate lib
+
+  * Vect
+    - Ellis: Some of this shuld definitely be separate, but need to go through every function as some may be suitable for base.
+
 * Debug/
   * Buffer.idr
     - Ellis: I think either this should be moved to base, or a separate "buffer" library should be made containing this and "Data.Buffer".
