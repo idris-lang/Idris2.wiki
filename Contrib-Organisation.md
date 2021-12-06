@@ -17,6 +17,10 @@ Data/
         AtIndex.idr
             - Ellis: I think this is general enough to be moved into base.
 
+Language/
+    JSON/
+        - Ellis: I think this should be moved to a specific JSON library.
+
 Search/
     - Ellis: I think this should be an external library.
 
