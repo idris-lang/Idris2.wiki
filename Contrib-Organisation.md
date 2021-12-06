@@ -27,6 +27,8 @@ Data/
 Decidable/
     Order/
         - Ellis: I'm not 100% on this one, but it sounds like it should be merged into the existing Relation stuff in base.
+    Decidable/ & Finite/
+        - Ellis: Need some secondary input on this one, not sure whether this is suitable for base.
 
 Language/
     JSON/
