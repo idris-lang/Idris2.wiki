@@ -13,7 +13,7 @@ Data/
 
 
 System/
-    Random/
+    Random.idr
         - Ellis: I'm actually not sure about this, I think it's small enough to be moved to base, but I could be swayed either way.
 
 
