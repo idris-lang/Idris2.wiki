@@ -57,7 +57,10 @@ Some package managers require specific backends to run (eg, inigo only runs wher
 
   * List/
     * Algebra.idr
-      - Whatever happens with "Control.Algebra", this should go with it.
+      - Ellis: Whatever happens with "Control.Algebra", this should go with it.
+
+    * Alternating.idr
+      - Ellis: Should be in an external library.
 
     * AtIndex.idr
       - Ellis: I think this is general enough to be moved into base.
