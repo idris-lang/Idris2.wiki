@@ -56,6 +56,9 @@ Some package managers require specific backends to run (eg, inigo only runs wher
       - Ellis: Ideal candidate for a standalone library.
 
   * List/
+    * Algebra/
+      - Whatever happens with "Control.Algebra", this should go with it.
+
     * AtIndex.idr
       - Ellis: I think this is general enough to be moved into base.
 
