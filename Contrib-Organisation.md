@@ -40,6 +40,9 @@ Data/
     IMaybe.idr
         - Ellis: Close, but I think this is not common enough to be in base.
 
+    InductionRecursion/
+        - Ellis: Not general enough, needs to be a separate library.
+
     List/
         AtIndex.idr
             - Ellis: I think this is general enough to be moved into base.
