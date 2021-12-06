@@ -87,6 +87,8 @@ Some package managers require specific backends to run (eg, inigo only runs wher
             Blah => code requiring proof that foobar 3 === Blah
             Blar => code requiring proof that foobar 3 === Blar
 
+    - Gallais: we should first make sure that the `with..proof` is not buggy e.g. that we don't suffer from https://github.com/agda/agda/issues/5668
+
   * PreorderReasoning/
     - Ellis: Equational reasoning seems general enough to move to base. Not sure where exactly it should be moved to though.
     - @ohad: I think the plan is to have language support for equational reasoning that would make this defunct.
