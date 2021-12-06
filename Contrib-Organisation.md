@@ -11,6 +11,12 @@ Data/
         AtIndex.idr
             - Ellis: I think this is general enough to be moved into base.
 
+
+System/
+    Random/
+        - Ellis: I'm actually not sure about this, I think it's small enough to be moved to base, but I could be swayed either way.
+
+
 Text/
     - Ellis: Most of this could just be refactored into a standalone parsing library.
 
