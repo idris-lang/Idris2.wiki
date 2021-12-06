@@ -47,6 +47,9 @@ Data/
         Order.idr
             - Ellis: Not sure about this, need secondary input.
 
+    Late.idr
+        - Ellis: This is concise enough to be in base, but I'm not sure its commonly used enough to warrant it. Need others input.
+
     List/
         AtIndex.idr
             - Ellis: I think this is general enough to be moved into base.
