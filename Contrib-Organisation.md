@@ -5,7 +5,7 @@ Text/
     PrettyPrint/
         - I think this should also be a standalone library.
 
-    Levenshtein/
+    Distance/
         - I think this should be a standalone library. It's only small, so there's an argument for bundling it with other things.
 
 Data/
