@@ -19,11 +19,11 @@ We will meet on Monday morning 10am for an introductory session, and form breako
 * 06.12 - 10:00 (UTC+0): Introduction
 * 06.12 - 10:30 (UTC+0): How to broadcast your presentation with OBS
 * 06.12 - 11:00 (UTC+0): "Dependent Types for APL: An Experience Report"
+* 07.12 - 15:00 (UTC+0): [Idris Data Science Infrastructure](https://vetss.org.uk/type-driven-data-science-infrastructure-for-idris2/)
 * 10.12 - 15:00 (UTC+0): Show & Tell + Conclusion
 
 ### Talk proposals
 
-* Ohad Kammar / Robert Wright: [Data science infrastructure for Idris2](https://vetss.org.uk/type-driven-data-science-infrastructure-for-idris2/): project summary
 * Edwin Brady: Compile time evaluation via Scheme
 
 ### Project ideas
