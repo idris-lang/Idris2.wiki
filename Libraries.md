@@ -76,6 +76,7 @@ Here are some third-party libraries for Idris2:
 | sdl | Experimental bindings to libsdl2 | [ShinKage/idris2-sdl](https://github.com/ShinKage/idris2-sdl) |
 | Graphic Library | Painless 2D vector graphics, animations and simulations APIs. Bindings to SDL2 SDL2_image SDL2_ttf SDL2_gfx. | [ECburx/IdrisGL](https://github.com/ECburx/IdrisGL)
 | Graphviz/DOT Parser | Lexer+Parser for the Graphviz/DOT language (`.gv` files) | [CodingCellist/idris2-dot-parse](https://github.com/CodingCellist/idris2-dot-parse) |
+| Collie | Command line argument parsing library | [ohad/collie](https://github.com/ohad/collie) |
 
 ### Package Management
 
