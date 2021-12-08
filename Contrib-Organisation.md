@@ -59,10 +59,12 @@ Some package managers require specific backends to run (eg, inigo only runs wher
   * HVect.idr
     - Ellis: This can be moved to base.
     - Gallais: It is superseded by All so should probably be deprecated
+    - Matt: Agree about deprecating, though `List.Quantifiers.All` has an `HList` alias and that might be a good addition to `Vect.Quantifiers.All` just because of the name familiarity. There are a few utility functions that I think are worth porting regardless before moving to delete `HVect` from contrib.
 
   * IMaybe.idr
     - Ellis: Close, but I think this is not common enough to be in base.
     - Gallais: It is used in the compiler so should probably go in base.
+    - Matt: I wonder if we need a stronger motivator than being used by the compiler (which I don't doubt IMaybe has). `Text.Parser` is also used by the compiler (not _exactly_ the contrib one, but a pretty identical version) but I feel pretty good about that getting split off into it's own library.
 
   * InductionRecursion/
     - Ellis: Not general enough, needs to be a separate library.
@@ -70,9 +72,11 @@ Some package managers require specific backends to run (eg, inigo only runs wher
   * Int/
     * Order.idr
       - Ellis: Not sure about this, need secondary input.
+      - Matt: I'm open to being outvoted or outranked, but my gut here is to move this into a separate library. On one hand, it conceptually fits nicely with `Nat.Order` and `Fin.Order` but on the other hand I'd wager it is _much_ less commonly used.
 
   * Late.idr
     - Ellis: This is concise enough to be in base, but I'm not sure its commonly used enough to warrant it. Need others input.
+    - Matt: Feels like a batteries included addition rather than a more minimalist take; I lean toward not moving this to base.
 
   * Linear/
     * Array.idr
@@ -90,6 +94,7 @@ Some package managers require specific backends to run (eg, inigo only runs wher
 
     * Elem/
       - Ellis: I think some of these functions are useful enough to arguably fit into base. But I'm not sure on this one.
+      - Matt: Agreed. It's not much to add and I always lean toward having proofs in base as long as they aren't too esoteric. Definitely a personal preference of mine, though.
 
     * Equalities.idr
       - Ellis: Some of these functions can maybe be moved to base.
@@ -144,6 +149,7 @@ Some package managers require specific backends to run (eg, inigo only runs wher
 
   * SortedMap
     - Ellis: Separate lib
+    - Matt: I think I would vote we promote this and the `SortedSet` to base. One argument could be along the lines raised above that they are useful enough to see use in the compiler. I think I've heard that folks would ideally like to see a shared interface for maps rather than settling on this one implementation, but I would personally rather take this because it's useful and somewhat proven and we have it right now and accept the possibility that at some point in the future we want to discuss a breaking change or removal in favor of something else.
 
   * SortedSet
     - Ellis: Separate lib
@@ -153,6 +159,7 @@ Some package managers require specific backends to run (eg, inigo only runs wher
 
   * String
     - Ellis: Parsers should definitely be a separate library in my opinion.
+    - Matt: Agreed.
 
   * Telescope
     - Ellis: Separate lib
@@ -168,6 +175,7 @@ Some package managers require specific backends to run (eg, inigo only runs wher
 
   * Void
     - Ellis: Perhaps these should be moved to base?
+    - Matt: Maybe? `absurdity` is just `absurd` with explicit zero-quantity. `contradiction` seems a little more useful. I suppose I'd use it if I ever remembered to.
 
 * Debug/
   * Buffer.idr
@@ -207,6 +215,7 @@ Some package managers require specific backends to run (eg, inigo only runs wher
 * System/
   * Random.idr
     - Ellis: I'm actually not sure about this, I think it's small enough to be moved to base, but I could be swayed either way.
+    - Matt: I could go either way too since I use `Random` infrequently enough to be on the fence but when I do use it I find it a pretty intuitive thing to live alongside file IO and access to system time and whatnot (so I vote move to base).
 
   * Path.idr
     - Ellis: In it's current state, I don't like the idea of this being in base since it relies on the parsing library. Perhaps it would be better if the file APIs dealt with a "FilePath" data type rather than raw strings in the first place, potentially alleviating the need for this in the first place?
@@ -216,6 +225,7 @@ Some package managers require specific backends to run (eg, inigo only runs wher
 
   * Future.idr
     - Ellis: I think this should be moved to base.
+    - Matt: Tough call because this is really just the _first_ high level concurrent currency to be introduced so it's unfortunate to bless it just for that reason; then again, the test framework depends on it, so moving it out of this project seems like a bit of a drastic idea.
 
 
 * Text/
