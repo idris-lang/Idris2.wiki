@@ -4,3 +4,4 @@ Every month on the Idris discord server a member of the community shares their e
 - 05.08.2021: Domain Driven Design Made Dependently Typed https://www.youtube.com/watch?v=QBj-4K-l-sg
 - 09.10.2021: Introduction to JVM backend for Idris 2 https://www.youtube.com/watch?v=kSIUsBQS3EE
 - 04.11.2021: Compiling Idris via Malfunction (Not recorded)
+- 06.12.2021: Dependent Types for APL: An Experience Report (Not recorded)
