@@ -41,8 +41,8 @@ Some things you might choose to work on during the week (please add any you can 
 
 Tell us what you did during the week (Friday 3PM UTC+0).  Add your name here if you have something you want to show or contact either @Andre on discord, any time before the start.
 
-Ellis (sirdi package manager)
-Gallais (imports)
+* Ellis (sirdi package manager)
+* Gallais (imports)
 
 ## Participants/Registration
 
