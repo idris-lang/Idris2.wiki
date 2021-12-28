@@ -86,3 +86,9 @@ Here are some third-party libraries for Idris2:
 | inigo | Package manager | [idris-community/inigo](https://github.com/idris-community/inigo) |
 | sae | Build tool and package manager | [DoctorRyner/sae](https://github.com/DoctorRyner/sae) |
 | idris2-pkgs | An unofficial Idris2 package repository for Nix | [claymager/idris2-pkgs](https://github.com/claymager/idris2-pkgs) |
+
+### Network
+
+| Package | Description | Repository |
+| ------- | ----------- | ---------- |
+| idris2-tls | TLS implementation in Idris2 | [octeep/idris2-tls](https://github.com/octeep/idris2-tls) |
