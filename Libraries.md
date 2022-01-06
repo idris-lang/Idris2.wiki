@@ -85,6 +85,7 @@ Here are some third-party libraries for Idris2:
 
 | Package | Description | Repository |
 | ------- | ----------- | ---------- |
+| sirdi | Package manager for idris | [eayus/sirdi](https://github.com/eayus/sirdi) |
 | inigo | Package manager | [idris-community/inigo](https://github.com/idris-community/inigo) |
 | sae | Build tool and package manager | [DoctorRyner/sae](https://github.com/DoctorRyner/sae) |
 | idris2-pkgs | An unofficial Idris2 package repository for Nix | [claymager/idris2-pkgs](https://github.com/claymager/idris2-pkgs) |
