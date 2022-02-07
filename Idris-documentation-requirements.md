@@ -8,6 +8,8 @@ Documentation for idris2 is sparse and hard to find, it is sometimes completely 
 
 ## Existing tutorials:
 
+- [functional programming in idris2](https://github.com/stefan-hoeck/idris2-tutorial)
+
 ## Documentation we wish we had:
 - a FAQ
 - a cookbook
