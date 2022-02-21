@@ -14,6 +14,7 @@ Documentation for idris2 is sparse and hard to find, it is sometimes completely 
 ## Documentation we wish we had:
 - a FAQ
 - a cookbook
+- a BNF grammar defining Idris language syntax
 - a tutorial on quantities
 - a tutorial that does not require Haskell knowledge
 - a tutorial for writing servers and using network primitives
