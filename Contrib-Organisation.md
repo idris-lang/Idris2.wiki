@@ -11,12 +11,12 @@ Some package managers require specific backends to run (eg, inigo only runs wher
 
 @ohad: I included some immediate dimensions for comparison off the top of my head, please add additional relevant ones!
 
-| Package | Source language | Dependencies | Packages from Git | scheme | racket | refC | nodeJS | notes |
-|---------|-----------------|--------------|-------------------|--------|--------|------|--------|-------|
-| [inigo](https://github.com/idris-community/inigo) | Idris2          | [idris2, idris2api](https://github.com/idris-lang/Idris2),[idrall](https://github.com/alexhumphreys/idrall) | ? | ✘ | ✘ | ✘ | ✓ |
-| [elba](https://github.com/elba/elba) | Rust | N/A | ? | ✘ | ✘ | ✘ | ✘ | Only supports idris1 projects, needs porting |
-| [idris2-pkgs](https://github.com/claymager/idris2-pkgs) | Nix | nix-2-? | ? | - | - | - | - | |
-| [sirdi](https://github.com/eayus/sirdi) | Idris2 | [collie](https://github.com/ohad/collie) | ✓ | ✓ | ✓ | ✓ | ✓ | Still rough around the edges |
+| Package | Source language | Dependencies | Packages from Git | scheme | racket | refC | nodeJS | maturity | notes |
+|---------|-----------------|--------------|-------------------|--------|--------|------|--------|----------|--------|
+| [inigo](https://github.com/idris-community/inigo) | Idris2          | [idris2, idris2api](https://github.com/idris-lang/Idris2),[idrall](https://github.com/alexhumphreys/idrall) | ? | ✘ | ✘ | ✘ | ✓ | ✓ |
+| [elba](https://github.com/elba/elba) | Rust | N/A | ? | ✘ | ✘ | ✘ | ✘ | N/A | Only supports idris1 projects, needs porting |
+| [idris2-pkgs](https://github.com/claymager/idris2-pkgs) | Nix | nix-2-? | ? | - | - | - | - | ✓ | |
+| [sirdi](https://github.com/eayus/sirdi) | Idris2 | [collie](https://github.com/ohad/collie) | ✓ | ✓ | ✓ | ✓ | ✓ | ✘ | Still rough around the edges, unknown ETA to support basic functionality |
 
 
 # Detailed analysis of `contrib`
