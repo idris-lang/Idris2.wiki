@@ -21,7 +21,7 @@ Some things which would be useful beyond the language core are:
     to lex!
 * An alternative, high performance, back end. OCaml seems worth a try. Or maybe [GRIN](https://grin-compiler.github.io/).
   These should be implemented via the Idris 2 API, rather than as part of the main Idris 2 repo.
-* More libraries, which can be added to the list on [[Libraries]]
+* More libraries, which can be added to the list of [[Libraries|1 [Language] Libraries]]
 
 ## Feature requests
 
