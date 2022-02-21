@@ -1,3 +1,5 @@
+Todo: rephrase this to be used as a "getting started" page
+
 # How to contribute during hacktoberfest
 
 This month is [Hacktoberfest](https://hacktoberfest.digitalocean.com), and that's a great opportunity to start contributing to Idris2!
