@@ -151,6 +151,7 @@ Some package managers require specific backends to run (eg, inigo only runs wher
   * SortedMap
     - Ellis: Separate lib
     - Matt: I think I would vote we promote this and the `SortedSet` to base. One argument could be along the lines raised above that they are useful enough to see use in the compiler. I think I've heard that folks would ideally like to see a shared interface for maps rather than settling on this one implementation, but I would personally rather take this because it's useful and somewhat proven and we have it right now and accept the possibility that at some point in the future we want to discuss a breaking change or removal in favor of something else.
+    - Andre: I agree with Matt here, `SortedMap` is the closest thing we have to a `Dictionary` type which is a primitive expected to be available in most programming languages by default, so it should be in `base`. We have a slight issue about exporting a common interface between the dependent and the non-dependent version though. I would be infavor of including just the dependent version of SortedMap and introduce a non-dependent interface for other types of dictionaries (Hashmaps/non-dependent sorted map).
 
   * SortedSet
     - Ellis: Separate lib
