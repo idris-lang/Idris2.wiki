@@ -8,6 +8,10 @@ We have a discord channel
 
 * https://discord.gg/UX68fDs2jc
 
+Here a list of talks organised by the community about Idris:
+
+* [[Community talks|2 [Community] Idris Community talks]]
+
 The Next Idris developer meeting just concluded, see you next time!
 
 * [[Idris Developers Meeting, December 2021|2 [Community] Idris Developers Meeting, December 2021]]
