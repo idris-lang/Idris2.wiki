@@ -72,6 +72,6 @@ Building Idris with the latest release does the following:
 * build the Idris compiler with the latest release compiler (using that compiler's version of the standard libraries)
 * build the standard libraries with the freshly built Idris compiler
 
-Therefore, the current compiler sources must not use data types or functions from the standard libraries that were not yet there in latest release version.
+Therefore, the current compiler sources must not use data types or functions from the standard libraries that were not yet there in the latest release version.
 
 So, if we add new stuff to the compiler, we must wait until the next (minor) release before this stuff can be used in the standard libraries. Likewise, if we add new stuff to the standard libraries, we must wait until the next minor release before this stuff can be used in the compiler sources. The latter means that we often have to temporarily duplicate new functions from the standard libraries in the compiler sources.
