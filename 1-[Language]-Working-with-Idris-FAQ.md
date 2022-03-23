@@ -55,3 +55,23 @@ make install
 ```
 
 You can check which libraries are installed the idris prefix. Usually `$(HOME)/.idris2/idris-0.2.0/` (`idris-0.2.0` might be different if you're working on a higher version)
+
+## I added some fancy stuff to the compiler/standard libraries but CI complains when I use my new additions in the standard libs/compiler!
+
+During continuous integration (CI) we verify that the current version of the compiler and standard libraries can be built both with the current bootstrap compiler and the latest release version of the compiler. Building with the bootstrap compiler goes through the following steps:
+
+* build prelude
+* build base (using previously built prelude)
+* build contrib and other libs (using previously built prelude and base)
+* build the Idris compiler using the previously built standard libraries
+
+Since the bootstrap compiler does not come with its own sets of standard libraries, it must first build these before it can build the current Idris compiler. Therefore, the standard libraries must not use recent stuff, about which the bootstrap compiler knows nothing.
+
+Building Idris with the latest release does the following:
+
+* build the Idris compiler with the latest release compiler (using that compiler's version of the standard libraries)
+* build the standard libraries with the freshly built Idris compiler
+
+Therefore, the current compiler sources must not use data types or functions from the standard libraries that were not yet there in latest release version.
+
+So, if we add new stuff to the compiler, we must wait until the next (minor) release before this stuff can be used in the standard libraries. Likewise, if we add new stuff to the standard libraries, we must wait until the next minor release before this stuff can be used in the compiler sources. The latter means that we often have to temporarily duplicate new functions from the standard libraries in the compiler sources.
