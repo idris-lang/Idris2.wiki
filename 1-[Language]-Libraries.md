@@ -96,3 +96,9 @@ Here are some third-party libraries for Idris2:
 | Package | Description | Repository |
 | ------- | ----------- | ---------- |
 | idris2-tls | TLS implementation in Idris2 | [octeep/idris2-tls](https://github.com/octeep/idris2-tls) |
+
+### Web
+
+| Package | Description | Repository |
+| ------- | ----------- | ---------- |
+| tyttp | A type safe experimental web framework for idris2 targeting node js | [kbertalan/tyttp](https://github.com/kbertalan/tyttp) |
