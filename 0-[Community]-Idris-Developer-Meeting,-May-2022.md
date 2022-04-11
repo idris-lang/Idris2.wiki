@@ -53,6 +53,7 @@ In discord you can add it to your description. Participants are reminded that we
 * Ohad Kammar, ohad, UTC +01:00
 * Andre Videla, Andre, UTC +01:00
 * Michael Messer, michaelmesser, UTC -04:00
+* Joey Eremondi, JoeyEremondi, UTC -06:00.  
 
 [DISCORD]: https://discord.gg/UX68fDs2jc
 [GT]: gather.town
