@@ -49,7 +49,7 @@ or join the discord and select the 🏰 emoji in the #roles channel
 Please also consider adding your timezone, so that we can avoid scheduling too many things when people are asleep. 
 In discord you can add it to your description. Participants are reminded that we expect the [Idris Community Standards](https://www.idris-lang.org/pages/community-standards.html) to be upheld throughout.
 
-* Thomas Hansen, CodingCellist, UTC +01:00
+* Thomas Hansen, CodingCellist, UTC +02:00
 * Ohad Kammar, ohad, UTC +01:00
 * Andre Videla, Andre, UTC +01:00
 
