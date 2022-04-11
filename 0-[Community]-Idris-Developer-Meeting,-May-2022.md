@@ -29,6 +29,7 @@ Some things you might choose to work on during the week (please add any you can 
 * The Idris2 Language Server Protocol (LSP)
 * Error reflection
 * Fixing open issues
+* Debugging runtime programs
 
 <!--
 ## Show and Tell
