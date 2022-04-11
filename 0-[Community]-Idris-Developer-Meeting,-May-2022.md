@@ -30,6 +30,8 @@ Some things you might choose to work on during the week (please add any you can 
 * Error reflection
 * Fixing open issues
 * Debugging runtime programs
+* [Official package manager](https://github.com/eayus/sirdi/)
+* IDE protocol client
 
 <!--
 ## Show and Tell
