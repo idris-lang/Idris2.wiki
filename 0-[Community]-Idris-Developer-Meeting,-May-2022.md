@@ -48,7 +48,7 @@ Please also consider adding your timezone, so that we can avoid scheduling too m
 In discord you can add it to your description. Participants are reminded that we expect the [Idris Community Standards](https://www.idris-lang.org/pages/community-standards.html) to be upheld throughout.
 
 * Thomas Hansen, CodingCellist, UTC +01:00
-
+* Ohad Kammar, ohad, UTC +01:00
 
 [DISCORD]: https://discord.gg/UX68fDs2jc
 [GT]: gather.town
