@@ -1,0 +1,53 @@
+**N.B. This event is still being planned, so some of the details on this page are likely to update in the near future. But the dates are correct and the meeting _is_ happening**  : )
+
+## Date
+
+Monday 16th of May - Friday 20th of May 2022
+
+## Aim
+
+TBD (in general: just having a week to say "sorry, I'm away at the IDM then" and focusing on hacking on Idris)
+
+## Location
+
+The event will take place on the [idris2 discord][DISCORD], social events will happen on [gather.town][GT] - the exact link will be shared on discord. No registration is required, just join the discord server and all the information will be shared on the following channels:
+- #:loudspeaker: | announcements
+- #:spiral_calendar: | events
+
+## Format
+
+The format will be similar to the previous IDM. There will be talks, discussions, coding sessions and time for socialising in the Idris Castle. The programme is yet to be determined, but will evolve and be updated here. If you have a suggestion for a talk you want to give, or have a discussion topic to propose, please add those below. Last time, talks happened in the middle of the week on Wednesday but there is no strong rule.
+
+### Programme
+
+TBD
+
+### Project ideas
+
+Some things you might choose to work on during the week (please add any you can think of):
+
+* The Idris2 Language Server Protocol (LSP)
+* Error reflection
+* Fixing open issues
+
+<!--
+## Show and Tell
+
+Tell us what you did during the week (Friday 3PM UTC+0).  Add your name here if you have something you want to show or contact either @Andre on discord, any time before the start.
+-->
+
+## Participants/Registration
+
+If you plan to attend and have joined the discord, but still want some form of "registration" you can list your name and/or github username below.
+<!--
+or join the discord and select the 🏰 emoji in the #roles channel
+-->
+
+Please also consider adding your timezone, so that we can avoid scheduling too many things when people are asleep. 
+In discord you can add it to your description. Participants are reminded that we expect the [Idris Community Standards](https://www.idris-lang.org/pages/community-standards.html) to be upheld throughout.
+
+* Thomas Hansen, CodingCellist, UTC +01:00
+
+
+[DISCORD]: https://discord.gg/UX68fDs2jc
+[GT]: gather.town
