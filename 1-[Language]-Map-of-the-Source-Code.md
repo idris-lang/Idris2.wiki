@@ -30,6 +30,8 @@ During code generation in the backends they are compiled to backend code by `sch
 
 The parser and lexer are mainly implemented in [`src/Parser`](https://github.com/idris-lang/Idris2/tree/main/src/Parser). Within that tree, modules named `Source.idr` apply to Idris source code, and modules named `Package.idr` apply to Idris IPKG files. These modules also depend on several standalone types and functions defined in [`src/Libraries/Text`](https://github.com/idris-lang/Idris2/tree/main/src/Libraries/Text).
 
+There is a blog post from 2021 with additional descriptions of these and other related modules: <https://alexhumphreys.github.io/2021/08/29/the-parsers-of-idris2.html>. TODO: that information should be summarized here, and reviewed by an Idris core developer.
+
 ## Idris2 Executable
 
 ### Command Line Options
