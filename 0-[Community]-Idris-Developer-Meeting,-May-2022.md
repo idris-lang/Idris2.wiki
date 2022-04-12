@@ -32,6 +32,7 @@ Some things you might choose to work on during the week (please add any you can 
 * Debugging runtime programs
 * [Official package manager](https://github.com/eayus/sirdi/)
 * IDE protocol client
+* [[Mapping out the source code|1 [Language] Map of the Source Code]]
 
 <!--
 ## Show and Tell
