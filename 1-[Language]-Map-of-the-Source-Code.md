@@ -4,14 +4,22 @@ Trying to fix a bug or hack on a feature but don't know where to start? This pag
 
 ## Interactive Editing
 
-In general, the sources for interactive editing can be found in the [`src/TTImp/Interactive/`](/idris-lang/Idris2/tree/main/src/TTImp/Interactive) directory.
+In general, the sources for interactive editing can be found in the [`src/TTImp/Interactive/`](/idris-lang/Idris2/blob/main/src/TTImp/Interactive) directory.
 
 ### Case splitting
 
-The case splitting machinery lives in [`src/TTImp/Interactive/CaseSplit.idr`](/idris-lang/Idris2/tree/main/src/TTImp/Interactive/CaseSplit.idr).
+The case splitting machinery lives in [`src/TTImp/Interactive/CaseSplit.idr`](/idris-lang/Idris2/blob/main/src/TTImp/Interactive/CaseSplit.idr).
 
 ## Logging
 
 ### Adding `log` statements
 
 To add a `log` statement somewhere in the Idris sources, you'll need a log level (e.g. `3`), one of the `knownTopics` from [`src/Core/Options/Logging.idr`](/idris-lang/Idris2/blob/main/src/Core/Options/Log.idr), and a string with the stuff you want to log. You may also be interested in the `coreLift` and/or `coreRun` functions from [`src/Core/Core.idr`](/idris-lang/Idris2/blob/main/src/Core/Core.idr).
+
+## Primitives
+
+### Mapping primitive operations to backend functions
+
+The data type for primitive functions is `PrimFn`, found in [`src/Core/TT.idr`](/idris-lang/Idris2/blob/main/src/Core/TT.idr). These are converted to names by `opName`, and to terms in the `allPrimitives` list, both from [`src/Core/Primitives.idr`](/idris-lang/Idris2/blob/main/src/Core/Primitives.idr). Primitives are added to the compiler context by `addPrimitives` in [`src/Core/InitPrimitives.idr`](/idris-lang/Idris2/blob/main/src/Core/InitPrimitives.idr).
+
+During code generation in the backends they are compiled to backend code by `schOp` from [`src/Compiler/Scheme/Common.idr`](/idris-lang/Idris2/blob/main/src/Compiler/Scheme/Common.idr) (for the scheme backends) and by `jsOp` from [`Compiler.ES.Codegen.idr`](/idris-lang/Idris2/blob/main/src/Compiler/ES/Codegen.idr) (for the JS backends).
