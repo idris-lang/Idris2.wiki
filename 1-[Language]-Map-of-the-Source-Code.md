@@ -25,3 +25,13 @@ To add a `log` statement somewhere in the Idris sources, you'll need a log level
 The data type for primitive functions is `PrimFn`, found in [`src/Core/TT.idr`](/idris-lang/Idris2/blob/main/src/Core/TT.idr). These are converted to names by `opName`, and to terms in the `allPrimitives` list, both from [`src/Core/Primitives.idr`](/idris-lang/Idris2/blob/main/src/Core/Primitives.idr). Primitives are added to the compiler context by `addPrimitives` in [`src/Core/InitPrimitives.idr`](/idris-lang/Idris2/blob/main/src/Core/InitPrimitives.idr).
 
 During code generation in the backends they are compiled to backend code by `schOp` from [`src/Compiler/Scheme/Common.idr`](/idris-lang/Idris2/blob/main/src/Compiler/Scheme/Common.idr) (for the scheme backends) and by `jsOp` from [`Compiler.ES.Codegen.idr`](/idris-lang/Idris2/blob/main/src/Compiler/ES/Codegen.idr) (for the JS backends).
+
+## Idris2 Executable
+
+### Command Line Options
+
+Command line options are define in [`src/Idris/CommandLine.idr`](/idris-lang/Idris2/blob/main/src/Idris/CommandLine.idr).
+They are parsed in function `Idris.CommandLine.getOpts` (function `Idris.CommandLine.getCmdOpts` reads them
+from the list of command line arguments). Module [`src/Idris/SetOptions.idr`](/idris-lang/Idris2/blob/main/src/Idris/SetOptions.idr)
+provides the functionality for processing the command line options specified by the user. This is also where the
+BASH autocompletion script is implemented.
