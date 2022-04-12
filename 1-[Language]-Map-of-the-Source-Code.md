@@ -24,7 +24,11 @@ To add a `log` statement somewhere in the Idris sources, you'll need a log level
 
 The data type for primitive functions is `PrimFn`, found in [`src/Core/TT.idr`](/idris-lang/Idris2/blob/main/src/Core/TT.idr). These are converted to names by `opName`, and to terms in the `allPrimitives` list, both from [`src/Core/Primitives.idr`](/idris-lang/Idris2/blob/main/src/Core/Primitives.idr). Primitives are added to the compiler context by `addPrimitives` in [`src/Core/InitPrimitives.idr`](/idris-lang/Idris2/blob/main/src/Core/InitPrimitives.idr).
 
-During code generation in the backends they are compiled to backend code by `schOp` from [`src/Compiler/Scheme/Common.idr`](/idris-lang/Idris2/blob/main/src/Compiler/Scheme/Common.idr) (for the scheme backends) and by `jsOp` from [`Compiler.ES.Codegen.idr`](/idris-lang/Idris2/blob/main/src/Compiler/ES/Codegen.idr) (for the JS backends).
+During code generation in the backends they are compiled to backend code by `schOp` from [`src/Compiler/Scheme/Common.idr`](/idris-lang/Idris2/blob/main/src/Compiler/Scheme/Common.idr) (for the Scheme backends) and by `jsOp` from [`Compiler.ES.Codegen.idr`](/idris-lang/Idris2/blob/main/src/Compiler/ES/Codegen.idr) (for the JS backends).
+
+## Lexing and Parsing
+
+The parser and lexer are mainly implemented in [`src/Parser`](https://github.com/idris-lang/Idris2/tree/main/src/Parser). Within that tree, modules named `Source.idr` apply to Idris source code, and modules named `Package.idr` apply to Idris IPKG files. These modules also depend on several standalone types and functions defined in [`src/Libraries/Text`](https://github.com/idris-lang/Idris2/tree/main/src/Libraries/Text).
 
 ## Idris2 Executable
 
