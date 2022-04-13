@@ -32,6 +32,51 @@ The parser and lexer are mainly implemented in [`src/Parser`](https://github.com
 
 There is a blog post from 2021 with additional descriptions of these and other related modules: <https://alexhumphreys.github.io/2021/08/29/the-parsers-of-idris2.html>. TODO: that information should be summarized here, and reviewed by an Idris core developer.
 
+## REPL
+
+Functionality implementing the Idris2 REPL is spread across different
+modules. The core functionality (handling REPL commands and
+printing the results) is in module [Idris.REPL](/idris-lang/Idris2/blob/main/src/Idris/REPL.idr).
+Available REPL commands are encoded in data type `REPLCmd` in module
+[Idris.Syntax](/idris-lang/Idris2/blob/main/src/Idris/Syntax.idr).
+Module [`Idris.REPL.Common`](/idris-lang/Idris2/blob/main/src/Idris/REPL/Common.idr)
+has data types and functionality for describing the current
+state of the REPL, while options affecting how the REPL operates can be found in
+[`Idris.REPL.Opts`](/idris-lang/Idris2/blob/main/src/Idris/REPL/Opts.idr)
+
+## Packages
+
+Module [`Idris.Package`](/idris-lang/Idris2/blob/main/src/Idris/Package.idr) is the
+entry point for all package related stuff. It defines the grammar of
+`.ipkg` files as well as handlers for the different package related commands
+like `--build` or `--typecheck`.
+
+The fields available in `.ipkg` files are defined via data
+type [`Idris.Package.Types.PkgDesc`](/idris-lang/Idris2/blob/main/src/Idris/Package/Types.idr).
+
+Finally, module [`Idris.Package.Init`](/idris-lang/Idris2/blob/main/src/Idris/Package/Init.idr)
+implements the `--init` command for interactively generating a
+new `.ipkg` file in a project.
+
+### Documentation
+
+Modules in folder `src/Idris/Doc` implement the different forms of documentation
+available in Idris. Module [`Idris.Doc.String`](/idris-lang/Idris2/blob/main/src/Idris/Doc/String.idr)
+provides functionality for pretty printing doc strings from source files
+(using the pretty printer from [`Libraries.Text.PrettyPrint.Prettyprinter`](/idris-lang/Idris2/blob/main/src/Libraries.Text.PrettyPrint.Prettyprinter)),
+but also provides documentation when running `:doc` in the REPL
+(via function `getDocs`).
+In module [`Idris.Doc.HTML`](/idris-lang/Idris2/blob/main/src/Idris/Doc/HTML.idr)
+prettified doc strings are rendered to HTML when running `idris2 --mkdoc`.
+Modules [`Idris.Doc.Annotations`](/idris-lang/Idris2/blob/main/src/Idris/Doc/Annotations.idr),
+[`Idris.Doc.Brackets`](/idris-lang/Idris2/blob/main/src/Idris/Doc/Brackets.idr), and
+[`Idris.Doc.Keywords`](/idris-lang/Idris2/blob/main/src/Idris/Doc/Keywords.idr)
+provide documentation for additional concepts available via the
+`:doc` command in the REPL.
+Finally, module
+[`Idris.Doc.Display`](/idris-lang/Idris2/blob/main/src/Idris/Doc/Display.idr)
+provides pretty printers for Idris terms and definitions.
+
 ## Idris2 Executable
 
 ### Command Line Options
