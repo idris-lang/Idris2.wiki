@@ -58,6 +58,7 @@ In discord you can add it to your description. Participants are reminded that we
 * Joey Eremondi, JoeyEremondi, UTC -06:00.  
 * Johann Rudloff, cypheon, UTC +02:00
 * Edwin Brady, edwinb, UTC +01:00
+* Ruslan, Russoul, UTC +04:00
 
 [DISCORD]: https://discord.gg/UX68fDs2jc
 [GT]: gather.town
