@@ -33,6 +33,7 @@ Some things you might choose to work on during the week (please add any you can 
 * [Official package manager](https://github.com/eayus/sirdi/)
 * IDE protocol client
 * [[Mapping out the source code|1 [Language] Map of the Source Code]]
+* New core implementation
 
 <!--
 ## Show and Tell
@@ -56,6 +57,7 @@ In discord you can add it to your description. Participants are reminded that we
 * Michael Messer, michaelmesser, UTC -04:00
 * Joey Eremondi, JoeyEremondi, UTC -06:00.  
 * Johann Rudloff, cypheon, UTC +02:00
+* Edwin Brady, edwinb, UTC +01:00
 
 [DISCORD]: https://discord.gg/UX68fDs2jc
 [GT]: gather.town
