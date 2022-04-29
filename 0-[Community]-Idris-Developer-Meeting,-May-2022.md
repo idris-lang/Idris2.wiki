@@ -34,6 +34,7 @@ Some things you might choose to work on during the week (please add any you can 
 * IDE protocol client
 * [[Mapping out the source code|1 [Language] Map of the Source Code]]
 * New core implementation
+  * Quantity annotations on applications
 
 <!--
 ## Show and Tell
