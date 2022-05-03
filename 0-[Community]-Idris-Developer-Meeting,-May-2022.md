@@ -64,6 +64,7 @@ In discord you can add it to your description. Participants are reminded that we
 * Stefan Höck, stefan-hoeck, UTC +02:00
 * Guillaume Allais, gallais, UTC +01:00
 * Giuseppe Lomurno, ShinKage, UTC +02:00
+* Donovan Crichton, Donovan, UTC +01:00
 
 [DISCORD]: https://discord.gg/UX68fDs2jc
 [GT]: gather.town
