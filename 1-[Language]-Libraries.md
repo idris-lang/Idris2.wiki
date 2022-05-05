@@ -23,7 +23,7 @@ Here are some third-party libraries for Idris2:
 | idris2-xml       | XML | [madman-bob/idris2-xml](https://github.com/madman-bob/idris2-xml) | ? |
 | indexed          | Indexed Functor, Applicative, Monad, etc. | [mattpolzin/idris-indexed](https://github.com/mattpolzin/idris-indexed) | ? |
 | typed-containers | Verified Red-Black Tree (and hopefully others in the future) | [L-as/rbtree](https://github.com/L-as/rbtree) | ? |
-| dinwiddy         | N-Dimensional Arrays for Idris 2 (+ matrixes) | [bobbbay/dinwiddy](https://github.com/bobbbay/dinwiddy) | ? |
+| dinwiddy         | Dependently typed N-dimensional array type signatures for Idris (2) | [bobbbay/dinwiddy](https://github.com/bobbbay/dinwiddy) | ? |
 | snocvect         | A vector type with reverse-vect semantics | [mattpolzin/idris-snocvect](https://github.com/mattpolzin/idris-snocvect) | ☑️ |
 
 ### Testing
