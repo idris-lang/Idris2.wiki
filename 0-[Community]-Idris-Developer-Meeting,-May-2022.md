@@ -33,7 +33,7 @@ Some things you might choose to work on during the week (please add any you can 
 * [Official package manager](https://github.com/eayus/sirdi/)
 * IDE protocol client
 * [[Mapping out the source code|1 [Language] Map of the Source Code]]
-* New core implementation
+* New core implementation ([contribution wish-list](https://github.com/edwinb/Yaffle/blob/main/CONTRIBUTING.md))
   * Quantity annotations on applications
 
 <!--
