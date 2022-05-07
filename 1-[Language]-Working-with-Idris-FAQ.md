@@ -2,7 +2,7 @@
 
 Sometimes while working with the compiler you might encounter some weird errors. Or sometimes you might wonder about how to do something specific. Here is a list of how to solve some of the most common problems.
 
-## I can't bootstrap! `idris2-boot.so: no such file or directory
+## I can't bootstrap! `idris2-boot.so: no such file or directory`
 
 If you are not on linux and try running `make bootstrap SCHEME=scheme` you might find this error:
 
@@ -17,7 +17,7 @@ make: *** [bootstrap-build] Error 2
 
 This tells you that the bootstrapping process cannot find `realpath`, for this you need `coreutils`, you can install it on mac OS with `brew install coreutils` or by using your local package manager to download either `realpath` or `coreutils`.
 
-More about how to install on the[INSTALL.md](https://github.com/idris-lang/Idris2/blob/master/INSTALL.md) tutorial.
+More about how to install on the [`INSTALL.md`](https://github.com/idris-lang/Idris2/blob/master/INSTALL.md) tutorial.
 
 ## How can I see logs of what the compiler is doing?
 
