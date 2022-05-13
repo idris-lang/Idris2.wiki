@@ -4,6 +4,10 @@ Trying to fix a bug or hack on a feature but don't know where to start? This pag
 
 Didn't find what you were looking for and then spent ages searching for it with `rg` (or `grep`) and `find`? Please add it here to save the next person (and your future self) the trouble!
 
+## Documentation notes
+
+https://github.com/idris-lang/Idris2/blob/main/docs/source/implementation/overview.rst
+
 ## Interactive Editing
 
 In general, the sources for interactive editing can be found in the [`src/TTImp/Interactive/`](/idris-lang/Idris2/blob/main/src/TTImp/Interactive) directory.
