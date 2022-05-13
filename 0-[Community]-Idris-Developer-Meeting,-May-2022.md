@@ -22,6 +22,7 @@ The format will be similar to the previous IDM. There will be talks, discussions
 
 - Monday 16/05/2022 10:00 UTC+1: Introduction
 - Monday 16/05/2022 13:00 UTC+1: OBS tutorial
+- Monday 16/05/2022 16:30 UTC+0: FFI and GC discussion
 - Friday 20/05/2022 15:00 UTC+1: Show & Tell + Conclusion
 
 ### Project ideas
