@@ -1,4 +1,4 @@
-**N.B. This event is still being planned, so some of the details on this page are likely to update in the near future. But the dates are correct and the meeting _is_ happening**  : )
+
 
 ## Date
 
