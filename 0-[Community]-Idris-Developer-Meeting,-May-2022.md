@@ -23,7 +23,7 @@ The format will be similar to the previous IDM. There will be talks, discussions
 - Monday 16/05/2022 10:00 UTC+1: Introduction
 - Monday 16/05/2022 13:00 UTC+1: OBS tutorial
 - Monday 16/05/2022 17:30 UTC+1: FFI and GC discussion
-- Friday 20/05/2022 15:00 UTC+1: Show & Tell + Conclusion
+- Friday 20/05/2022 15:00 UTC+1: [Show & Tell](#show-and-tell-friday-1500-utc-1) + Conclusion
 
 ### Project ideas
 
@@ -40,11 +40,11 @@ Some things you might choose to work on during the week (please add any you can 
   * Quantity annotations on applications
 * FFI and GC discussion (Monday 1630 UTC)
 
-<!--
-## Show and Tell
+## Show and Tell (Friday 15:00 UTC +1)
 
-Tell us what you did during the week (Friday 3PM UTC+0).  Add your name here if you have something you want to show or contact either @Andre on discord, any time before the start.
--->
+Tell us what you did during the week!  Add your name here if you have something you want to show or contact one of the other moderators on discord, any time before the start.
+
+- 
 
 ## Participants/Registration
 
