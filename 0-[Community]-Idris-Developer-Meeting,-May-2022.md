@@ -47,6 +47,7 @@ Tell us what you did during the week!  Add your name here if you have something 
 - Tom Harley: Sinter
 - Guillaume Allais: typesetting literate Idris files
 - Thomas Dziedzic: Cookbook
+- Johann Rudloff: A CPS-based IR for the LLVM Backend
 
 ## Participants/Registration
 
