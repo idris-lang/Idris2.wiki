@@ -10,13 +10,17 @@ Documentation for idris2 is sparse and hard to find, it is sometimes completely 
 
 - [Functional programming in idris2](https://github.com/stefan-hoeck/idris2-tutorial)
 - [Learn idris](https://learn-idris.net/)
+- [The cookbook](https://idris2.readthedocs.io/en/latest/cookbook/index.html)
 
 ## Documentation we wish we had:
-- a FAQ
-- a cookbook
+- a FAQ 
 - a BNF grammar defining Idris language syntax
 - a tutorial on quantities
 - a tutorial that does not require Haskell knowledge
 - a tutorial for writing servers and using network primitives
 - a tutorial for low level programming and FFI
 - a tutorial for how to use the REPL and it's commands
+- More recipes for the cookbook:
+  - make HTTP requests
+  - write command line programs
+  - connect to a database
