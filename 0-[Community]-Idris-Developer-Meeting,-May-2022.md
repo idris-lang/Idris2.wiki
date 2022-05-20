@@ -44,7 +44,7 @@ Some things you might choose to work on during the week (please add any you can 
 
 Tell us what you did during the week!  Add your name here if you have something you want to show or contact one of the other moderators on discord, any time before the start.
 
-- Guillaume Allais: typesetting literate Idris files
+- Guillaume Allais: typesetting literate Idris files & refine command
 - Thomas Dziedzic: pack installer & cookbook
 - Johann Rudloff: A CPS-based IR for the LLVM Backend
 
