@@ -59,6 +59,12 @@ Here are some third-party libraries for Idris2:
 | effect | Fused algebraic effects | [russoul/idris2-effect](https://github.com/Russoul/Idris2-Effect) |
 | freer  | Stack safe, efficient freer monad implementation | [stefan-hoeck/idris2-freer](https://github.com/stefan-hoeck/idris2-freer) |
 
+### Concurrency
+
+| Package | Description | Repository |
+| ------- | ----------- | ---------- |
+| idris2-coop | Simple concurrency without parallelism | [buzden/idris2-coop](https://github.com/buzden/idris2-coop) |
+
 ### Data science
 | Package | Description | Repository |
 | ------- | ----------- | ---------- |
