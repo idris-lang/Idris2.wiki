@@ -21,3 +21,4 @@ This page compile a series of external resources for idris development. Because 
 - https://github.com/dgellow/idris-docker-image
 - https://github.com/alexhumphreys/idris2-dockerfile
 - https://github.com/mattpolzin/idris-docker
+- https://github.com/stefan-hoeck/idris2-pack/pkgs/container/idris2-pack
