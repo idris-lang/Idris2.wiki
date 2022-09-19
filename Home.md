@@ -2,7 +2,7 @@ Welcome to the Idris 2 wiki!
 
 * [[Contributions wanted, feature requests, project ideas|2 [Community] Contributions wanted]]
 
-For information about using Idris2, see the [documentation](https://idris2.readthedocs.io/en/latest/)
+For information about using Idris2, see the [documentation](https://github.com/idris-lang/Idris2/wiki/2-%5BCommunity%5D-Resources#documentation)
 
 We have a discord channel 
 
