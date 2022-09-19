@@ -8,9 +8,10 @@ This page compile a series of external resources for idris development. Because 
 
 ## Documentation
 
-- https://idris2.readthedocs.io/en/latest/index.html
-- https://www.idris-lang.org/docs/idris2/current/base_docs/
-- https://idris2docs.sinyax.net/
+- Official documentation: https://idris2.readthedocs.io/en/latest/index.html
+- Official rendered documentation for `base`: https://www.idris-lang.org/docs/idris2/current/base_docs/
+- Community rendered documentation: https://idris2docs.sinyax.net/
+- More rendered documentation: https://idris2-quickdocs.surge.sh
 
 ## Development
 
