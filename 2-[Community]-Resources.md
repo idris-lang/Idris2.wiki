@@ -2,9 +2,9 @@ This page compile a series of external resources for idris development. Because 
 
 ## Learning
 
-- [Type-Driven Development with Idris](https://www.manning.com/books/type-driven-development-with-idris)
+- [_Type-Driven Development with Idris_](https://www.manning.com/books/type-driven-development-with-idris)
   - This was written for Idris1, if you are using Idris2, you should make the following changes: https://idris2.readthedocs.io/en/latest/typedd/typedd.html
-- [idris2 tutorial](https://github.com/stefan-hoeck/idris2-tutorial)
+- Tutorial [_Functional Programming in Idris 2_](https://github.com/stefan-hoeck/idris2-tutorial)
 
 ## Documentation
 
