@@ -5,6 +5,9 @@ This page compile a series of external resources for idris development. Because 
 - [_Type-Driven Development with Idris_](https://www.manning.com/books/type-driven-development-with-idris)
   - This was written for Idris1, if you are using Idris2, you should make the following changes: https://idris2.readthedocs.io/en/latest/typedd/typedd.html
 - Tutorial [_Functional Programming in Idris 2_](https://github.com/stefan-hoeck/idris2-tutorial)
+- SPLV lectures:
+  - [Youtube playlist](https://www.youtube.com/playlist?list=PLmYPUe8PWHKqBRJfwBr4qga7WIs7r60Ql)
+  - [Github repository](https://github.com/edwinb/SPLV20)
 
 ## Documentation
 
