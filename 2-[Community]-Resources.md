@@ -10,8 +10,8 @@ This page compile a series of external resources for idris development. Because 
 
 - Official documentation: https://idris2.readthedocs.io/en/latest/index.html
 - Official rendered API documentation for the standard library: https://idris-lang.github.io/Idris2/
-- Community rendered documentation: https://idris2docs.sinyax.net/
-- More rendered documentation: https://idris2-quickdocs.surge.sh
+- Community rendered API documentation for the standard library: https://idris2docs.sinyax.net/
+- More rendered API documentation for packages available on the _pack_ package manager: https://idris2-quickdocs.surge.sh
 
 ## Development
 
