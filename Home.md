@@ -16,6 +16,6 @@ If you want to get started with compiler developement here is what you need:
 
 * [[Getting started|2 [Community] Getting started with Compiler developement]]
 
-The next Idris Developer Meeting is happening from the 16th to the 20th of May 2022. Hope to see you there!
+If you are looking for some development or learning resource, check out the resources page:
 
-* [[Idris Developer Meeting, May 2022|0 [Community] Idris Developer Meeting, May 2022]]
+* [[Resources|2 [Community] Resources]]
