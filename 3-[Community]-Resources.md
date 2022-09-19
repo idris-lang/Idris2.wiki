@@ -1,0 +1,22 @@
+This page compile a series of external resources for idris development. Because they are contributed by the community they might not all follow the same standard of quality. Feel free to add your own so that other people can find it.
+
+## Learning
+
+- [Type-Driven Development with Idris](https://www.manning.com/books/type-driven-development-with-idris)
+  - This was written for Idris1, if you are using Idris2, you should make the following changes: https://idris2.readthedocs.io/en/latest/typedd/typedd.html
+- [idris2 tutorial](https://github.com/stefan-hoeck/idris2-tutorial)
+
+## Documentation
+
+- https://idris2.readthedocs.io/en/latest/index.html
+- https://www.idris-lang.org/docs/idris2/current/base_docs/
+- https://idris2docs.sinyax.net/
+
+## Development
+
+### Docker images
+
+- https://github.com/joshuanianji/idris-2-docker
+- https://github.com/dgellow/idris-docker-image
+- https://github.com/alexhumphreys/idris2-dockerfile
+- https://github.com/mattpolzin/idris-docker
