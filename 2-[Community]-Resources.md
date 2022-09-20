@@ -8,6 +8,8 @@ This page compile a series of external resources for idris development. Because 
 - SPLV lectures:
   - [Youtube playlist](https://www.youtube.com/playlist?list=PLmYPUe8PWHKqBRJfwBr4qga7WIs7r60Ql)
   - [Github repository](https://github.com/edwinb/SPLV20)
+- [Elaborator Reflection](https://github.com/stefan-hoeck/idris2-elab-util/)
+- [Proofs and Decidable Equality](https://teh6.eu/en/post/intro-to-decidable-equality/)
 
 ## Documentation
 
