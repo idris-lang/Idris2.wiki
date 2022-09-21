@@ -12,9 +12,9 @@ Here a list of talks organised by the community about Idris:
 
 * [[Community talks|2 [Community] Idris Community talks]]
 
-If you want to get started with compiler developement here is what you need:
+If you want to get started with compiler development here is what you need:
 
-* [[Getting started|2 [Community] Getting started with Compiler developement]]
+* [[Getting started|2 [Community] Getting started with Compiler development]]
 
 If you are looking for some development or learning resource, check out the resources page:
 
