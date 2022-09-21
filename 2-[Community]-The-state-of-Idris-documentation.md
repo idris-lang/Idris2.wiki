@@ -19,7 +19,7 @@ Documentation for idris2 is sparse and hard to find, it is sometimes completely 
 - [ ] a tutorial that does not require Haskell knowledge
 - [ ] a tutorial for writing servers and using network primitives
 - [ ] a tutorial for low level programming and FFI
-- [ ] a tutorial for how to use the REPL and it's commands https://idris.readthedocs.io/en/latest/reference/repl.html - is it complete?
+- [ ] a tutorial for how to use the REPL and its commands - see https://idris.readthedocs.io/en/latest/reference/repl.html
 - [ ] More recipes for the cookbook:
   - [ ] make HTTP requests
   - [ ] write command line programs
