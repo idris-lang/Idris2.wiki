@@ -1,9 +1,9 @@
 - [**Wiki Home Page**](Home)
 - **Using Idris**
-  - [Editor Support](1-[Language]-Editor-support)
-  - [External Backends](1-[Language]-External-backends)
-  - [Libraries](1-[Language]-Libraries)
   - [Resources](2-[Community]-Resources)
+  - [Editor Support](1-[Language]-Editor-support)
+  - [Libraries](1-[Language]-Libraries)
+  - [External Backends](1-[Language]-External-backends)
 - **Working on Idris**
   - [Getting Started with Compiler Development](2-[Community]-Getting-started-with-Compiler-developement)
   - [Contributions Wanted](2-[Community]-Contributions-wanted)
