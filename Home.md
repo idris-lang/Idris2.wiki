@@ -4,4 +4,4 @@ If you want to use Idris to build something, you can look at the learning and de
 
 If you want to get involved in working on Idris itself, there's a guide for [getting started](2-[Community]-Getting-started-with-Compiler-development), and another for [which contributions are needed](2-[Community]-Contributions-wanted).
 
-We also have a [discord forum](https://discord.gg/UX68fDs2jc) if you want to discuss ideas, if you get stuck, or anything else.
+We also have a [discord forum](https://discord.gg/UX68fDs2jc) if you want to discuss ideas, if you get stuck, or for anything else.
