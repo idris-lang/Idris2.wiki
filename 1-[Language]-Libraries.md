@@ -1,8 +1,6 @@
-## Other listings maintained elsewhere
+This page lists third party libraries that use Idris. You can find similar listings in
 - [idris-community](https://github.com/idris-community)
 - [Idris2-pkgs](https://github.com/claymager/idris2-pkgs)
-
-Here are some third-party libraries for Idris2:
 
 ### Pretty Printers
 | Package              |  Description                                              | Repository    | 
