@@ -8,6 +8,6 @@ This page lists a number of unofficial backends maintained by the community
 - [LLVM (unfinished)](https://git.sr.ht/~cypheon/rapid) - Johann Rudloff
 - [Lua](https://github.com/Russoul/Idris2-Lua) - Ruslan
 - [Malfunction](https://github.com/ziman/idris2-mlf) - Matúš Tejiščák
-- [OCaml](https://github.com/karroffel/Idris2-Ocaml)- Karroffel
+- [OCaml](https://github.com/karroffel/Idris2-Ocaml) - Karroffel
 
 (Backend authors please add your own)
