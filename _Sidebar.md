@@ -6,7 +6,7 @@
   - [External Backends](1-[Language]-External-backends)
 - **Working on Idris**
   - [Getting Started](2-[Community]-Getting-started-with-Compiler-development)
-  - [What Contributions are Wanted](2-[Community]-Contributions-wanted)
+  - [What Contributions are Needed](2-[Community]-Contributions-wanted)
   - [Map of the Source Code](1-[Language]-Map-of-the-Source-Code)
   - [FAQ](1-[Language]-Working-with-Idris-FAQ)
 - **Proposed changes**
