@@ -6,9 +6,9 @@
   - [Resources](2-[Community]-Resources)
 - **Working on Idris**
   - [Getting Started with Compiler Development](2-[Community]-Getting-started-with-Compiler-developement)
+  - [Contributions Wanted](2-[Community]-Contributions-wanted)
   - [Map of the Source Code](1-[Language]-Map-of-the-Source-Code)
   - [FAQ](1-[Language]-Working-with-Idris-FAQ)
-  - [Contributions Wanted](2-[Community]-Contributions-wanted)
 - **Proposed changes**
   - [Networking Primitives](1-[Language]-Networking-primitives)
   - [Contrib Organisation](1-[Language]-Contrib-Organisation)
