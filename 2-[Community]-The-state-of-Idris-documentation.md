@@ -2,15 +2,15 @@ Documentation for idris2 is sparse and hard to find, it is sometimes completely 
 
 ## Existing documentation:
 
-- https://idris2.readthedocs.io/en/latest/
-- the library Generated HTTP documentation
-- https://www.manning.com/books/type-driven-development-with-idris
+- [x] https://idris2.readthedocs.io/en/latest/ - see "Resources" wiki
+- [x] the library Generated HTTP documentation - see "Resources" wiki
+- [x] https://www.manning.com/books/type-driven-development-with-idris - see "Resources" wiki
 
 ## Existing tutorials:
 
-- [Functional programming in idris2](https://github.com/stefan-hoeck/idris2-tutorial)
-- [Learn idris](https://learn-idris.net/)
-- [The cookbook](https://idris2.readthedocs.io/en/latest/cookbook/index.html)
+- [x] [Functional programming in idris2](https://github.com/stefan-hoeck/idris2-tutorial) - see "Resources" wiki
+- [ ] [Learn idris](https://learn-idris.net/)
+- [ ] [The cookbook](https://idris2.readthedocs.io/en/latest/cookbook/index.html)
 
 ## Documentation we wish we had:
 - [x] a FAQ https://idris2.readthedocs.io/en/latest/faq/faq.html
