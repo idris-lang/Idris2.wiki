@@ -13,9 +13,9 @@ Documentation for idris2 is sparse and hard to find, it is sometimes completely 
 - [ ] [The cookbook](https://idris2.readthedocs.io/en/latest/cookbook/index.html)
 
 ## Documentation we wish we had:
-- [x] a FAQ https://idris2.readthedocs.io/en/latest/faq/faq.html
+- [x] a FAQ - see https://idris2.readthedocs.io/en/latest/faq/faq.html
 - [ ] a BNF grammar defining Idris language syntax
-- [x] a tutorial on quantities https://idris2.readthedocs.io/en/latest/tutorial/multiplicities.html
+- [x] a tutorial on quantities - see https://idris2.readthedocs.io/en/latest/tutorial/multiplicities.html
 - [ ] a tutorial that does not require Haskell knowledge
 - [ ] a tutorial for writing servers and using network primitives
 - [ ] a tutorial for low level programming and FFI
