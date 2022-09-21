@@ -13,7 +13,7 @@ Documentation for idris2 is sparse and hard to find, it is sometimes completely 
 - [The cookbook](https://idris2.readthedocs.io/en/latest/cookbook/index.html)
 
 ## Documentation we wish we had:
-- [ ] a FAQ https://idris2.readthedocs.io/en/latest/faq/faq.html - is it complete?
+- [x] a FAQ https://idris2.readthedocs.io/en/latest/faq/faq.html
 - [ ] a BNF grammar defining Idris language syntax
 - [x] a tutorial on quantities https://idris2.readthedocs.io/en/latest/tutorial/multiplicities.html
 - [ ] a tutorial that does not require Haskell knowledge
