@@ -2,7 +2,7 @@
 - **Using Idris**
   - [Resources](2-[Community]-Resources)
   - [Editor Support](1-[Language]-Editor-support)
-  - [Libraries](1-[Language]-Libraries)
+  - [Third-party Libraries](1-[Language]-Libraries)
   - [External Backends](1-[Language]-External-backends)
 - **Working on Idris**
   - [Getting Started](2-[Community]-Getting-started-with-Compiler-development)
