@@ -1,4 +1,4 @@
-- [**Home**](Home)
+- [**Wiki Home Page**](Home)
 - **Using Idris**
   - [Editor Support](1-[Language]-Editor-support)
   - [External Backends](1-[Language]-External-backends)
