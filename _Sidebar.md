@@ -1,0 +1,21 @@
+- **Home**
+  - [Wiki Home Page](Home)
+- **Using Idris**
+  - [Editor Support](1-[Language]-Editor-support)
+  - [External Backends](1-[Language]-External-backends)
+  - [Libraries](1-[Language]-Libraries)
+  - [Resources](2-[Community]-Resources)
+- **Working on Idris**
+  - [Map of the Source Code](1-[Language]-Map-of-the-Source-Code)
+  - [FAQ](1-[Language]-Working-with-Idris-FAQ)
+  - [Contributions Wanted](2-[Community]-Contributions-wanted)
+  - [Getting Started with Compiler Development](2-[Community]-Getting-started-with-Compiler-developement)
+  - [Idris Community Talks](2-[Community]-Idris-Community-talks)
+- **Proposed changes**
+  - [Networking Primitives](1-[Language]-Networking-primitives)
+  - [Contrib Organisation](1-[Language]-Contrib-Organisation)
+  - [The State of Idris Documentation](2-[Community]-The-state-of-Idris-documentation)
+  - [Compiler API](3-[Draft-feature]-Compiler-API)
+  - [Types Metaprogramming Manifesto](3-[Draft-feature]-Types-meta-programming-manifesto)
+  - [TypeScript and ECMAScript interfacing](3-[Draft-feature]-TypeScript-and-ECMAScript-Interfacing)
+  - [Modularize Machine Representation of Types](3-[Feature-request]-Modularize-machine-representation-of-types)
