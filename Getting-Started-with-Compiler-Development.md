@@ -8,7 +8,7 @@ Want to contribute to the Idris2 compiler but don't know where to start? These p
   - _PROJECTS_, for conversation about specific Idris projects
   - _DEV_, for conversation about working on Idris itself
 - The [Good first issue](https://github.com/idris-lang/Idris2/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22) tag on the issue tracker indicates which issues should be easy to get started with.
-- The [[What Contributions are Needed?|What Contributions are Needed]] wiki page lays out in broad strokes the kinds of contributions that are particularly helpful.
+- The [[What Contributions are Needed|What Contributions are Needed]] wiki page lays out in broad strokes the kinds of contributions that are particularly helpful.
 - The [[map of the source code|Map of the Source Code]] may help you find which sections of the Idris2 code base to look at when making a particular change.
 - Finally, sometimes you might run into problems while working with the compiler. There is an [[FAQ|1 [Language] Working with Idris FAQ]] about how to solve common issues.
 
