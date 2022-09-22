@@ -1,5 +1,15 @@
 This page lists third party libraries that use Idris. You can find similar listings in [idris-community](https://github.com/idris-community)
-and [idris2-pkgs](https://github.com/claymager/idris2-pkgs).
+and [idris2-pkgs](https://github.com/claymager/idris2-pkgs). The list starts with package managers, which can be used to install other libraries.
+
+### Package Management
+
+| Package | Description | Repository |
+| ------- | ----------- | ---------- |
+| pack | A package manger with curated package collections for Idris2 | [stefan-hoeck/pack](https://github.com/stefan-hoeck/idris2-pack) |
+| sirdi | Package manager for idris | [eayus/sirdi](https://github.com/eayus/sirdi) |
+| inigo | Package manager | [idris-community/inigo](https://github.com/idris-community/inigo) |
+| sae | Build tool and package manager | [DoctorRyner/sae](https://github.com/DoctorRyner/sae) |
+| idris2-pkgs | An unofficial Idris2 package repository for Nix | [claymager/idris2-pkgs](https://github.com/claymager/idris2-pkgs) |
 
 ### Pretty Printers
 | Package              |  Description                                              | Repository    | 
@@ -84,16 +94,6 @@ and [idris2-pkgs](https://github.com/claymager/idris2-pkgs).
 | Graphic Library | Painless 2D vector graphics, animations and simulations APIs. Bindings to SDL2 SDL2_image SDL2_ttf SDL2_gfx. | [ECburx/IdrisGL](https://github.com/ECburx/IdrisGL)
 | Graphviz/DOT Parser | Lexer+Parser for the Graphviz/DOT language (`.gv` files) | [CodingCellist/idris2-dot-parse](https://github.com/CodingCellist/idris2-dot-parse) |
 | Collie | Command line argument parsing library | [ohad/collie](https://github.com/ohad/collie) |
-
-### Package Management
-
-| Package | Description | Repository |
-| ------- | ----------- | ---------- |
-| sirdi | Package manager for idris | [eayus/sirdi](https://github.com/eayus/sirdi) |
-| inigo | Package manager | [idris-community/inigo](https://github.com/idris-community/inigo) |
-| sae | Build tool and package manager | [DoctorRyner/sae](https://github.com/DoctorRyner/sae) |
-| idris2-pkgs | An unofficial Idris2 package repository for Nix | [claymager/idris2-pkgs](https://github.com/claymager/idris2-pkgs) |
-| pack | A package manger with curated package collections for Idris2 | [stefan-hoeck/pack](https://github.com/stefan-hoeck/idris2-pack) |
 
 ### Network
 
