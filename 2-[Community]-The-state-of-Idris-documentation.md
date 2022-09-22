@@ -17,7 +17,7 @@ Documentation for idris2 is sparse and hard to find, it is sometimes completely 
 - [ ] a BNF grammar defining Idris language syntax
 - [x] a tutorial on quantities - see https://idris2.readthedocs.io/en/latest/tutorial/multiplicities.html
 - [ ] documentation on how to set up interactive editing
-- [ ] a tutorial that does not require Haskell knowledge
+- [ ] a tutorial that does not require Haskell knowledge - @joelberkeley asks do any of them need Haskell knowledge? I don't know Haskell but haven't found a tutorial I don't understand.
 - [ ] a tutorial for writing servers and using network primitives
 - [ ] a tutorial for low level programming and FFI
 - [ ] a tutorial for how to use the REPL and its commands - see https://idris.readthedocs.io/en/latest/reference/repl.html
