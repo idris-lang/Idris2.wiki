@@ -1,14 +1,14 @@
 - [**Wiki Home Page**](Home)
 - **Using Idris**
-  - [Resources](2-[Community]-Resources)
-  - [Editor Support](1-[Language]-Editor-support)
-  - [Third-party Libraries](1-[Language]-Libraries)
-  - [External Backends](1-[Language]-External-backends)
+  - [Resources](Resources)
+  - [Editor Support](Editor-Support)
+  - [Third-party Libraries](Third-party-Libraries)
+  - [External Backends](External-Backends)
 - **Working on Idris**
-  - [Getting Started](2-[Community]-Getting-started-with-Compiler-development)
-  - [What Contributions are Needed](2-[Community]-Contributions-wanted)
-  - [Map of the Source Code](1-[Language]-Map-of-the-Source-Code)
-  - [FAQ](1-[Language]-Working-with-Idris-FAQ)
+  - [Getting Started](Getting-started-with-Compiler-development)
+  - [What Contributions are Needed?](What-Contributions-are-Needed?)
+  - [Map of the Source Code](Map-of-the-Source-Code)
+  - [FAQ](FAQ:-Working-with-Idris)
 - **Proposed changes**
   - [Networking Primitives](1-[Language]-Networking-primitives)
   - [Contrib Organisation](1-[Language]-Contrib-Organisation)
