@@ -1,8 +1,6 @@
-# Contributing to Idris
+Contributions are welcome! If you're interested in helping, please get in touch! A good place to ask about possible contributions in the first instance is via the [mailing list](mailto:idris-lang@googlegroups.com) or the Idris Discord community ([invite link](https://discord.gg/YXmWC5yKYM)).
 
-Contributions are welcome! If you're interested in helping with, please get in touch! A good place to ask about possible contributions in the first instance is via the [mailing list](mailto:idris-lang@googlegroups.com) or the Idris Discord community ([invite link](https://discord.gg/YXmWC5yKYM)).
-
-## Guidelines
+## What contributions are needed?
 
 The [contributing guidelines](https://github.com/idris-lang/Idris2/blob/master/CONTRIBUTING.md) outline what contributions are needed, and which are likely to be accepted. Those guidelines focus on the language core. Some things which would be useful beyond the language core are:
 
