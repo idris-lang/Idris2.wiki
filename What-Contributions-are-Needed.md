@@ -12,7 +12,7 @@ The [contributing guidelines](https://github.com/idris-lang/Idris2/blob/master/C
   - code colouring
 * The lexer and parser are quite slow, new and faster versions with better errors would be good. In particular, large sections commented out with {- -} can take a while to lex!
 * An alternative, high performance, back end. OCaml seems worth a try. Or maybe [GRIN](https://grin-compiler.github.io/). These should be implemented via the Idris 2 API, rather than as part of the main Idris 2 repo.
-* More libraries, which can be added to the list of [[Third-party Libraries|Third-party-Libraries]]
+* More libraries, which can be added to the list of [[Third-party Libraries|Third party Libraries]]
 
 ## Feature requests
 
