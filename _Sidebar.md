@@ -12,7 +12,7 @@
 - **Proposed changes**
   - [Networking Primitives](1-[Language]-Networking-primitives)
   - [Contrib Organisation](1-[Language]-Contrib-Organisation)
-  - [The State of Idris Documentation](2-[Community]-The-state-of-Idris-documentation)
+  - [The State of Idris Documentation](The-state-of-Idris-documentation)
   - [Compiler API](3-[Draft-feature]-Compiler-API)
   - [Types Metaprogramming Manifesto](3-[Draft-feature]-Types-meta-programming-manifesto)
   - [TypeScript and ECMAScript interfacing](3-[Draft-feature]-TypeScript-and-ECMAScript-Interfacing)
