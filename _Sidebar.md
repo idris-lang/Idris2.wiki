@@ -8,7 +8,7 @@
   - [Getting Started](Getting-started-with-Compiler-development)
   - [What Contributions are Needed](What-Contributions-are-Needed)
   - [Map of the Source Code](Map-of-the-Source-Code)
-  - [FAQ](#FAQ:-Working-on-Idris)
+  - [[FAQ|FAQ: Working on Idris]]
 - **Proposed changes**
   - [Networking Primitives](1-[Language]-Networking-primitives)
   - [Contrib Organisation](1-[Language]-Contrib-Organisation)
