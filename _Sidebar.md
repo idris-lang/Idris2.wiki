@@ -1,19 +1,19 @@
 - [**Wiki Home Page**](Home)
 - **Using Idris**
-  - [Resources](Resources)
-  - [Editor Support](Editor-Support)
-  - [Third-party Libraries](Third-party-Libraries)
-  - [External Backends](External-Backends)
+  - [[Resources|Resources]]
+  - [[Editor Support|Editor Support]]
+  - [[Third-party Libraries|Third party Libraries]]
+  - [[External Backends|External Backends]]
 - **Working on Idris**
-  - [Getting Started](Getting-started-with-Compiler-development)
-  - [What Contributions are Needed](What-Contributions-are-Needed)
-  - [Map of the Source Code](Map-of-the-Source-Code)
+  - [[Getting Started|Getting Started with Compiler Development]]
+  - [[What Contributions are Needed|What Contributions are Needed]]
+  - [[Map of the Source Code|Map of the Source Code]]
   - [[FAQ|FAQ: Working on Idris]]
 - **Proposed changes**
-  - [Networking Primitives](1-[Language]-Networking-primitives)
-  - [Contrib Organisation](1-[Language]-Contrib-Organisation)
-  - [The State of Idris Documentation](The-state-of-Idris-documentation)
-  - [Compiler API](3-[Draft-feature]-Compiler-API)
-  - [Types Metaprogramming Manifesto](3-[Draft-feature]-Types-meta-programming-manifesto)
-  - [TypeScript and ECMAScript interfacing](3-[Draft-feature]-TypeScript-and-ECMAScript-Interfacing)
-  - [Modularize Machine Representation of Types](3-[Feature-request]-Modularize-machine-representation-of-types)
+  - [[Networking Primitives|1 [Language] Networking primitives]]
+  - [[Contrib Organisation|1 [Language] Contrib Organisation]]
+  - [[The State of Idris Documentation|The State of Idris Documentation]]
+  - [[Compiler API|3 [Draft-feature] Compiler API]]
+  - [[Types Metaprogramming Manifesto|3 [Draft-feature] Types meta-programming manifesto]]
+  - [[TypeScript and ECMAScript interfacing|3 [Draft-feature] TypeScript and ECMAScript Interfacing]]
+  - [[Modularize Machine Representation of Types|3 [Feature-request] Modularize machine representation of types]]
