@@ -1,4 +1,4 @@
-Contributions are welcome! If you're interested in helping, please get in touch! A good place to ask about possible contributions in the first instance is via the [mailing list](mailto:idris-lang@googlegroups.com) or the Idris Discord community ([invite link](https://discord.gg/YXmWC5yKYM)).
+Contributions are welcome! If you're interested in helping, please get in touch! A good place to ask about possible contributions in the first instance is via the [mailing list](mailto:idris-lang@googlegroups.com) or the [Idris Discord community](https://discord.gg/YXmWC5yKYM)).
 
 ## What contributions are needed?
 
