@@ -1,6 +1,6 @@
 - [**Wiki Home Page**](Home)
 - **Using Idris**
-  - [Resources]
+  - [Resources](Resources)
   - [Editor Support](Editor-Support)
   - [Third-party Libraries](Third-party-Libraries)
   - [External Backends](External-Backends)
