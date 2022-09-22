@@ -4,23 +4,16 @@ Contributions are welcome! If you're interested in helping with, please get in t
 
 ## Guidelines
 
-For details of how to contribute to Idris, and an outline of the kind of things which might be accepted,
-see [CONTRIBUTING.md](https://github.com/idris-lang/Idris2/blob/master/CONTRIBUTING.md) in the Idris 2 repository.
-
-Some things which would be useful beyond the language core are:
+The [contributing guidelines](https://github.com/idris-lang/Idris2/blob/master/CONTRIBUTING.md) outline what contributions are needed, and which are likely to be accepted. Those guidelines focus on the language core. Some things which would be useful beyond the language core are:
 
 * Improvements to documentation generation
-* REPL improvements including`:search`
+* REPL improvements including `:search`
 * A nicer REPL (implemented via the Idris 2 API or IDE mode, rather than as part of Idris 2 itself) including:
   - readline and tab completion
   - `:apropos`
   - code colouring
-* The lexer and parser are quite slow, new and faster versions with better
-  errors would be good.
-  - In particular, large sections commented out with {- -} can take a while
-    to lex!
-* An alternative, high performance, back end. OCaml seems worth a try. Or maybe [GRIN](https://grin-compiler.github.io/).
-  These should be implemented via the Idris 2 API, rather than as part of the main Idris 2 repo.
+* The lexer and parser are quite slow, new and faster versions with better errors would be good. In particular, large sections commented out with {- -} can take a while to lex!
+* An alternative, high performance, back end. OCaml seems worth a try. Or maybe [GRIN](https://grin-compiler.github.io/). These should be implemented via the Idris 2 API, rather than as part of the main Idris 2 repo.
 * More libraries, which can be added to the list of [[Libraries|1 [Language] Libraries]]
 
 ## Feature requests
