@@ -10,10 +10,10 @@
   - [[Map of the Source Code|Map of the Source Code]]
   - [[FAQ|FAQ: Working on Idris]]
 - **Proposed changes**
-  - [[Networking Primitives|[Language] Networking primitives]]
   - [[Contrib Organisation|[Language] Contrib Organisation]]
   - [[The State of Idris Documentation|The State of Idris Documentation]]
   - [[Compiler API|[Draft-feature] Compiler API]]
+  - [[Networking Primitives|[Language] Networking primitives]]
   - [[Types Metaprogramming Manifesto|[Draft-feature] Types meta-programming manifesto]]
   - [[TypeScript and ECMAScript interfacing|[Draft-feature] TypeScript and ECMAScript Interfacing]]
   - [[Modularize Machine Representation of Types|[Feature-request] Modularize machine representation of types]]
