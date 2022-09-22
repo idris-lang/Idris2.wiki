@@ -1,5 +1,3 @@
-# Working with Idris FAQ
-
 Sometimes while working with the compiler you might encounter some weird errors. Or sometimes you might wonder about how to do something specific. Here is a list of how to solve some of the most common problems.
 
 ## I can't bootstrap! `idris2-boot.so: no such file or directory`
