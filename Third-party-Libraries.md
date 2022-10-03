@@ -71,7 +71,7 @@ and [idris2-pkgs](https://github.com/claymager/idris2-pkgs). The list starts wit
 
 | Package | Description | Repository |
 | ------- | ----------- | ---------- |
-| idris2-coop | Simple concurrency without parallelism | [buzden/idris2-coop](https://github.com/buzden/idris2-coop) |
+| coop | Simple concurrency without parallelism | [buzden/idris2-coop](https://github.com/buzden/idris2-coop) |
 
 ### Data science
 | Package | Description | Repository |
