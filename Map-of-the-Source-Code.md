@@ -40,13 +40,13 @@ There is a blog post from 2021 with additional descriptions of these and other r
 
 Functionality implementing the Idris2 REPL is spread across different
 modules. The core functionality (handling REPL commands and
-printing the results) is in module [Idris.REPL](/idris-lang/Idris2/blob/main/src/Idris/REPL.idr).
+printing the results) is in module [`Idris.REPL`](/idris-lang/Idris2/blob/main/src/Idris/REPL.idr).
 Available REPL commands are encoded in data type `REPLCmd` in module
-[Idris.Syntax](/idris-lang/Idris2/blob/main/src/Idris/Syntax.idr).
+[`Idris.Syntax`](/idris-lang/Idris2/blob/main/src/Idris/Syntax.idr).
 Module [`Idris.REPL.Common`](/idris-lang/Idris2/blob/main/src/Idris/REPL/Common.idr)
 has data types and functionality for describing the current
 state of the REPL, while options affecting how the REPL operates can be found in
-[`Idris.REPL.Opts`](/idris-lang/Idris2/blob/main/src/Idris/REPL/Opts.idr)
+[`Idris.REPL.Opts`](/idris-lang/Idris2/blob/main/src/Idris/REPL/Opts.idr). Parsing of REPL commands is done in [`Idris.Parser`](/idris-lang/Idris2/blob/main/src/Idris/Parser.idr), from around [line 1922](/idris-lang/Idris2/blob/main/src/Idris/Parser.idr#L1922) onwards.
 
 ## Packages
 
