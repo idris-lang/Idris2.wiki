@@ -2,24 +2,24 @@ As a dependently typed language, the Idris compiler has access to a lot of infor
 
 If you are running a Unix-based OS and want to use the Neovim editor, you can find an (opinionated) setup guide [here](https://github.com/joelberkeley/words/blob/master/setup-idris-neovim.md).
 
-| Feature | [Idris2-LSP](https://github.com/idris-community/idris2-lsp) | [idris2-vim](https://github.com/edwinb/idris2-vim)  | [idris2-mode](https://github.com/idris-community/idris2-mode) (Emacs) |
-| --- |:---:| :---:|:---:|
-| [Go to definition](#go-to-definition)           | <li>[x] </li> | <li>[ ] </li> | <li>[x] </li> |
-| [Case split](#case-split)                       | <li>[x] </li> | <li>[x] </li> | <li>[x] </li> |
-| [Get type](#get-type)                           | <li>[x] </li> | <li>[x] </li> | <li>[x] </li> |
-| [Get documentation](#get-documentation)         | <li>[x] </li> | <li>[x] </li> | <li>[ ] </li> |
-| [Get definition](#get-definition)               | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> |
-| [Autocomplete](#autocomplete)                   | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> |
-| [Proof search](#proof-search)                   | <li>[x] </li> | <li>[x] </li> | <li>[x] </li> |
-| [Skeleton definition](#skeleton-definition)     | <li>[x] </li> | <li>[x] </li> | <li>[x] </li> |
-| [Jump to next hole](#jump-to-next-hole)         | <li>[x] </li> | <li>[ ] </li> | <li>[ ] </li> |
-| [Hole list](#jump-to-next-hole)                 | <li>[x] </li> | <li>[ ] </li> | <li>[x] </li> |
-| [Suggest hole names](#suggest-hole-names)       | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> |
-| [Compiler history](#compiler-history)           | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> |
-| [Search from signature](#Search-from-signature) | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> |
-| [Coloured code output](#coloured-code-output)   | <li>[x] </li> | <li>[x] </li> | <li>[x] </li> |
-| [A REPL](#repl)                                 | <li>[ ] </li> | <li>[x] </li> | <li>[x] </li> |
-| [Generate definition](#generate-definition)     | <li>[x] </li> | <li>[x] </li> | <li>[x] </li> |
+| Feature | [Idris2-LSP](https://github.com/idris-community/idris2-lsp) | [idris2-vim](https://github.com/edwinb/idris2-vim)  | [idris2-mode](https://github.com/idris-community/idris2-mode) (Emacs) | [idris-mode](https://github.com/idris-hackers/idris-mode) (Emacs)
+| --- |:---:| :---:|:---:|:---:|
+| [Go to definition](#go-to-definition)           | <li>[x] </li> | <li>[ ] </li> | <li>[x] </li> | <li>[x] </li> |
+| [Case split](#case-split)                       | <li>[x] </li> | <li>[x] </li> | <li>[x] </li> | <li>[x] </li> |
+| [Get type](#get-type)                           | <li>[x] </li> | <li>[x] </li> | <li>[x] </li> | <li>[x] </li> |
+| [Get documentation](#get-documentation)         | <li>[x] </li> | <li>[x] </li> | <li>[ ] </li> | <li>[ ] </li> |
+| [Get definition](#get-definition)               | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> |
+| [Autocomplete](#autocomplete)                   | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> |
+| [Proof search](#proof-search)                   | <li>[x] </li> | <li>[x] </li> | <li>[x] </li> | <li>[x] </li> |
+| [Skeleton definition](#skeleton-definition)     | <li>[x] </li> | <li>[x] </li> | <li>[x] </li> | <li>[x] </li> |
+| [Jump to next hole](#jump-to-next-hole)         | <li>[x] </li> | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> |
+| [Hole list](#jump-to-next-hole)                 | <li>[x] </li> | <li>[ ] </li> | <li>[x] </li> | <li>[x] </li> |
+| [Suggest hole names](#suggest-hole-names)       | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> |  <li>[ ] </li> |
+| [Compiler history](#compiler-history)           | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> |
+| [Search from signature](#Search-from-signature) | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> | <li>[ ] </li> |
+| [Coloured code output](#coloured-code-output)   | <li>[x] </li> | <li>[x] </li> | <li>[x] </li> | <li>[x] </li> |
+| [A REPL](#repl)                                 | <li>[ ] </li> | <li>[x] </li> | <li>[x] </li> | <li>[x] </li> |
+| [Generate definition](#generate-definition)     | <li>[x] </li> | <li>[x] </li> | <li>[x] </li> | <li>[x] </li> |
 
 #### Go to definition
 
