@@ -27,6 +27,7 @@ Some things you might choose to work on during the week (please add any you can 
 
 - A runtime debugger
 - Help on the new core?
+- Applicative do notation (ado from PureScript)
 
 ## Show and Tell (Friday 15:00 UTC +1)
 
