@@ -40,7 +40,8 @@ If you plan to attend and have joined the discord, but still want some form of "
 Please also consider adding your timezone, so that we can avoid scheduling too many things when people are asleep. 
 In discord you can add it to your description. Participants are reminded that we expect the [Idris Community Standards](https://www.idris-lang.org/pages/community-standards.html) to be upheld throughout.
 
-Andre Videla @andrevidela UTC+1
+* Andre Videla @andrevidela UTC+1
+* Thomas Dziedzic @thomasdziedzic UTC-6
 
 [DISCORD]: https://discord.gg/UX68fDs2jc
 [GT]: https://www.gather.town/
