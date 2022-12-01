@@ -28,6 +28,8 @@ Some things you might choose to work on during the week (please add any you can 
 - A runtime debugger
 - Help on the new core?
 - Applicative do notation (ado from PureScript)
+- Metavariables for quantities
+- New `Deriving` modules for the `base` library (e.g. `Eq`, `DecEq`)
 
 ## Show and Tell (Friday 15:00 UTC +1)
 
