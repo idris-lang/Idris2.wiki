@@ -1,6 +1,6 @@
 ## Date
 
-Monday 5th of December - Friday 9th of December 2022
+Monday 5th of December 10AM UTC+0 - Friday 9th of December 2022
 
 ## Aim
 
@@ -18,8 +18,8 @@ The format will be similar to the previous IDM. There will be talks, discussions
 
 ### Programme
 
-- Monday 16/05/2022 10:00 UTC+1: Introduction
-- Friday 20/05/2022 15:00 UTC+1: [Show & Tell](#show-and-tell-friday-1500-utc-1) + Conclusion
+- Monday 16/05/2022 10:00 UTC+0: Introduction
+- Friday 20/05/2022 15:00 UTC+0: [Show & Tell](#show-and-tell-friday-1500-utc-0) + Conclusion
 
 ### Project ideas
 
@@ -31,7 +31,7 @@ Some things you might choose to work on during the week (please add any you can 
 - Metavariables for quantities
 - New `Deriving` modules for the `base` library (e.g. `Eq`, `DecEq`)
 
-## Show and Tell (Friday 15:00 UTC +1)
+## Show and Tell (Friday 15:00 UTC+0)
 
 Tell us what you did during the week!  Add your name here if you have something you want to show or contact one of the other moderators on discord, any time before the start.
 
@@ -42,7 +42,7 @@ If you plan to attend and have joined the discord, but still want some form of "
 Please also consider adding your timezone, so that we can avoid scheduling too many things when people are asleep. 
 In discord you can add it to your description. Participants are reminded that we expect the [Idris Community Standards](https://www.idris-lang.org/pages/community-standards.html) to be upheld throughout.
 
-* Andre Videla @andrevidela UTC+1
+* Andre Videla @andrevidela UTC+0
 * Thomas Dziedzic @thomasdziedzic UTC-6
 
 [DISCORD]: https://discord.gg/UX68fDs2jc
