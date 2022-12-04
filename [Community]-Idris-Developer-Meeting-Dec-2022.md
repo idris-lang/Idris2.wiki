@@ -1,6 +1,6 @@
 ## Date
 
-Monday 5th of December 10AM UTC+0 - Friday 9th of December 2022
+Monday 5th of December 10AM UTC+0 - Friday 9th of December 2022, join [here](https://discord.gg/ztW2eUDE?event=1049103219051208744).
 
 ## Aim
 
