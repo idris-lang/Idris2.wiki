@@ -18,8 +18,9 @@ The format will be similar to the previous IDM. There will be talks, discussions
 
 ### Programme
 
-- Monday 16/05/2022 10:00 UTC+0: Introduction
-- Friday 20/05/2022 15:00 UTC+0: [Show & Tell](#show-and-tell-friday-1500-utc-0) + Conclusion
+- Monday 05/12/2022 10:00 UTC+0: Introduction
+- Monday 05/12/2022 16:00 UTC+0: New core status
+- Friday 09/12/2022 15:00 UTC+0: [Show & Tell](#show-and-tell-friday-1500-utc-0) + Conclusion
 
 ### Project ideas
 
