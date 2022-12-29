@@ -77,6 +77,7 @@ and [idris2-pkgs](https://github.com/claymager/idris2-pkgs). The list starts wit
 | Package | Description | Repository |
 | ------- | ----------- | ---------- |
 | idris2-python | A python backend for Idris2 | [madman-bob/idris2-python](https://github.com/madman-bob/idris2-python) |
+| idris2-python-pure | A pure python backend for Idris2 | [galtys/idris2-python-pure](https://github.com/galtys/idris2-python-pure) |
 | idris2-jupyter | A Jupyter kernel for Idris2 (pre-alpha!) | [madman-bob/idris2-jupyter](https://github.com/madman-bob/idris2-jupyter) |
 | idris2-json-schema | Generate Idris 2 data types from a JSON Schema (pre-alpha!) | [madmanbob/idris2-json-schema](https://github.com/madman-bob/idris2-json-schema) |
 | idris2-jupyter-vega | A [Vega](https://github.com/vega/vega) display plugin for the Idris 2 Jupyter kernel for displaying graphs and figures | [madman-bob/idris2-jupyter-vega](https://github.com/madman-bob/idris2-jupyter-vega) |
