@@ -106,6 +106,7 @@ Some package managers require specific backends to run (eg, inigo only runs wher
 
     * HasLength.idr
       - Ellis: I think this is general enough to be moved into base.
+      - NOTE: https://github.com/idris-lang/Idris2/pull/2844
 
     * Lazy/ & Lazy.idr
       - Ellis: I think this should be a separate library.
