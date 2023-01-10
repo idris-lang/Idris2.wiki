@@ -61,6 +61,7 @@ Some package managers require specific backends to run (eg, inigo only runs wher
     - Ellis: This can be moved to base.
     - Gallais: It is superseded by All so should probably be deprecated
     - Matt: Agree about deprecating, though `List.Quantifiers.All` has an `HList` alias and that might be a good addition to `Vect.Quantifiers.All` just because of the name familiarity. There are a few utility functions that I think are worth porting regardless before moving to delete `HVect` from contrib.
+    - NOTE: This has been partially moved on; there is an alias for `HVect` in base's `Data.Vect.Quantifiers.All` but there are likely still some nice utility functions to move from `Data.HVect` over to `Data.Vect.Quantifiers` before deleting `Data.HVect` from contrib entirely.
 
   * IMaybe.idr
     - Ellis: Close, but I think this is not common enough to be in base.
