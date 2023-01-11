@@ -93,7 +93,7 @@ and [idris2-pkgs](https://github.com/claymager/idris2-pkgs). The list starts wit
 | ncurses | Partial NCurses bindings | [mattpolzin/ncurses-idris](https://github.com/mattpolzin/ncurses-idris) |
 | hello-idris2 | Template idris2 project with testing and CI already setup | [alexhumphreys/hello-idris2](https://github.com/alexhumphreys/hello-idris2) |
 | sdl | Experimental bindings to libsdl2 | [ShinKage/idris2-sdl](https://github.com/ShinKage/idris2-sdl) |
-| Graphic Library | Painless 2D vector graphics, animations and simulations APIs. Bindings to SDL2 SDL2_image SDL2_ttf SDL2_gfx. | [ECburx/IdrisGL](https://github.com/ECburx/IdrisGL)
+| idrisGL | A 2D graphic library for Idris 2. | [ECburx/Idris2GL](https://github.com/ECburx/Idris2GL)
 | Graphviz/DOT Parser | Lexer+Parser for the Graphviz/DOT language (`.gv` files) | [CodingCellist/idris2-dot-parse](https://github.com/CodingCellist/idris2-dot-parse) |
 | Collie | Command line argument parsing library | [ohad/collie](https://github.com/ohad/collie) |
 
