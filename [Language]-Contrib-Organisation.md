@@ -104,7 +104,7 @@ Some package managers require specific backends to run (eg, inigo only runs wher
     * Extra.idr
       - Ellis: I think this should be a separate library (too niche, or too easily composable from existing base functions).
 
-    * HasLength.idr
+    * ~HasLength.idr~ (Moved into base)
       - Ellis: I think this is general enough to be moved into base.
       - NOTE: https://github.com/idris-lang/Idris2/pull/2844
 
