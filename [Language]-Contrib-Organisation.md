@@ -13,6 +13,7 @@ Some package managers require specific backends to run (eg, inigo only runs wher
 
 | Package | Source language | Dependencies | Packages from Git | scheme | racket | refC | nodeJS | maturity | notes |
 |---------|-----------------|--------------|-------------------|--------|--------|------|--------|----------|--------|
+| [pack](https://github.com/stefan-hoeck/idris2-pack) | Idris2          | [idris2, idris2api](https://github.com/idris-lang/Idris2),[toml](https://github.com/cuddlefishie/toml-idr),[filepath](https://github.com/stefan-hoeck/idris2-filepath) | ✓ | ✓ | ? | ? | ? | ✓ | uses a [curated package collection](https://github.com/stefan-hoeck/idris2-pack-db/blob/main/STATUS.md)
 | [inigo](https://github.com/idris-community/inigo) | Idris2          | [idris2, idris2api](https://github.com/idris-lang/Idris2),[idrall](https://github.com/alexhumphreys/idrall) | ? | ✘ | ✘ | ✘ | ✓ | ✓ |
 | [elba](https://github.com/elba/elba) | Rust | N/A | ? | ✘ | ✘ | ✘ | ✘ | N/A | Only supports idris1 projects, needs porting |
 | [idris2-pkgs](https://github.com/claymager/idris2-pkgs) | Nix | nix-2-? | ? | - | - | - | - | ✓ | |
