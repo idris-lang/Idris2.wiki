@@ -2,6 +2,7 @@
 
 @ohad: Some of the points become a bit less important if we also decide on an official package manager that supports meta-packages.
 For example, we can have a JSON, XML, SExpression parsing libraries, all in separate repos + packages, and a meta-package that installs them all.
+@stefan-hoeck: Since #2584, Idris supports transitive package dependency resolution. This makes writing meta packages trivial: Just define an `.ipkg` file and list the packages you'd like to bundle under `depends`. By depending on the meta package, you'll transitively depend on the bundled packages. Pack, for instance, would therefore support meta packages out of the box.
 
 So long as they have a consistent module hierarchy (like `Text.JSON` and `Text.XML`, and so on) the decision about where to stick everything is less important!
 
