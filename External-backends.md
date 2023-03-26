@@ -3,6 +3,7 @@ This page lists a number of unofficial backends maintained by the community. Fee
 - [Dart](https://github.com/bamboo/idris2dart) - Rodrigo Bamboo
 - [Erlang](https://github.com/chrrasmussen/Idris2-Erlang) - Christian Rasmussen
 - [GHC/ExtSTG v0.1.0](https://github.com/andorp/IdrisExtSTGCodegen) - Andor Penzes
+- [Go](https://github.com/kbertalan/idris2-go) - Bertalan Kis
 - [GRIN (unfinished)](https://github.com/Z-snails/Idris2-Grin) - Zoe Stafford
 - [JVM](https://github.com/mmhelloworld/idris-jvm) -  Marimuthu Madasamy 
 - [LLVM (unfinished)](https://git.sr.ht/~cypheon/rapid) - Johann Rudloff
