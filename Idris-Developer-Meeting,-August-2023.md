@@ -54,3 +54,5 @@ In discord you can add it to your description. Participants are reminded that we
 Andre Videla @andrevidela (UTC+2, Zurich)
 
 Stefan Höck @stefan-hoeck (UTC+2, Zurich)
+
+Markus Pfeiffer @markuspf (UTC+1, St Andrews)
