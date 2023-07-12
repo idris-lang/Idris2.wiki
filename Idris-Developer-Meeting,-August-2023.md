@@ -1,0 +1,52 @@
+
+## Date
+
+Monday the 28th of August - Friday the 1st of September 2023
+
+## Aim
+
+Spend some time hacking together and have a good time!
+
+## Location
+
+The event will take place in three locations:
+- The [idris2 discord][DISCORD] where you will find talks, online discussions and channels to coordinate your projects
+- St-Andrews University (UTC+1), where you will be able to meet in person 
+- Zurich (UTC+2) , where you will be able to meet in person as well
+
+All the information about the event is coordinated on discord. You can register by selecting the appropriate role in the `#🪄│roles` channel.
+
+Be aware of the timezone, all events will be communicated in UTC+1 to reflect the Scottish timezone.
+
+## Format
+
+During the week, there will be talks, discussions, coding sessions and time for socialising. The programme is community driven, and will evolve during the week. All updates will be posted here. If you have a suggestion for a talk you want to give, or have a discussion topic to propose, please add those below. Usually, most talks happen on Wednesday but there is no strong rule if you cannot make it on Wednesday.
+
+### Programme
+
+- Monday 28/08/2022 10:00 UTC+1: Introduction
+- Friday 01/09/2022 15:00 UTC+1: [Show & Tell](#show-and-tell-friday-1500-utc-1) + Conclusion
+
+### Project ideas
+
+Some things you might choose to work on during the week (please add any you can think of):
+
+- A runtime debugger
+- A cool REPL
+- Help on the new core? (TBD by edwin)
+
+## Show and Tell (Friday 15:00 UTC +1)
+
+Tell us what you did during the week!  Add your name here if you have something you want to show or contact one of the other moderators on discord, any time before the start.
+
+## Participants/Registration
+
+If you plan to attend and wish to advertise it, please record your name in the list below. You might want to add the location from which you plan to attend (St-Andrews, Zurich or Discord).
+
+Please also consider adding your timezone, so that we can avoid scheduling too many things when people are asleep. 
+In discord you can add it to your description. Participants are reminded that we expect the [Idris Community Standards](https://www.idris-lang.org/pages/community-standards.html) to be upheld throughout.
+
+[DISCORD]: https://discord.gg/UX68fDs2jc
+[GT]: gather.town
+
+Andre Videla @andrevidela (UTC+2, Zurich)
