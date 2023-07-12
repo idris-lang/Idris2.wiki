@@ -52,3 +52,4 @@ In discord you can add it to your description. Participants are reminded that we
 [GT]: gather.town
 
 Andre Videla @andrevidela (UTC+2, Zurich)
+Stefan Höck @stefan-hoeck (UTC+2, Zurich)
