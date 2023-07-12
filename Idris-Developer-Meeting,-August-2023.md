@@ -34,6 +34,8 @@ Some things you might choose to work on during the week (please add any you can 
 - A runtime debugger
 - A cool REPL
 - Help on the new core? (TBD by edwin)
+- A tool to profile and track the compiler's performance.
+- create a collection of test cases for existing issues
 
 ## Show and Tell (Friday 15:00 UTC +1)
 
