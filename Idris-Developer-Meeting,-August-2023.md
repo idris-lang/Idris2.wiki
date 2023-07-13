@@ -56,3 +56,5 @@ Andre Videla @andrevidela (UTC+2, Zurich)
 Stefan Höck @stefan-hoeck (UTC+2, Zurich)
 
 Markus Pfeiffer @markuspf (UTC+1, St Andrews)
+
+Ohad Kammar @ohad (UTC+1, Edinburgh)
