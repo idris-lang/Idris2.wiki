@@ -62,3 +62,5 @@ Markus Pfeiffer @markuspf (UTC+1, St Andrews)
 Ohad Kammar @ohad (UTC+1, Edinburgh)
 
 Thomas E. Hansen @CodingCellist (UTC+2, Zurich)
+
+Ruslan F. @russoul (UTC+4, Tbilisi)
