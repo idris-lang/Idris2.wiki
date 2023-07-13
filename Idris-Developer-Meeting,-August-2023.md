@@ -11,12 +11,12 @@ Spend some time hacking together and have a good time!
 
 The event will take place in three locations:
 - The [idris2 discord][DISCORD] where you will find talks, online discussions and channels to coordinate your projects
-- St-Andrews University (UTC+1), where you will be able to meet in person 
+- St Andrews University (UTC+1), where you will be able to meet in person 
 - Zurich (UTC+2) , where you will be able to meet in person as well
 
 All the information about the event is coordinated on discord. You can register by selecting the appropriate role in the `#🪄│roles` channel.
 
-Be aware of the timezone, all events will be communicated in UTC+1 to reflect the Scottish timezone.
+Be aware of the timezone, all events will be communicated in UTC+1 (BST) to reflect the Scottish timezone.
 
 ## Format
 
@@ -60,3 +60,5 @@ Stefan Höck @stefan-hoeck (UTC+2, Zurich)
 Markus Pfeiffer @markuspf (UTC+1, St Andrews)
 
 Ohad Kammar @ohad (UTC+1, Edinburgh)
+
+Thomas E. Hansen @CodingCellist (UTC+2, Zurich)
