@@ -37,7 +37,7 @@ Some things you might choose to work on during the week (please add any you can 
 - A tool to profile and track the compiler's performance.
 - create a collection of test cases for existing issues
 - Idris protocols (IDE client/server, Jupyter Kernel/highlighting)
-
+- Add lots of example usage snippets for prelude and base packages
 
 ## Show and Tell (Friday 15:00 UTC +1)
 
