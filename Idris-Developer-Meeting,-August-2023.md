@@ -64,3 +64,5 @@ Ohad Kammar @ohad (UTC+1, Edinburgh)
 Thomas E. Hansen @CodingCellist (UTC+2, Zurich)
 
 Ruslan F. @russoul (UTC+4, Tbilisi)
+
+Jan de Muijnck-Hughes @jfdm (UTC+1, Edinburgh)
