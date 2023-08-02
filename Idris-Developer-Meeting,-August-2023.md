@@ -38,6 +38,8 @@ Some things you might choose to work on during the week (please add any you can 
 - create a collection of test cases for existing issues
 - Idris protocols (IDE client/server, Jupyter Kernel/highlighting)
 - Add lots of example usage snippets for prelude and base packages
+- Transfer of idris-mode to idris-community; deprecation of idris2-mode 
+- Deprecation of idris-hackers, and transfer of active projects to idris-community
 
 ## Show and Tell (Friday 15:00 UTC +1)
 
