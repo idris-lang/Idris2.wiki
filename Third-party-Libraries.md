@@ -46,6 +46,7 @@ and [idris2-pkgs](https://github.com/claymager/idris2-pkgs). The list starts wit
 | Package | Description | Repository |
 | ------- | ----------- | ---------- |
 | dom    | Extensive DOM and Web bindings for Idris2 | [stefan-hoeck/idris2-dom](https://github.com/stefan-hoeck/idris2-dom) |
+| dom-mvc | SPA a la TEA | [stefan-hoeck/idris2-dom-mvc](https://github.com/stefan-hoeck/idris2-dom-mvc) |
 | rhone-js | Reactive single page web apps in Idris2 | [stefan-hoeck/idris2-rhone-js](https://github.com/stefan-hoeck/idris2-rhone-js) |
 | webidl | WebIDL parser and Idris2 code-generator | [stefan-hoeck/idris2-webidl](https://github.com/stefan-hoeck/idris2-webidl) |
 
