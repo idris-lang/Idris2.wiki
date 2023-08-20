@@ -11,3 +11,4 @@ This page lists a number of unofficial backends maintained by the community. Fee
 - [Malfunction](https://github.com/ziman/idris2-mlf) - Matúš Tejiščák
 - [OCaml](https://github.com/karroffel/Idris2-Ocaml) - Karroffel
 - [Python](https://github.com/galtys/idris2-python-pure) - Jan Troler
+- [HVM](https://github.com/Alex1005a/Idris2-HVM) - Alex Asafov
