@@ -1,1 +1,0 @@
-Diego Antonio Rosario Palomino @GunpowderGuy (UTC-5, Discord)
