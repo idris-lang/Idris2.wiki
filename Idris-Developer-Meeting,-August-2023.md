@@ -25,6 +25,7 @@ During the week, there will be talks, discussions, coding sessions and time for 
 ### Programme
 
 - Monday 28/08/2022 11:00 UTC+1: Introduction
+- Monday 28/08/2022 11:30 UTC+1: Purely functional Cheminformatics in Idris by @stefan-hoeck
 - Friday 01/09/2022 15:00 UTC+1: [Show & Tell](#show-and-tell-friday-1500-utc-1) + Conclusion
 
 ### Project ideas
