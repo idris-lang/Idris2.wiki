@@ -41,6 +41,7 @@ Some things you might choose to work on during the week (please add any you can 
 - Add lots of example usage snippets for prelude and base packages
 - Transfer of idris-mode to idris-community; deprecation of idris2-mode 
 - Deprecation of idris-hackers, and transfer of active projects to idris-community
+- Write an automatic issue-tracking & fixes system
 
 ## Show and Tell (Friday 15:00 UTC +1)
 
