@@ -79,3 +79,5 @@ Denis Buzdalov @buzden (UTC+3)
 Diego Antonio Rosario Palomino @GunpowderGuy ( UTC-5, discord )
 
 Donovan Crichton @donovancrichton (UTC+10, Brisbane)
+
+Alex Marquez (AKA Mallow or Gaspar) @mw@mastodon.xyz (UTC-4. Atlanta/Discord)
