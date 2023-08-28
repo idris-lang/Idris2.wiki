@@ -42,6 +42,8 @@ Some things you might choose to work on during the week (please add any you can 
 - Transfer of idris-mode to idris-community; deprecation of idris2-mode 
 - Deprecation of idris-hackers, and transfer of active projects to idris-community
 - Write an automatic issue-tracking & fixes system
+- Low level odbc database bindings, and a higher level wrapper with dependent types to prove a query matches the schema.
+- haskell WAI port, and servant-like dependently typed REST API library.
 
 ## Show and Tell (Friday 15:00 UTC +1)
 
