@@ -22,6 +22,8 @@ Be aware of the timezone, all events will be communicated in UTC+1 (BST) to refl
 
 During the week, there will be talks, discussions, coding sessions and time for socialising. The programme is community driven, and will evolve during the week. All updates will be posted here. If you have a suggestion for a talk you want to give, or have a discussion topic to propose, please add those below. Usually, most talks happen on Wednesday but there is no strong rule if you cannot make it on Wednesday.
 
+If you want to organise a talk, use the bot in the `#events` channel. Ensure that a moderator has assigned you the proper role to give the talk. If you don't have a `@speaker` role, contact the moderator team `@moderator`.
+
 ### Programme
 
 - Monday 28/08/2022 10:00 UTC+1: Introduction
