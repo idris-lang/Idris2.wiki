@@ -26,9 +26,10 @@ If you want to organise a talk, use the bot in the `#events` channel. Ensure tha
 
 ### Programme
 
-- Monday 28/08/2022 10:00 UTC+1: Introduction
-- Monday 28/08/2022 10:30 UTC+1: Purely functional Cheminformatics in Idris by @stefan-hoeck
-- Friday 01/09/2022 15:00 UTC+1: [Show & Tell](#show-and-tell-friday-1500-utc-1) + Conclusion
+- Monday 28/08/2023 10:00 UTC+1: Introduction
+- Monday 28/08/2023 10:30 UTC+1: Purely functional Cheminformatics in Idris by @stefan-hoeck
+- Wednesday 30/08/2023 08:30 UTC-4: Why P=NP & Why you should Care by @mw@mathstodon.xyz
+- Friday 01/09/2023 15:00 UTC+1: [Show & Tell](#show-and-tell-friday-1500-utc-1) + Conclusion
 
 ### Project ideas
 
@@ -82,4 +83,4 @@ Diego Antonio Rosario Palomino @GunpowderGuy ( UTC-5, discord )
 
 Donovan Crichton @donovancrichton (UTC+10, Brisbane)
 
-Alex Marquez (AKA Mallow or Gaspar) @mw@mastodon.xyz (UTC-4. Atlanta/Discord)
+Alex Marquez (AKA Mallow or Gaspar) @mw@mastodon.xyz (UTC-4, Atlanta/Discord)
