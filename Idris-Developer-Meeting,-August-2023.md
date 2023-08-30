@@ -28,7 +28,7 @@ If you want to organise a talk, use the bot in the `#events` channel. Ensure tha
 
 - Monday 28/08/2023 10:00 UTC+1: Introduction
 - Monday 28/08/2023 10:30 UTC+1: Purely functional Cheminformatics in Idris by @stefan-hoeck
-- Wednesday 30/08/2023 08:30 UTC-4: Why P=NP & Why you should Care by @mw@mathstodon.xyz
+- Thursday 31/08/2023 08:30 UTC-4: Why P=NP & Why you should Care by @mw@mathstodon.xyz
 - Friday 01/09/2023 15:00 UTC+1: [Show & Tell](#show-and-tell-friday-1500-utc-1) + Conclusion
 
 ### Project ideas
