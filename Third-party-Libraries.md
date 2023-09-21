@@ -98,7 +98,7 @@ and [idris2-pkgs](https://github.com/claymager/idris2-pkgs). The list starts wit
 | Graphviz/DOT Parser | Lexer+Parser for the Graphviz/DOT language (`.gv` files) | [CodingCellist/idris2-dot-parse](https://github.com/CodingCellist/idris2-dot-parse) |
 | Collie | Command line argument parsing library | [ohad/collie](https://github.com/ohad/collie) |
 | monad-bayes | Probabilistic programming, port from the haskell library of the same name | [idris-bayes/monad-bayes](https://github.com/idris-bayes/monad-bayes) |
-| missing-numeric | some math data types | [seagull-kamome/idris2-missing-numeric] (https://github.com/seagull-kamome/idris2-missing-numeric) |
+| missing-numeric | some math data types | [seagull-kamome/idris2-missing-numeric](https://github.com/seagull-kamome/idris2-missing-numeric) |
 | time-calendar-clock | port of TimeLib | [seagull-kamome/idris2-time-calendar-clock](https://github.com/seagull-kamome/idris2-time-calendar-clock) |
 
 
