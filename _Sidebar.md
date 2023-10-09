@@ -1,5 +1,4 @@
 - [**Wiki Home Page**](Home)
-- [[Upcoming Idris Developer Meeting|Idris-Developer-Meeting,-August-2023]]
 - **Using Idris**
   - [[Resources|Resources]]
   - [[Editor Support|Editor Support]]
