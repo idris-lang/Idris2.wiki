@@ -100,7 +100,7 @@ and [idris2-pkgs](https://github.com/claymager/idris2-pkgs). The list starts wit
 | monad-bayes | Probabilistic programming, port from the haskell library of the same name | [idris-bayes/monad-bayes](https://github.com/idris-bayes/monad-bayes) |
 | missing-numeric | some math data types | [seagull-kamome/idris2-missing-numeric](https://github.com/seagull-kamome/idris2-missing-numeric) |
 | time-calendar-clock | port of TimeLib | [seagull-kamome/idris2-time-calendar-clock](https://github.com/seagull-kamome/idris2-time-calendar-clock) |
-
+| missing-containers | containers |  [seagull-kamome/idris2-missing-containers](https://github.com/seagull-kamome/idris2-missing-containers) |
 
 ### Network
 
