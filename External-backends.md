@@ -6,7 +6,7 @@ This page lists a number of unofficial backends maintained by the community. Fee
 - [Go](https://github.com/kbertalan/idris2-go) - Bertalan Kis
 - [GRIN (unfinished)](https://github.com/Z-snails/Idris2-Grin) - Zoe Stafford
 - [JVM](https://github.com/mmhelloworld/idris-jvm) -  Marimuthu Madasamy 
-- [LLVM (unfinished)](https://git.sr.ht/~cypheon/rapid) - Johann Rudloff
+- [LLVM](https://git.sr.ht/~cypheon/rapid) - Johann Rudloff
 - [Lua](https://github.com/Russoul/Idris2-Lua) - Ruslan
 - [Malfunction](https://github.com/ziman/idris2-mlf) - Matúš Tejiščák
 - [OCaml](https://github.com/karroffel/Idris2-Ocaml) - Karroffel
