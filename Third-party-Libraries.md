@@ -49,6 +49,7 @@ and [idris2-pkgs](https://github.com/claymager/idris2-pkgs). The list starts wit
 | dom-mvc | SPA a la TEA | [stefan-hoeck/idris2-dom-mvc](https://github.com/stefan-hoeck/idris2-dom-mvc) |
 | rhone-js | Reactive single page web apps in Idris2 | [stefan-hoeck/idris2-rhone-js](https://github.com/stefan-hoeck/idris2-rhone-js) |
 | webidl | WebIDL parser and Idris2 code-generator | [stefan-hoeck/idris2-webidl](https://github.com/stefan-hoeck/idris2-webidl) |
+| idris-2-ui | react-native developer experience in Idris2 | [freddi301/idris-2-ui](https://github.com/freddi301/idris-2-ui)
 
 ### Elaborator Reflection
 
