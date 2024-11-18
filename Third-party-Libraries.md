@@ -18,6 +18,11 @@ and [idris2-pkgs](https://github.com/claymager/idris2-pkgs). The list starts wit
 | pretty-show   | Port of Haskell's pretty-show library                     | [stefan-hoeck/idris2-pretty-show](https://github.com/stefan-hoeck/idris2-pretty-show) |
 | prettier      | Bernardy style pretty printer                             | [Z-snails/prettier](https://github.com/Z-snails/prettier) |
 
+### Parsers
+| Package              |  Description                                                 | Repository                | 
+| -------------------- | ------------------------------------------------------------ | ------------------------- |
+| just-a-parser        | Fork of the std/contrib parser without type-level indexing   | [Russoul/Just-a-Parser](https://github.com/Russoul/Just-a-Parser) | 
+
 ### Data
 
 | Package              | Description                                         | Repository    | Sirdi Manifest |
@@ -68,6 +73,7 @@ and [idris2-pkgs](https://github.com/claymager/idris2-pkgs). The list starts wit
 | ------- | ----------- | ---------- |
 | effect | Fused algebraic effects | [russoul/idris2-effect](https://github.com/Russoul/Idris2-Effect) |
 | freer  | Stack safe, efficient freer monad implementation | [stefan-hoeck/idris2-freer](https://github.com/stefan-hoeck/idris2-freer) |
+| just-a-monad | A lightweight pre-baked effect stack | [Russoul/Just-a-Monad](https://github.com/Russoul/Just-a-Monad/blob/main/just-a-monad.ipkg) |
 
 ### Concurrency
 
