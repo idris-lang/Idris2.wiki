@@ -4,7 +4,6 @@ This page lists external resources for Idris development. Since some are contrib
 
 ### Books
   - [_Type-Driven Development with Idris_](https://www.manning.com/books/type-driven-development-with-idris), Edwin brady. This was written for Idris1. If you are using Idris2, you should make [these changes](https://idris2.readthedocs.io/en/latest/typedd/typedd.html)
-  - [_Gentle Introduction to Dependent Types with Idris_](https://leanpub.com/gidti), Boro Sitnikovski
 ### Tutorials
   - [_Functional Programming in Idris 2_](https://github.com/stefan-hoeck/idris2-tutorial)
   - [_A Tutorial on Elaborator Reflection in Idris 2_](https://github.com/stefan-hoeck/idris2-elab-util/blob/main/src/Doc/Index.md), accompanied by [library utilities](https://github.com/stefan-hoeck/idris2-elab-util)
