@@ -34,8 +34,8 @@ This page lists external resources for Idris development. Since some are contrib
 
 ### Docker images
 
-- Official [images](https://github.com/stefan-hoeck/idris2-pack/pkgs/container/idris2-pack) for the Pack package manager
 - Multi-arch, multi-distro Docker [images](https://github.com/joshuanianji/idris-2-docker) for Idris 2
+- Official [images](https://github.com/stefan-hoeck/idris2-pack/pkgs/container/idris2-pack) for the Pack package manager
 - https://github.com/alexhumphreys/idris2-dockerfile
 - https://github.com/mattpolzin/idris-docker
 - https://github.com/dgellow/idris-docker-image
