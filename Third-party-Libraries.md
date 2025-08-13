@@ -7,9 +7,6 @@ and [idris2-pkgs](https://github.com/claymager/idris2-pkgs). The list starts wit
 | ------- | ----------- | ---------- |
 | pack | A package manager with curated package collections for Idris2 | [stefan-hoeck/pack](https://github.com/stefan-hoeck/idris2-pack) |
 | pack-db | Curated Package Collections for Idris2 | [stefan-hoeck/pack-db](https://github.com/stefan-hoeck/idris2-pack-db)
-| sirdi | Package manager for idris | [eayus/sirdi](https://github.com/eayus/sirdi) |
-| inigo | Package manager | [idris-community/inigo](https://github.com/idris-community/inigo) |
-| sae | Build tool and package manager | [DoctorRyner/sae](https://github.com/DoctorRyner/sae) |
 | idris2-pkgs | An unofficial Idris2 package repository for Nix | [claymager/idris2-pkgs](https://github.com/claymager/idris2-pkgs) |
 
 ### Pretty Printers
