@@ -28,7 +28,7 @@ This page lists external resources for Idris development. Since some are contrib
   - [official, release](https://www.idris-lang.org/docs/idris2/current/)
   - [official, latest](https://idris-lang.github.io/Idris2/)
   - [community](https://idris2docs.sinyax.net/)
-- [Community API reference for selected packages](https://idris2-quickdocs.surge.sh)
+- [Community API reference for selected packages](https://idris2-quickdocs.vercel.app/)
 
 ## Development
 
