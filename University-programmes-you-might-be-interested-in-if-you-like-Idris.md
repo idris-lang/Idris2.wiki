@@ -35,7 +35,7 @@ Masters level (topics vary more often):
 - CS316 [Functional Programming (haskell)](https://github.com/msp-strath/cs316-functional-programming)
 - CS410 [Advanced functional programming (Agda)](https://github.com/msp-strath/cs410-advanced-functional-programming)
 
-no links because all the web pages are internal to strathclyde (sigh)
+Only personal lecturer's links because the strathclyde course page is not public
 
 ## EPFL
 
