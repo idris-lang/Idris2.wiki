@@ -31,9 +31,9 @@ Masters level (topics vary more often):
 ## Strathclyde
 
 - CS106 Syrup
-- CS208 Logic & Formal verification
-- CS316 Haskell
-- CS410 Agda
+- CS208 [Logic & Algorithms](https://personal.cis.strath.ac.uk/robert.atkey/cs208/)
+- CS316 [Functional Programming (haskell)](https://github.com/msp-strath/cs316-functional-programming)
+- CS410 [Advanced functional programming (Agda)](https://github.com/msp-strath/cs410-advanced-functional-programming)
 
 no links because all the web pages are internal to strathclyde (sigh)
 
