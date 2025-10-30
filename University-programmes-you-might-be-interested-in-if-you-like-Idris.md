@@ -43,3 +43,10 @@ no links because all the web pages are internal to strathclyde (sigh)
 - CS320 [Computer Language Processing](https://edu.epfl.ch/coursebook/en/computer-language-processing-CS-320)
 - CS418 [interactive Theorem Proving](https://edu.epfl.ch/coursebook/en/interactive-theorem-proving-CS-428)
 - CS550 [Formal Verification](https://edu.epfl.ch/coursebook/en/formal-verification-CS-550)
+
+## MPRI
+
+- [Foundations of Proof Systems](https://mpri-master.ens.fr/doku.php?id=cours:prfsys)
+- [Homotopy Type Theory](https://mpri-master.ens.fr/doku.php?id=cours:hott)
+- [Proofs of Programs](https://mpri-master.ens.fr/doku.php?id=cours:progproofs)
+- [Proof assistants](https://mpri-master.ens.fr/doku.php?id=cours:prfa)
