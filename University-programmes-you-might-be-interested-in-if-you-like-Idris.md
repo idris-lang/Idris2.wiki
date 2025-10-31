@@ -50,3 +50,11 @@ Only personal lecturer's links because the strathclyde course page is not public
 - [Homotopy Type Theory](https://mpri-master.ens.fr/doku.php?id=cours:hott)
 - [Proofs of Programs](https://mpri-master.ens.fr/doku.php?id=cours:progproofs)
 - [Proof assistants](https://mpri-master.ens.fr/doku.php?id=cours:prfa)
+
+## Edinburgh
+
+- [Elements of Programming Languages](http://www.drps.ed.ac.uk/25-26/dpt/cxinfr10061.htm) ([Open Course](https://opencourse.inf.ed.ac.uk/epl))
+- [Compiling Techniques](http://www.drps.ed.ac.uk/25-26/dpt/cxinfr10065.htm) ([Open Course](https://opencourse.inf.ed.ac.uk/ct))
+- [Introduction to Theoretical Computer Science](http://www.drps.ed.ac.uk/25-26/dpt/cxinfr10059.htm) ([Open Course](https://opencourse.inf.ed.ac.uk/itcs))
+- [Introduction to Quantum Programming and Semantics](http://www.drps.ed.ac.uk/25-26/dpt/cxinfr11242.htm) ([Open Course](https://opencourse.inf.ed.ac.uk/iqps))
+- [Modelling Concurrent Systems](http://www.drps.ed.ac.uk/25-26/dpt/cxinfr11248.htm) ([Open Course](https://opencourse.inf.ed.ac.uk/mcs))
