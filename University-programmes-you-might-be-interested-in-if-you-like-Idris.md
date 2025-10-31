@@ -34,6 +34,7 @@ Masters level (topics vary more often):
 - CS208 [Logic & Algorithms](https://personal.cis.strath.ac.uk/robert.atkey/cs208/)
 - CS316 [Functional Programming (haskell)](https://github.com/msp-strath/cs316-functional-programming)
 - CS410 [Advanced functional programming (Agda)](https://github.com/msp-strath/cs410-advanced-functional-programming)
+- CS886 [Advanced Security-by-Design (Idris & Dafny)](https://personal.cis.strath.ac.uk/jan.de-muijnck-hughes/cs886/)
 
 Only personal lecturer's links because the strathclyde course page is not public
 
