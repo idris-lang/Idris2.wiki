@@ -8,6 +8,7 @@ This page lists external resources for Idris development. Since some are contrib
   - [_Functional Programming in Idris 2_](https://github.com/stefan-hoeck/idris2-tutorial)
   - [_A Tutorial on Elaborator Reflection in Idris 2_](https://github.com/stefan-hoeck/idris2-elab-util/blob/main/src/Doc/Index.md), accompanied by [library utilities](https://github.com/stefan-hoeck/idris2-elab-util)
   - [_An attempt at explaining Decidable Equality_](https://teh6.eu/en/post/intro-to-decidable-equality/)
+  - [_A tutorial implementation of a dependently typed lambda calculus_](https://www.andres-loeh.de/LambdaPi/LambdaPi.pdf)
 ### Official talks
   - [_What's New in Idris 2_](https://www.youtube.com/watch?v=nbClauMCeds), Edwin Brady, Berlin Functional Programming Group
   - [Scheme Workshop Keynote](https://www.youtube.com/watch?v=h9YAOaBWuIk), Edwin Brady, ACM SIGPLAN
