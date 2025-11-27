@@ -8,6 +8,7 @@ and [idris2-pkgs](https://github.com/claymager/idris2-pkgs). The list starts wit
 | pack | A package manager with curated package collections for Idris2 | [stefan-hoeck/pack](https://github.com/stefan-hoeck/idris2-pack) |
 | pack-db | Curated Package Collections for Idris2 | [stefan-hoeck/pack-db](https://github.com/stefan-hoeck/idris2-pack-db)
 | idris2-pkgs | An unofficial Idris2 package repository for Nix | [claymager/idris2-pkgs](https://github.com/claymager/idris2-pkgs) |
+| nix-idris2-packages | pack-db packageset available via Nix `buildIdris` functions | [mattpolzin/nix-idris2-packages](https://github.com/mattpolzin/nix-idris2-packages) |
 
 ### Pretty Printers
 | Package              |  Description                                              | Repository    | 
