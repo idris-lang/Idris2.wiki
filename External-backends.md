@@ -12,3 +12,4 @@ This page lists a number of unofficial backends maintained by the community. Fee
 - [OCaml](https://github.com/karroffel/Idris2-Ocaml) - Karroffel
 - [Python](https://github.com/galtys/idris2-python-pure) - Jan Troler
 - [HVM](https://github.com/Alex1005a/Idris2-HVM) - Alex Asafov
+- [RC2] (https://github.com/seagull-kamome/Idris2-rc2) - Yet another refc implementation. New IR, unboxing, worker-wrapper transform, loop transform. But using AI.
