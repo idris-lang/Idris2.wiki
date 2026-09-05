@@ -1,6 +1,6 @@
 Want to contribute to the Idris2 compiler but don't know where to start? These points should help:
 
-- If you're new to Idris, check out the [[resources|Resources]] page for introductory material.
+- If you're new to Idris, check out the [[resources|Resources]] page for introductory material. Of particular note are Edwin's [lectures on the implementation of Idris](https://www.youtube.com/playlist?list=PLmYPUe8PWHKqBRJfwBr4qga7WIs7r60Ql)
 - Once you're familiar with using Idris, read our [contributing guidelines](https://github.com/idris-lang/Idris2/blob/main/CONTRIBUTING.md) to get an idea of how the contribution process works.
 - You'll likely want to join the [discord server][DISCORD], where people can help you get started, answer deeper questions about Idris and collaborate with you on code. The discord server has four categories:
   - _USERS_, for general conversation
